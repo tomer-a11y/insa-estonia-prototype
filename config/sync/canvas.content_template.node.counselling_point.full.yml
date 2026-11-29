@@ -1,0 +1,35 @@
+uuid: 1ebf387b-0f26-4466-8ecb-2f2f4e4eb084
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.block.insa_counselling_contact
+    - canvas.component.sdc.insa.page-title
+    - canvas.page_variant.insa_entity
+    - core.base_field_override.node.counselling_point.title
+    - core.entity_view_mode.node.full
+    - node.type.counselling_point
+  module:
+    - node
+id: node.counselling_point.full
+content_entity_type_id: node
+content_entity_type_bundle: counselling_point
+content_entity_type_view_mode: full
+component_tree:
+  '0:db737bb5-6cd6-4c0d-838b-33b0a074e344':
+    uuid: db737bb5-6cd6-4c0d-838b-33b0a074e344
+    component_id: sdc.insa.page-title
+    component_version: 743033354a016d03
+    inputs:
+      title:
+        sourceType: entity-field
+        expression: 'ℹ︎␜entity:node:counselling_point␝title␞␟value'
+  '1:7b7cafeb-ef97-4f0e-a2ec-b4965562e8e9':
+    uuid: 7b7cafeb-ef97-4f0e-a2ec-b4965562e8e9
+    component_id: block.insa_counselling_contact
+    component_version: 93ec1280aa2fdde6
+    inputs:
+      label: 'Nõustamise kontakt'
+      label_display: '0'
+exposed_slots: {  }
+page_variant: insa_entity

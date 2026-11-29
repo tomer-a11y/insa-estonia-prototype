@@ -1,0 +1,9 @@
+uuid: a396abdc-13d5-426c-bcb6-497eb1f551bd
+langcode: et
+status: true
+dependencies: {  }
+name: Elusündmus
+vid: life_situation
+description: 'Sisenemispunktid avalehel ja teenuste filtris.'
+weight: 0
+new_revision: false

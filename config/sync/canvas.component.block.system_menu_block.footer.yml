@@ -1,0 +1,27 @@
+uuid: 2ed91017-fb4e-4585-b8ec-05dd6de4e7cc
+langcode: et
+status: false
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+active_version: bcded42a37686c28
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:footer'
+        label: Jalus
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: Jalus
+id: block.system_menu_block.footer
+provider: system
+source: block
+source_local_id: 'system_menu_block:footer'

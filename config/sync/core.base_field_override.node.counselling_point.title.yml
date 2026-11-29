@@ -1,0 +1,18 @@
+uuid: cb6e4478-a872-4682-b162-17c82a71e1f3
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.counselling_point
+id: node.counselling_point.title
+field_name: title
+entity_type: node
+bundle: counselling_point
+label: 'Nõustamispunkti nimi'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

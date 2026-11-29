@@ -1,0 +1,30 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Translation notice
+description: 'Tells the reader that the page is not available in their language and links to the Estonian version.'
+group: Content
+status: stable
+noUi: true
+props:
+  type: object
+  required:
+    - message
+  properties:
+    message:
+      type: string
+      title: Message
+      description: 'For example "This page is not available in English."'
+      examples:
+        - 'This page is not available in English.'
+    link_label:
+      type: string
+      title: Link text
+      description: 'For example "Read it in Estonian".'
+      examples:
+        - 'Read it in Estonian'
+    link_url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'The Estonian version of the page.'
+      examples:
+        - '/et/teenused/eesti-keele-kursus-a2'

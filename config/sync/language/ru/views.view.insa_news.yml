@@ -1,0 +1,11 @@
+label: Новости
+description: 'Блок последних новостей.'
+display:
+  default:
+    display_title: 'По умолчанию'
+    display_options:
+      title: Новости
+  latest:
+    display_title: 'Последние новости'
+    display_options:
+      block_description: 'Последние новости'

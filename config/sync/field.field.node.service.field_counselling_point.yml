@@ -1,0 +1,25 @@
+uuid: 8f6f476a-36d1-4620-8ea3-ec706d8ccf24
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_counselling_point
+    - node.type.counselling_point
+    - node.type.service
+id: node.service.field_counselling_point
+field_name: field_counselling_point
+entity_type: node
+bundle: service
+label: Nõustamispunkt
+description: 'Kontaktid, mida teenuse lehel näidatakse.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      counselling_point: counselling_point
+    auto_create: false
+field_type: entity_reference

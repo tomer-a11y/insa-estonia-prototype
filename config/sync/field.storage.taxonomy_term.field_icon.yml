@@ -1,0 +1,36 @@
+uuid: ba8e6f0c-e74a-44a9-843f-65e82ca23b1a
+langcode: et
+status: true
+dependencies:
+  module:
+    - options
+    - taxonomy
+id: taxonomy_term.field_icon
+field_name: field_icon
+entity_type: taxonomy_term
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: suitcase
+      label: Kohver
+    -
+      value: book
+      label: Raamat
+    -
+      value: house
+      label: Maja
+    -
+      value: globe
+      label: Gloobus
+    -
+      value: people
+      label: Inimesed
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

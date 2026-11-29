@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * Teaser: heading, short text and a link.
+ */
+#}
+{% set level = heading_level in [2, 3] ? heading_level : 3 %}
+<div{{ attributes.addClass('teaser') }}>
+  <h{{ level }} class="teaser__heading">{{ heading }}</h{{ level }}>
+  {% if text %}
+    <p class="teaser__text">{{ text }}</p>
+  {% endif %}
+  {% if url and link_label %}
+    <a class="teaser__link" href="{{ url }}">
+      {{- link_label -}}
+      <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-arrow-right"></use></svg>
+    </a>
+  {% endif %}
+</div>

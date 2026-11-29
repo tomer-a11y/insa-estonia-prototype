@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 4c78d980-344d-4463-8e38-959765d54052
+  bundle: image
+  default_langcode: et
+  depends:
+    86585320-34f2-4437-a031-3e23bb35e705: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: Saabumine
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Joonistus: kohver ja asukohamärk.'
+      title: ''
+      width: 1200
+      height: 800
+      entity: 86585320-34f2-4437-a031-3e23bb35e705
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Arriving
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Illustration: a suitcase and a location pin.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: 86585320-34f2-4437-a031-3e23bb35e705
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Приезд
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Рисунок: чемодан и метка на карте.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: 86585320-34f2-4437-a031-3e23bb35e705

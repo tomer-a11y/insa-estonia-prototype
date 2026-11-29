@@ -1,0 +1,28 @@
+# A top-level item: core's Reports menu needs "access site reports", which is
+# restricted and not given to evaluators (docs/DECISIONS.md, D12.3).
+insa_review.index:
+  title: 'Review reports'
+  description: 'Read-only reports on the content model, modules, roles and configuration.'
+  route_name: insa_review.index
+  parent: system.admin
+  weight: 20
+insa_review.content_model:
+  title: 'Content types and fields'
+  route_name: insa_review.content_model
+  parent: insa_review.index
+  weight: 0
+insa_review.modules:
+  title: 'Modules and themes'
+  route_name: insa_review.modules
+  parent: insa_review.index
+  weight: 1
+insa_review.roles:
+  title: 'Roles and permissions'
+  route_name: insa_review.roles
+  parent: insa_review.index
+  weight: 2
+insa_review.config:
+  title: 'Configuration'
+  route_name: insa_review.config
+  parent: insa_review.index
+  weight: 3

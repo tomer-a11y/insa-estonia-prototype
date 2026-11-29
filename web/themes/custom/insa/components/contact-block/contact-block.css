@@ -1,0 +1,49 @@
+/* Contact block: a TEDI card. */
+.contact-block {
+  padding: var(--insa-card-padding);
+  margin-block-end: var(--insa-space-16);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.contact-block__channels {
+  display: grid;
+  gap: var(--insa-space-05);
+  padding: 0;
+  margin-block: 0 var(--insa-space-13);
+  list-style: none;
+}
+
+.contact-block__channel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--insa-space-03) var(--insa-space-05);
+}
+
+.contact-block__channel a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+}
+
+.contact-block__label {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+.contact-block__subheading {
+  margin-block-end: var(--insa-space-03);
+  font-size: var(--insa-font-size-body);
+  font-weight: var(--insa-font-weight-bold);
+  line-height: var(--insa-line-height-body);
+}
+
+.contact-block__hours,
+.contact-block__languages {
+  margin-block-end: var(--insa-space-10);
+}
+
+.contact-block > :last-child {
+  margin-block-end: 0;
+}

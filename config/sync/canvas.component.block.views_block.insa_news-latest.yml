@@ -1,0 +1,26 @@
+uuid: 53312f18-3671-40f8-8610-58713e5a2494
+langcode: et
+status: true
+dependencies:
+  config:
+    - views.view.insa_news
+  module:
+    - views
+active_version: b359e890e59e2bb8
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:insa_news-latest'
+        label: 'Viimased uudised'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Viimased uudised'
+id: block.views_block.insa_news-latest
+provider: views
+source: block
+source_local_id: 'views_block:insa_news-latest'

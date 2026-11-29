@@ -1,0 +1,27 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Card grid
+description: 'Arranges cards in a responsive grid: one column on phones, two on tablets, and two or three on large screens.'
+group: Layout
+status: stable
+props:
+  type: object
+  properties:
+    columns:
+      type: integer
+      title: Columns on large screens
+      description: 'How many cards sit side by side on large screens.'
+      enum:
+        - 2
+        - 3
+      examples:
+        - 3
+slots:
+  items:
+    title: Cards
+    description: 'The cards to arrange.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      items: '<div>Card 1</div><div>Card 2</div><div>Card 3</div>'

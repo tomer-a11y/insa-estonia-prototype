@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * Theme override for a breadcrumb trail: renders the breadcrumb component.
+ *
+ * The component's items are label/url objects; the last item is the current
+ * page (docs/DECISIONS.md, D7.3).
+ */
+#}
+{% if breadcrumb %}
+  {% set items = [] %}
+  {% for item in breadcrumb %}
+    {% set items = items|merge([{ label: item.text|render|striptags|trim, url: item.url|default('') }]) %}
+  {% endfor %}
+  {{ include('insa:breadcrumb', { items: items }, with_context = false) }}
+{% endif %}

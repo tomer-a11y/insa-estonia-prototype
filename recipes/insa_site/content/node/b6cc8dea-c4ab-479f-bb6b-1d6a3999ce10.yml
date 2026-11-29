@@ -1,0 +1,257 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b6cc8dea-c4ab-479f-bb6b-1d6a3999ce10
+  bundle: service
+  default_langcode: et
+  depends:
+    0437a6f0-9ef8-434f-b00e-f1cf8b131139: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    392475c1-5436-4098-a1db-7cda0ff8de8e: taxonomy_term
+    4c78d980-344d-4463-8e38-959765d54052: media
+    24dc183e-b318-40de-b7d4-3e587113fa14: taxonomy_term
+    0e0b8592-9e8f-4719-bc31-f172b5a7c6aa: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Kohanemisprogramm uussisserändajatele'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/kohanemisprogramm-uussisserandajatele
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Inimesed, kes on Eestisse elama asunud viimase viie aasta jooksul ja kellel on elamisluba või elamisõigus.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Saad ülevaate Eesti riigist ja ühiskonnast, oma õigustest ja kohustustest ning sellest, kust abi leida.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: true
+  field_format:
+    -
+      entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  field_image:
+    -
+      entity: 4c78d980-344d-4463-8e38-959765d54052
+  field_life_situation:
+    -
+      entity: 24dc183e-b318-40de-b7d4-3e587113fa14
+  field_next_step_label:
+    -
+      value: 'Registreeru programmi'
+  field_next_step_type:
+    -
+      value: register
+  field_next_step_url:
+    -
+      uri: 'https://example.com/kohanemine'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Kohanemisprogramm tutvustab elu Eestis: riiki, tööd, õppimist ja igapäevaasju. Uussisserändajatele on see tasuta.'
+  field_target_group:
+    -
+      entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Welcome programme for newcomers'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/welcome-programme-newcomers
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>People who have settled in Estonia in the last five years and have a residence permit or right of residence.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You get an overview of the Estonian state and society, your rights and duties, and where to find help.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_image:
+      -
+        entity: 4c78d980-344d-4463-8e38-959765d54052
+    field_life_situation:
+      -
+        entity: 24dc183e-b318-40de-b7d4-3e587113fa14
+    field_next_step_label:
+      -
+        value: 'Register for the programme'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/kohanemine'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'The welcome programme introduces life in Estonia: the state, work, study and everyday matters. It is free for newcomers.'
+    field_target_group:
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Программа адаптации для новоприбывших'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/programma-adaptacii-dlya-novopribyvshikh
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Люди, которые поселились в Эстонии за последние пять лет и имеют вид на жительство или право на проживание.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы получите представление об эстонском государстве и обществе, своих правах и обязанностях и о том, где найти помощь.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_image:
+      -
+        entity: 4c78d980-344d-4463-8e38-959765d54052
+    field_life_situation:
+      -
+        entity: 24dc183e-b318-40de-b7d4-3e587113fa14
+    field_next_step_label:
+      -
+        value: 'Записаться на программу'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/kohanemine'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Программа адаптации знакомит с жизнью в Эстонии: государством, работой, учёбой и бытом. Для новоприбывших она бесплатна.'
+    field_target_group:
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa

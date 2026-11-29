@@ -1,0 +1,336 @@
+_meta:
+  version: '1.0'
+  entity_type: canvas_page
+  uuid: ba7741e8-1734-4075-ac4b-e88b05df0ed6
+  default_langcode: et
+  depends:
+    b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb: file
+    29241f8a-77d6-42f1-bf55-af66bb3ea786: media
+default:
+  status:
+    -
+      value: true
+  owner:
+    -
+      target_id: 1
+  title:
+    -
+      value: Meist
+  description:
+    -
+      value: 'Integratsiooni Sihtasutuse tutvustus.'
+  components:
+    -
+      uuid: 7b7b2eb4-e42e-41d9-b6b1-2d6e4bb013ca
+      component_id: sdc.insa.hero
+      inputs:
+        heading: 'Integratsiooni Sihtasutusest'
+        text: 'Toetame inimesi, kes asuvad Eestisse elama, õpivad eesti keelt või naasevad kodumaale.'
+        image:
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 29241f8a-77d6-42f1-bf55-af66bb3ea786
+            target_type: media
+      label: 'Lehe sõnum'
+    -
+      uuid: bda54885-736f-4f8b-860c-aa49a728d8a9
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Integratsiooni Sihtasutus aitab kaasa sellele, et Eestis elavad inimesed tunneksid end siin kodus. Korraldame eesti keele õpet, nõustame uussisserändajaid ja Eestisse naasjaid ning toetame välismaal elavaid eestlasi.</p><p>Meie teenused on mõeldud täiskasvanutele. Teenuste kohta saad infot eesti, inglise ja vene keeles.</p>'
+          format: canvas_html_block
+      label: 'Tutvustav tekst'
+    -
+      uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Meie tegevused'
+        heading_level: 2
+      label: 'Meie tegevused'
+    -
+      parent_uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+      slot: content
+      uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+      component_id: sdc.insa.card-grid
+      inputs:
+        columns: 3
+      label: Kaardid
+    -
+      parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+      slot: items
+      uuid: 881df226-9e2e-4f8e-b4c2-ee54bc26282b
+      component_id: sdc.insa.teaser
+      inputs:
+        heading: 'Eesti keele õpe'
+        heading_level: 3
+        text: 'Kursused, iseõppe materjalid ja võimalused keelt harjutada.'
+        url:
+          uri: '/et/teenused?life_situation=learning'
+          options: {  }
+        link_label: 'Eesti keele kursused'
+      label: 'Eesti keele õpe'
+    -
+      parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+      slot: items
+      uuid: 2fe103ac-2c45-4631-a4aa-b795e8afe386
+      component_id: sdc.insa.teaser
+      inputs:
+        heading: 'Kohanemine ja naasmine'
+        heading_level: 3
+        text: 'Kohanemisprogramm ja nõu neile, kes asuvad Eestisse elama või naasevad.'
+        url:
+          uri: '/et/teenused?life_situation=arrived'
+          options: {  }
+        link_label: 'Teenused saabujatele'
+      label: 'Kohanemine ja naasmine'
+    -
+      parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+      slot: items
+      uuid: f14fec47-e1ea-45fb-b99a-cd69b10695de
+      component_id: sdc.insa.teaser
+      inputs:
+        heading: Nõustamine
+        heading_level: 3
+        text: 'Nõustajad vastavad eesti, inglise, vene ja ukraina keeles.'
+        url:
+          uri: /et/noustamine/noustamise-infoliin
+          options: {  }
+        link_label: 'Võta ühendust'
+      label: Nõustamine
+  page_variant:
+    -
+      value: insa_entity
+  path:
+    -
+      alias: /meist
+      langcode: et
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 1
+translations:
+  en:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'About INSA'
+    description:
+      -
+        value: 'About the Integration Foundation.'
+    components:
+      -
+        uuid: 7b7b2eb4-e42e-41d9-b6b1-2d6e4bb013ca
+        component_id: sdc.insa.hero
+        inputs:
+          heading: 'About the Integration Foundation'
+          text: 'We support people who settle in Estonia, learn Estonian or return home.'
+          image:
+            CANVAS_ENTITY_REFERENCE:
+              target_uuid: 29241f8a-77d6-42f1-bf55-af66bb3ea786
+              target_type: media
+        label: 'Page message'
+      -
+        uuid: bda54885-736f-4f8b-860c-aa49a728d8a9
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>The Integration Foundation helps people who live in Estonia to feel at home here. We organise Estonian language learning, counsel newcomers and people returning to Estonia, and support Estonians living abroad.</p><p>Our services are for adults. Information about them is available in Estonian, English and Russian.</p>'
+            format: canvas_html_block
+        label: Introduction
+      -
+        uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'What we do'
+          heading_level: 2
+        label: 'What we do'
+      -
+        parent_uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+        slot: content
+        uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        component_id: sdc.insa.card-grid
+        inputs:
+          columns: 3
+        label: Cards
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: 881df226-9e2e-4f8e-b4c2-ee54bc26282b
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'Learning Estonian'
+          heading_level: 3
+          text: 'Courses, self-study materials and chances to practise.'
+          url:
+            uri: '/en/services?life_situation=learning'
+            options: {  }
+          link_label: 'Estonian courses'
+        label: 'Learning Estonian'
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: 2fe103ac-2c45-4631-a4aa-b795e8afe386
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'Settling in and returning'
+          heading_level: 3
+          text: 'The welcome programme and advice for people who move to Estonia or come back.'
+          url:
+            uri: '/en/services?life_situation=arrived'
+            options: {  }
+          link_label: 'Services for newcomers'
+        label: 'Settling in and returning'
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: f14fec47-e1ea-45fb-b99a-cd69b10695de
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: Counselling
+          heading_level: 3
+          text: 'Counsellors answer in Estonian, English, Russian and Ukrainian.'
+          url:
+            uri: /en/counselling/counselling-line
+            options: {  }
+          link_label: 'Get in touch'
+        label: Counselling
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /about
+        langcode: en
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1
+  ru:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Об INSA'
+    description:
+      -
+        value: 'Об Интеграционном фонде.'
+    components:
+      -
+        uuid: 7b7b2eb4-e42e-41d9-b6b1-2d6e4bb013ca
+        component_id: sdc.insa.hero
+        inputs:
+          heading: 'Об Интеграционном фонде'
+          text: 'Мы поддерживаем людей, которые переезжают в Эстонию, учат эстонский язык или возвращаются на родину.'
+          image:
+            CANVAS_ENTITY_REFERENCE:
+              target_uuid: 29241f8a-77d6-42f1-bf55-af66bb3ea786
+              target_type: media
+        label: 'Сообщение страницы'
+      -
+        uuid: bda54885-736f-4f8b-860c-aa49a728d8a9
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Интеграционный фонд помогает людям, живущим в Эстонии, чувствовать себя здесь как дома. Мы организуем изучение эстонского языка, консультируем новоприбывших и возвращающихся в Эстонию, а также поддерживаем эстонцев, живущих за рубежом.</p><p>Наши услуги предназначены для взрослых. Информация о них доступна на эстонском, английском и русском языках.</p>'
+            format: canvas_html_block
+        label: 'Вводный текст'
+      -
+        uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Чем мы занимаемся'
+          heading_level: 2
+        label: 'Чем мы занимаемся'
+      -
+        parent_uuid: b2d769ca-5048-4e2b-a04b-264c69922944
+        slot: content
+        uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        component_id: sdc.insa.card-grid
+        inputs:
+          columns: 3
+        label: Карточки
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: 881df226-9e2e-4f8e-b4c2-ee54bc26282b
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'Изучение эстонского языка'
+          heading_level: 3
+          text: 'Курсы, материалы для самостоятельного изучения и языковая практика.'
+          url:
+            uri: '/ru/uslugi?life_situation=learning'
+            options: {  }
+          link_label: 'Курсы эстонского языка'
+        label: 'Изучение эстонского языка'
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: 2fe103ac-2c45-4631-a4aa-b795e8afe386
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'Адаптация и возвращение'
+          heading_level: 3
+          text: 'Программа адаптации и советы для тех, кто переезжает в Эстонию или возвращается.'
+          url:
+            uri: '/ru/uslugi?life_situation=arrived'
+            options: {  }
+          link_label: 'Услуги для новоприбывших'
+        label: 'Адаптация и возвращение'
+      -
+        parent_uuid: 2abc7cbd-997f-42f6-8710-1ddfe1c4e2a0
+        slot: items
+        uuid: f14fec47-e1ea-45fb-b99a-cd69b10695de
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: Консультации
+          heading_level: 3
+          text: 'Консультанты отвечают на эстонском, английском, русском и украинском языках.'
+          url:
+            uri: /ru/konsultatsii/liniya-konsultaciy
+            options: {  }
+          link_label: 'Связаться с нами'
+        label: Консультации
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /o-nas
+        langcode: ru
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1

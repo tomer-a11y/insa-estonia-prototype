@@ -1,0 +1,10 @@
+settings:
+  allowed_values:
+    -
+      label: Регистрация
+    -
+      label: 'Подача заявки'
+    -
+      label: Связаться
+    -
+      label: Чтение

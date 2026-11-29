@@ -1,0 +1,14 @@
+uuid: 3ef98065-51e8-4304-8d82-16c8c4030edf
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_translator
+  module:
+    - user
+id: user_add_role_action.insa_translator
+label: 'Lisa roll Tõlkija valitud kasutajatele'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: insa_translator

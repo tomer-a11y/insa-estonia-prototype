@@ -1,0 +1,183 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 31a54b34-8cb5-42a0-968b-c8abebc5b12e
+  bundle: event
+  default_langcode: et
+  depends:
+    aaef007e-f93a-44fd-958f-23a2217f22fb: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Infopäev Eestisse naasjatele'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /sundmused/infopaev-eestisse-naasjatele
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_city:
+    -
+      entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+  field_date:
+    -
+      value: '2027-04-15T07:00:00'
+      end_value: '2027-04-15T10:00:00'
+  field_event_language:
+    -
+      value: et
+    -
+      value: en
+  field_registration_url:
+    -
+      uri: 'https://example.com/infopaev'
+      title: 'Registreeru infopäevale'
+      options: {  }
+  field_summary:
+    -
+      value: 'Kuula, kuidas naasmist plaanida, ja esita küsimusi nõustajatele.'
+  field_venue:
+    -
+      value: Veebis
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Information day for people returning to Estonia'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /events/information-day-people-returning-estonia
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_date:
+      -
+        value: '2027-04-15T07:00:00'
+        end_value: '2027-04-15T10:00:00'
+    field_event_language:
+      -
+        value: et
+      -
+        value: en
+    field_registration_url:
+      -
+        uri: 'https://example.com/infopaev'
+        title: 'Register for the information day'
+        options: {  }
+    field_summary:
+      -
+        value: 'Hear how to plan your return and ask counsellors your questions.'
+    field_venue:
+      -
+        value: Online
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'День информации для возвращающихся в Эстонию'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /sobytiya/den-informacii-dlya-vozvrashchayushchikhsya-v-estoniyu
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_date:
+      -
+        value: '2027-04-15T07:00:00'
+        end_value: '2027-04-15T10:00:00'
+    field_event_language:
+      -
+        value: et
+      -
+        value: en
+    field_registration_url:
+      -
+        uri: 'https://example.com/infopaev'
+        title: 'Зарегистрироваться на день информации'
+        options: {  }
+    field_summary:
+      -
+        value: 'Узнайте, как спланировать возвращение, и задайте вопросы консультантам.'
+    field_venue:
+      -
+        value: Онлайн

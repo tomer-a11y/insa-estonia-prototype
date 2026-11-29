@@ -1,0 +1,2 @@
+label: Key
+description: 'Stable machine-readable key used by code and tests: lowercase letters, digits and underscores only. Do not change.'

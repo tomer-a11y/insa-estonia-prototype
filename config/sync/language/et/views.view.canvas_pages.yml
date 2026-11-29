@@ -1,0 +1,80 @@
+label: Lehed
+display:
+  default:
+    display_title: Vaikimisi
+    display_options:
+      title: Lehed
+      fields:
+        edit_canvas_page:
+          label: Toimingud
+          text: muuda
+        title:
+          label: Pealkiri
+          separator: ', '
+        status:
+          label: Olek
+          settings:
+            format_custom_false: Avaldamata
+            format_custom_true: Avaldatud
+          separator: ', '
+        owner:
+          label: Autor
+          separator: ', '
+        changed:
+          label: Uuendatud
+          separator: ', '
+      exposed_form:
+        options:
+          submit_button: Rakenda
+          reset_button_label: Tühjenda
+          exposed_sorts_label: 'Sorteerimise alus'
+          sort_asc_label: Kasvav
+          sort_desc_label: Kahanev
+      filters:
+        title:
+          expose:
+            label: Pealkiri
+        status:
+          expose:
+            label: Avaldatud
+          group_info:
+            label: Avaldatud
+            group_items:
+              1:
+                title: Avaldatud
+              2:
+                title: Avaldamata
+  page_1:
+    display_title: Lehekülg
+    display_options:
+      fields:
+        title:
+          label: Pealkiri
+          separator: ', '
+        status:
+          label: Olek
+          settings:
+            format_custom_false: Avaldamata
+            format_custom_true: Avaldatud
+          separator: ', '
+        owner:
+          label: Autor
+          separator: ', '
+        changed:
+          label: Uuendatud
+          separator: ', '
+        operations:
+          label: Toimingud
+      pager:
+        options:
+          tags:
+            next: 'Järgmine ›'
+            previous: '‹ Eelmine'
+            first: '« Esimene'
+            last: 'Viimane »'
+          expose:
+            items_per_page_label: 'Kirjeid lehel'
+            items_per_page_options_all_label: '- Kõik -'
+            offset_label: Nihe
+      menu:
+        title: Lehed

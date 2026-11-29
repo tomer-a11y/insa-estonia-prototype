@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b9146751-98b0-4a52-b92b-b260088ce9f1
+  default_langcode: et
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: tagasitulek.png
+  uri:
+    -
+      value: 'public://naidis/tagasitulek.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10495
+  status:
+    -
+      value: true

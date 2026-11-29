@@ -1,0 +1,14 @@
+uuid: 1065c429-a760-42ac-8a37-d559ffd048f2
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.administrator
+  module:
+    - user
+id: user_add_role_action.administrator
+label: 'Lisa roll Administraator valitud kasutajatele'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: administrator

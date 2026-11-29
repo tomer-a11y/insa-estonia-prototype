@@ -1,0 +1,10 @@
+uuid: dc804590-12ae-4b7c-a7bc-7ae4014fe637
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: Põhinavigatsioon
+description: 'Saidi sekstsiooni lingid'
+locked: true

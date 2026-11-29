@@ -1,0 +1,14 @@
+uuid: 2b4ed83f-1a0d-4c39-ab46-e38a5d93710c
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_translator
+  module:
+    - user
+id: user_remove_role_action.insa_translator
+label: 'Remove the Tõlkija role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: insa_translator

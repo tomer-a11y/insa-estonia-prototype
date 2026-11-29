@@ -1,0 +1,264 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1efd79c5-3303-46cb-af7f-5c3677e0b4ce
+  bundle: service
+  default_langcode: et
+  depends:
+    de1bf108-5ae6-4035-a483-090e30a8466a: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    9687a185-526b-4a10-9a85-088587a6c638: taxonomy_term
+    392475c1-5436-4098-a1db-7cda0ff8de8e: taxonomy_term
+    1a814e62-f519-48cd-a2ce-23c63ce494f9: taxonomy_term
+    f7b37796-16b9-4e73-8121-1a3898b78234: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele intensiivkursus B1, Jõhvi'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-intensiivkursus-b1-johvi
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Täiskasvanud, kes oskavad eesti keelt A2 tasemel ja saavad õppida päeval.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Jõuad lühikese ajaga B1 tasemele ja saad palju rääkimispraktikat.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: de1bf108-5ae6-4035-a483-090e30a8466a
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: 9687a185-526b-4a10-9a85-088587a6c638
+    -
+      entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  field_language_level:
+    -
+      entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+  field_life_situation:
+    -
+      entity: f7b37796-16b9-4e73-8121-1a3898b78234
+  field_next_step_label:
+    -
+      value: 'Esita taotlus'
+  field_next_step_type:
+    -
+      value: apply
+  field_next_step_url:
+    -
+      uri: 'https://example.com/b1-johvi'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Kolmenädalane intensiivkursus Jõhvis. Õppetöö toimub igal tööpäeval.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Intensive Estonian course B1, Jõhvi'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/intensive-estonian-course-b1-johvi
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Adults who know Estonian at A2 level and can study in the daytime.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You reach B1 level in a short time and get a lot of speaking practice.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: de1bf108-5ae6-4035-a483-090e30a8466a
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 9687a185-526b-4a10-9a85-088587a6c638
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_language_level:
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: Apply
+    field_next_step_type:
+      -
+        value: apply
+    field_next_step_url:
+      -
+        uri: 'https://example.com/b1-johvi'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'A three-week intensive course in Jõhvi. Classes are on every working day.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Интенсивный курс эстонского языка B1, Йыхви'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/intensivnyy-kurs-estonskogo-yazyka-b1-yykhvi
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Взрослые, которые владеют эстонским на уровне A2 и могут учиться днём.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы за короткое время достигнете уровня B1 и получите много разговорной практики.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: de1bf108-5ae6-4035-a483-090e30a8466a
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 9687a185-526b-4a10-9a85-088587a6c638
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_language_level:
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Подать заявку'
+    field_next_step_type:
+      -
+        value: apply
+    field_next_step_url:
+      -
+        uri: 'https://example.com/b1-johvi'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Трёхнедельный интенсивный курс в Йыхви. Занятия проходят каждый рабочий день.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844

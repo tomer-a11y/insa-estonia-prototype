@@ -1,0 +1,13 @@
+uuid: f434607c-b099-4270-a68c-361372514878
+langcode: et
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: N0RDBTqiK4dKoN4p4oW2j0SGWycdHyALUe9M-Ofp89U
+id: node_promote_action
+label: 'Sisu tõstmine esilehele'
+type: node
+plugin: node_promote_action
+configuration: {  }

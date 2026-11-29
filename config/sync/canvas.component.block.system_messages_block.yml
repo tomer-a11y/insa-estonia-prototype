@@ -1,0 +1,22 @@
+uuid: 6c57bcc6-8995-4d51-a0b4-17c8ee56d6f6
+langcode: et
+status: false
+dependencies:
+  module:
+    - system
+active_version: 382bcd34098f0b6a
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_messages_block
+        label: Sõnumid
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: Sõnumid
+id: block.system_messages_block
+provider: system
+source: block
+source_local_id: system_messages_block

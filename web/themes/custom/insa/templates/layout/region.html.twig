@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Theme override for a region: adds a class per region for the page layout.
+ *
+ * @see template_preprocess_region()
+ */
+#}
+{% if content %}
+  <div{{ attributes.addClass('region', 'region--' ~ region|clean_class) }}>
+    {{ content }}
+  </div>
+{% endif %}

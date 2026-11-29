@@ -1,0 +1,19 @@
+uuid: 084a02fb-5a19-4b0d-8f44-f88e8ccfbe61
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_key
+    - taxonomy.vocabulary.target_group
+id: taxonomy_term.target_group.field_key
+field_name: field_key
+entity_type: taxonomy_term
+bundle: target_group
+label: Võti
+description: 'Püsiv masinloetav võti, mida kasutavad kood ja testid: ainult väiketähed, numbrid ja alakriipsud. Ära muuda.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

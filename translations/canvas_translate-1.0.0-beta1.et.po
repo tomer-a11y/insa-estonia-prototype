@@ -1,0 +1,22 @@
+# Estonian translation of Canvas Translate Extension (1.0.0-beta1)
+# Copyright (c) 2026 by the Estonian translation team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Canvas Translate Extension (1.0.0-beta1)\n"
+"POT-Creation-Date: 2026-11-21 23:20+0000\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Language-Team: Estonian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+msgid "Label"
+msgstr "Silt"
+msgid "ID"
+msgstr "ID"
+msgid "Page"
+msgstr "Lehekülg"
+msgid "Source string"
+msgstr "Lähtesõne"

@@ -1,0 +1,91 @@
+# Interface strings of module insa_review, ru.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+msgid ""
+msgstr ""
+"Project-Id-Version: insa_review\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Review reports"
+msgstr "Отчёты для оценщика"
+
+msgid "Read-only reports on the content model, modules, roles and configuration."
+msgstr "Только для чтения: модель контента, модули, роли и конфигурация."
+
+msgid "Content types and fields"
+msgstr "Типы содержимого и поля"
+
+msgid "Modules and themes"
+msgstr "Модули и темы"
+
+msgid "Roles and permissions"
+msgstr "Роли и права"
+
+msgid "Configuration"
+msgstr "Конфигурация"
+
+msgid "View the review reports"
+msgstr "Просмотр отчётов для оценщика"
+
+msgid "Read the content model, modules, roles and permissions, and the configuration at /admin/reports/insa. The reports only read data and change nothing."
+msgstr "Просмотр модели контента, модулей, ролей и прав, а также конфигурации по адресу /admin/reports/insa. Отчёты только читают данные и ничего не меняют."
+
+msgid "Every content type, vocabulary and media type, with its fields."
+msgstr "Все типы содержимого, словари и типы медиа с их полями."
+
+msgid "Every installed module and theme, with its version and origin."
+msgstr "Все установленные модули и темы с версией и происхождением."
+
+msgid "Every role and the permissions it has."
+msgstr "Все роли и их права."
+
+msgid "Every item of the active configuration, shown as YAML."
+msgstr "Все элементы активной конфигурации в формате YAML."
+
+msgid "Report"
+msgstr "Отчёт"
+
+msgid "What it shows"
+msgstr "Что показывает"
+
+msgid "These reports only show information; they change nothing."
+msgstr "Эти отчёты только показывают данные и ничего не меняют."
+
+msgid "Values"
+msgstr "Значений"
+
+msgid "Origin"
+msgstr "Происхождение"
+
+msgid "Drupal core"
+msgstr "Ядро Drupal"
+
+msgid "Custom, made for this site"
+msgstr "Сделан для этого сайта"
+
+msgid "Contributed"
+msgstr "Модуль сообщества"
+
+msgid "Modules (@count)"
+msgstr "Модули (@count)"
+
+msgid "Themes (@count)"
+msgstr "Темы (@count)"
+
+msgid "All permissions: this is the administrator role."
+msgstr "Все права: это роль администратора."
+
+msgid "Restricted"
+msgstr "Ограниченное"
+
+msgid "No permissions."
+msgstr "Прав нет."
+
+msgid "The active configuration, as the site uses it now. Translations are shown with each item."
+msgstr "Активная конфигурация в том виде, в каком сайт использует её сейчас. Переводы показаны у каждого элемента."
+
+msgid "All configuration"
+msgstr "Вся конфигурация"

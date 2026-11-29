@@ -1,0 +1,21 @@
+uuid: 7b7de785-ffcf-461a-9f7f-e60be2ee6e4e
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_icon
+    - taxonomy.vocabulary.life_situation
+  module:
+    - options
+id: taxonomy_term.life_situation.field_icon
+field_name: field_icon
+entity_type: taxonomy_term
+bundle: life_situation
+label: Ikoon
+description: 'Ikoon avalehe kaardil.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

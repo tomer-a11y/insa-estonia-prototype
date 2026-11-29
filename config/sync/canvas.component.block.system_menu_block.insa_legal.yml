@@ -1,0 +1,27 @@
+uuid: e0c4f48f-bfb4-4f4c-a972-7c410acd440f
+langcode: et
+status: false
+dependencies:
+  config:
+    - system.menu.insa_legal
+  module:
+    - system
+active_version: 8c11b65d767b23e5
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:insa_legal'
+        label: 'Õiguslik teave'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Õiguslik teave'
+id: block.system_menu_block.insa_legal
+provider: system
+source: block
+source_local_id: 'system_menu_block:insa_legal'

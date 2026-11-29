@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b548ab72-88ac-4890-b5fa-2486494926b2
+  default_langcode: et
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: eesti-keele-oppimine.png
+  uri:
+    -
+      value: 'public://naidis/eesti-keele-oppimine.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12356
+  status:
+    -
+      value: true

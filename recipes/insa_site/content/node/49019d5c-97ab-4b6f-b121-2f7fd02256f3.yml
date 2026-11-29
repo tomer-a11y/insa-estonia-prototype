@@ -1,0 +1,293 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 49019d5c-97ab-4b6f-b121-2f7fd02256f3
+  bundle: service
+  default_langcode: et
+  depends:
+    a3c52316-625d-4bf9-8f2c-69f4d30460a6: taxonomy_term
+    7b46cb68-24bc-4560-9de3-29b2b3f2f83b: node
+    8023f094-fa96-4075-90ef-347b692d2004: taxonomy_term
+    392475c1-5436-4098-a1db-7cda0ff8de8e: taxonomy_term
+    a1ddbb59-c507-4ab3-8382-04badc8433f3: media
+    8ae95d10-d37f-411b-a229-723079bd0d68: taxonomy_term
+    f7b37796-16b9-4e73-8121-1a3898b78234: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+    0e0b8592-9e8f-4719-bc31-f172b5a7c6aa: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele kursus A2, õhtune, Tartu'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-kursus-a2-ohtune-tartu
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Täiskasvanud, kelle emakeel ei ole eesti keel ja kes oskavad eesti keelt A1 tasemel. Kursus sobib neile, kes töötavad päeval.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Õpid eesti keelt igapäevastes olukordades: poes, arsti juures ja tööl. Kursuse lõpuks oled valmis A2 taseme eksamiks.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: 7b46cb68-24bc-4560-9de3-29b2b3f2f83b
+  field_details:
+    -
+      value: '<p>Kursus kestab 12 nädalat. Tunnid on teisipäeviti ja neljapäeviti kell 18.00–19.30. Rühmas on kuni 14 õppijat.</p>'
+      format: basic_html
+  field_featured:
+    -
+      value: true
+  field_format:
+    -
+      entity: 8023f094-fa96-4075-90ef-347b692d2004
+    -
+      entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  field_image:
+    -
+      entity: a1ddbb59-c507-4ab3-8382-04badc8433f3
+  field_language_level:
+    -
+      entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+  field_life_situation:
+    -
+      entity: f7b37796-16b9-4e73-8121-1a3898b78234
+  field_next_step_label:
+    -
+      value: 'Registreeru kursusele'
+  field_next_step_type:
+    -
+      value: register
+  field_next_step_url:
+    -
+      uri: 'https://example.com/a2-tartu'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Õhtune eesti keele kursus A2 tasemel Tartus. Tunnid on kaks korda nädalas pärast tööpäeva.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+    -
+      entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Estonian course A2, evening, Tartu'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/estonian-course-a2-evening-tartu
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Adults whose first language is not Estonian and who know Estonian at A1 level. The course suits people who work during the day.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You learn Estonian for everyday situations: in a shop, at the doctor’s and at work. By the end of the course you are ready for the A2 exam.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: 7b46cb68-24bc-4560-9de3-29b2b3f2f83b
+    field_details:
+      -
+        value: '<p>The course lasts 12 weeks. Classes are on Tuesdays and Thursdays from 18:00 to 19:30. A group has up to 14 learners.</p>'
+        format: basic_html
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 8023f094-fa96-4075-90ef-347b692d2004
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_image:
+      -
+        entity: a1ddbb59-c507-4ab3-8382-04badc8433f3
+    field_language_level:
+      -
+        entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Register for the course'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/a2-tartu'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'An evening Estonian course at A2 level in Tartu. Classes are twice a week after the working day.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Курс эстонского языка A2, вечерний, Тарту'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/kurs-estonskogo-yazyka-a2-vecherniy-tartu
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Взрослые, для которых эстонский язык не родной и которые владеют им на уровне A1. Курс подходит тем, кто работает днём.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы учите эстонский язык для повседневных ситуаций: в магазине, у врача и на работе. К концу курса вы готовы к экзамену уровня A2.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: 7b46cb68-24bc-4560-9de3-29b2b3f2f83b
+    field_details:
+      -
+        value: '<p>Курс длится 12 недель. Занятия проходят по вторникам и четвергам с 18:00 до 19:30. В группе до 14 учащихся.</p>'
+        format: basic_html
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 8023f094-fa96-4075-90ef-347b692d2004
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_image:
+      -
+        entity: a1ddbb59-c507-4ab3-8382-04badc8433f3
+    field_language_level:
+      -
+        entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Зарегистрироваться на курс'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/a2-tartu'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Вечерний курс эстонского языка уровня A2 в Тарту. Занятия два раза в неделю после рабочего дня.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa

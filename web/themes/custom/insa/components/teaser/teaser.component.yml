@@ -1,0 +1,45 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Teaser
+description: 'A short text with a link to read more, for example about the organisation.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'The topic in a few words.'
+      examples:
+        - 'About us'
+    heading_level:
+      type: integer
+      title: Heading level
+      description: 'Use 2 when the teaser stands alone and 3 inside a section.'
+      enum:
+        - 2
+        - 3
+      examples:
+        - 3
+    text:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Text
+      description: 'One or two sentences.'
+      examples:
+        - 'We help people settle in Estonia, learn Estonian and take part in society.'
+    url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'Where "read more" leads.'
+      examples:
+        - '/et/meist'
+    link_label:
+      type: string
+      title: Link text
+      description: 'Meaningful on its own, for example "Read about our work".'
+      examples:
+        - 'Read about our work'

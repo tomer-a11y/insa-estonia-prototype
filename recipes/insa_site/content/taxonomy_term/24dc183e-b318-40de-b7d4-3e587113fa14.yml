@@ -1,0 +1,112 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 24dc183e-b318-40de-b7d4-3e587113fa14
+  bundle: life_situation
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Saabusin Eestisse'
+  weight:
+    -
+      value: 0
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_card_description:
+    -
+      value: 'Esimesed sammud Eestis: elukoht, dokumendid, töö ja abi kohanemisel.'
+  field_icon:
+    -
+      value: suitcase
+  field_key:
+    -
+      value: arrived
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'I have arrived in Estonia'
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'First steps in Estonia: housing, documents, work and help with settling in.'
+    field_icon:
+      -
+        value: suitcase
+    field_key:
+      -
+        value: arrived
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Я приехал(а) в Эстонию'
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Первые шаги в Эстонии: жильё, документы, работа и помощь в адаптации.'
+    field_icon:
+      -
+        value: suitcase
+    field_key:
+      -
+        value: arrived

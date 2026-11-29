@@ -1,0 +1,44 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Service card
+description: 'A short preview of a service: name, summary, cost and tags, linking to the service page.'
+group: Services
+status: stable
+props:
+  type: object
+  required:
+    - title
+    - url
+  properties:
+    title:
+      type: string
+      title: Service name
+      description: 'The name of the service.'
+      examples:
+        - 'Estonian course A2, evening, Tartu'
+    summary:
+      type: string
+      title: Summary
+      description: 'Two sentences about the service.'
+      examples:
+        - 'An evening course for adults at level A2. Classes twice a week in central Tartu.'
+    url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'The service page.'
+      examples:
+        - '/et/teenused/eesti-keele-kursus-a2'
+    cost:
+      type: string
+      title: Cost
+      description: 'For example "Free".'
+      examples:
+        - 'Free'
+    tags:
+      type: array
+      title: Tags
+      description: 'Short facts such as level, format and city.'
+      items:
+        type: string
+      examples:
+        - ['A2', 'Evening', 'Tartu']

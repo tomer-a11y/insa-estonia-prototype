@@ -1,0 +1,23 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Page title
+description: 'The main heading of the page, with an optional short introduction under it. Use it once per page.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - title
+  properties:
+    title:
+      type: string
+      title: Title
+      description: 'The main heading of the page.'
+      examples:
+        - 'Estonian language courses'
+    lead:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Introduction
+      description: 'One or two sentences that tell the reader what the page offers.'
+      examples:
+        - 'Find a course that fits your level, your schedule and your city.'

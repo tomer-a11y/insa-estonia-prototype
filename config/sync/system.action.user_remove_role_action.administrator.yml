@@ -1,0 +1,14 @@
+uuid: 0032b349-b313-4027-b73f-7515bec713fc
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.administrator
+  module:
+    - user
+id: user_remove_role_action.administrator
+label: 'Remove the Administraator role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: administrator

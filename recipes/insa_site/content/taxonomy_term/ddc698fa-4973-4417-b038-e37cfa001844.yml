@@ -1,0 +1,94 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: ddc698fa-4973-4417-b038-e37cfa001844
+  bundle: target_group
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Muu emakeelega Eesti elanik'
+  weight:
+    -
+      value: 1
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_key:
+    -
+      value: resident_other_language
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Resident with another first language'
+    weight:
+      -
+        value: 1
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: resident_other_language
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Житель Эстонии с другим родным языком'
+    weight:
+      -
+        value: 1
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: resident_other_language

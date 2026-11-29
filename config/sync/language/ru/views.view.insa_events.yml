@@ -1,0 +1,11 @@
+label: Мероприятия
+description: 'Блок предстоящих мероприятий.'
+display:
+  default:
+    display_title: 'По умолчанию'
+    display_options:
+      title: 'Предстоящие мероприятия'
+  upcoming:
+    display_title: 'Предстоящие мероприятия'
+    display_options:
+      block_description: 'Предстоящие мероприятия'

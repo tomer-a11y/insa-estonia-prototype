@@ -1,0 +1,22 @@
+uuid: 6a063eae-7026-4d40-877a-d24a664d9430
+langcode: et
+status: false
+dependencies:
+  module:
+    - insa_core
+active_version: 5dfb89dd1471c9d0
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: insa_translation_notice
+        label: Tõlketeade
+        label_display: '0'
+        provider: insa_core
+    fallback_metadata:
+      slot_definitions: null
+label: Tõlketeade
+id: block.insa_translation_notice
+provider: insa_core
+source: block
+source_local_id: insa_translation_notice

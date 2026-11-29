@@ -1,0 +1,13 @@
+.service-facts {
+  display: grid;
+  gap: var(--insa-space-14);
+  margin-block-end: var(--insa-space-16);
+}
+
+.service-facts__question {
+  margin-block-end: var(--insa-space-05);
+}
+
+.service-facts__answer > :last-child {
+  margin-block-end: 0;
+}

@@ -1,0 +1,12 @@
+{#
+/**
+ * @file
+ * Filter bar: the filters of a list and a live result count.
+ */
+#}
+<div{{ attributes.addClass('filter-bar') }}>
+  <div class="filter-bar__filters">
+    {{ filters }}
+  </div>
+  <p class="filter-bar__count" role="status">{{ result_count_label }}</p>
+</div>

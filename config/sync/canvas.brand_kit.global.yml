@@ -1,0 +1,11 @@
+uuid: ee43a4b8-cc71-42e6-9078-e1ffb71459ba
+langcode: et
+status: true
+dependencies:
+  enforced:
+    module:
+      - canvas
+_core:
+  default_config_hash: 0jybTkVJanZ1dzDEISt8KuVGlp4LQE3Mho6mOlS9VL0
+id: global
+label: 'Global brand kit'

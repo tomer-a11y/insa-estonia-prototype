@@ -1,0 +1,26 @@
+uuid: 92bc6fe9-e872-4a02-be44-300882e1ef40
+langcode: et
+status: true
+dependencies:
+  config:
+    - views.view.insa_services
+  module:
+    - views
+active_version: c1b477ec76fcaa04
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:insa_services-featured'
+        label: 'Esiletõstetud teenused'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Esiletõstetud teenused'
+id: block.views_block.insa_services-featured
+provider: views
+source: block
+source_local_id: 'views_block:insa_services-featured'

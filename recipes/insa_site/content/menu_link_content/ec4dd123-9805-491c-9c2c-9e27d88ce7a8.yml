@@ -1,0 +1,135 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: ec4dd123-9805-491c-9c2c-9e27d88ce7a8
+  bundle: menu_link_content
+  default_langcode: et
+  depends:
+    ba7741e8-1734-4075-ac4b-e88b05df0ed6: canvas_page
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Meist
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: null
+      options: {  }
+      target_uuid: ba7741e8-1734-4075-ac4b-e88b05df0ed6
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 5
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'About INSA'
+    menu_name:
+      -
+        value: main
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: ba7741e8-1734-4075-ac4b-e88b05df0ed6
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 5
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Об INSA'
+    menu_name:
+      -
+        value: main
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: ba7741e8-1734-4075-ac4b-e88b05df0ed6
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 5
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

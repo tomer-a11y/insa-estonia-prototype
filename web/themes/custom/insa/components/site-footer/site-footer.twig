@@ -1,0 +1,24 @@
+{#
+/**
+ * @file
+ * Site footer: life situation links, contacts, organisation name and address.
+ */
+#}
+<div{{ attributes.addClass('site-footer', 'insa-surface-dark') }}>
+  {% if links is not empty %}
+    <div class="site-footer__links">{{ links }}</div>
+  {% endif %}
+  {% if contact is not empty %}
+    <div class="site-footer__contact">{{ contact }}</div>
+  {% endif %}
+  {% if org_name or address %}
+    <div class="site-footer__organisation">
+      {% if org_name %}
+        <p class="site-footer__name">{{ org_name }}</p>
+      {% endif %}
+      {% if address %}
+        <p class="site-footer__address">{{ address|nl2br }}</p>
+      {% endif %}
+    </div>
+  {% endif %}
+</div>

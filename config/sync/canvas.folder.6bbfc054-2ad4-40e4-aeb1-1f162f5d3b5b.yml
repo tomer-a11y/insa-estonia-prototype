@@ -1,0 +1,21 @@
+uuid: 6bbfc054-2ad4-40e4-aeb1-1f162f5d3b5b
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.insa.accordion
+    - canvas.component.sdc.insa.empty-state
+    - canvas.component.sdc.insa.hero
+    - canvas.component.sdc.insa.page-title
+    - canvas.component.sdc.insa.teaser
+    - canvas.component.sdc.insa.text
+name: Content
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.insa.accordion
+  - sdc.insa.empty-state
+  - sdc.insa.hero
+  - sdc.insa.page-title
+  - sdc.insa.teaser
+  - sdc.insa.text

@@ -1,0 +1,19 @@
+uuid: 82f18c05-ee3c-4df2-900b-78401a4e7e2a
+langcode: et
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_booking_url
+field_name: field_booking_url
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

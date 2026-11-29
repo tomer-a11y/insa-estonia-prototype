@@ -1,0 +1,44 @@
+uuid: 24b9d6de-d3b3-40df-9bff-67e99e70b8c6
+langcode: et
+status: true
+dependencies:
+  theme:
+    - insa
+active_version: 3c39ad866d9e7c43
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'More details'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        open:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: false
+          expression: ℹ︎boolean␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        content:
+          title: Content
+          description: 'The text shown when the section is open.'
+label: Accordion
+id: sdc.insa.accordion
+provider: insa
+source: sdc
+source_local_id: 'insa:accordion'

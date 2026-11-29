@@ -1,0 +1,9 @@
+uuid: b8b5885a-8d91-4122-aca1-5556b5c0bc7b
+langcode: et
+status: true
+dependencies: {  }
+name: Keeletase
+vid: language_level
+description: 'Euroopa keeleõppe raamdokumendi tase (A1–C1).'
+weight: 2
+new_revision: false

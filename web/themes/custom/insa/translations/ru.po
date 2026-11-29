@@ -1,0 +1,67 @@
+# Interface strings of theme insa, ru.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+# Strings that already have a Drupal community translation are not repeated here.
+msgid ""
+msgstr ""
+"Project-Id-Version: insa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Book a meeting"
+msgstr "Записаться на встречу"
+
+msgid "Cost"
+msgstr "Стоимость"
+
+msgid "More details"
+msgstr "Подробнее"
+
+msgid "Opening hours"
+msgstr "Часы работы"
+
+msgid "opens an external site"
+msgstr "открывает внешний сайт"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "What do you get?"
+msgstr "Что вы получите?"
+
+msgid "What to do now?"
+msgstr "Что делать дальше?"
+
+msgid "Who is it for?"
+msgstr "Для кого это?"
+
+msgid "1 service found"
+msgid_plural "@count services found"
+msgstr[0] "Найдена @count услуга"
+msgstr[1] "Найдено @count услуги"
+msgstr[2] "Найдено @count услуг"
+
+msgid "Filter services"
+msgstr "Отбор услуг"
+
+msgid "No services match your choices"
+msgstr "Нет услуг, соответствующих вашему выбору"
+
+msgid "Read the news item"
+msgstr "Читать новость"
+
+msgid "Show all services"
+msgstr "Показать все услуги"
+
+msgid "Try removing a filter, or ask a counsellor for help."
+msgstr "Попробуйте убрать один из фильтров или обратитесь за помощью к консультанту."
+
+msgid "Ask a counsellor"
+msgstr "Спросить консультанта"
+
+# The core string "Email" stays English in the Russian community translation.
+msgctxt "contact channel"
+msgid "Email"
+msgstr "Эл. почта"

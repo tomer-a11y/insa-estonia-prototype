@@ -1,0 +1,13 @@
+uuid: 9c0e01a5-afc6-4e07-ae66-c098b44dd19d
+langcode: et
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: VVyUA6PIaVeGtcIbgEWqJ6SYDiJdReBeojFswURFpKs
+id: media_save_action
+label: 'Salvesta meedia'
+type: media
+plugin: 'entity:save_action:media'
+configuration: {  }

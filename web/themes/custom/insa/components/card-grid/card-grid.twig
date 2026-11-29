@@ -1,0 +1,10 @@
+{#
+/**
+ * @file
+ * Card grid: one column on mobile, two from md, two or three from lg.
+ */
+#}
+{% set cols = columns in [2, 3] ? columns : 3 %}
+<div{{ attributes.addClass('card-grid', 'card-grid--' ~ cols) }}>
+  {{ items }}
+</div>

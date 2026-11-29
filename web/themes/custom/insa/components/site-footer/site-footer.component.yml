@@ -1,0 +1,35 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Site footer
+description: 'The bottom of every page: links to the life situations, contacts and the organisation''s name and address.'
+group: Navigation
+status: stable
+props:
+  type: object
+  properties:
+    org_name:
+      type: string
+      title: Organisation name
+      description: 'The name of the organisation.'
+      examples:
+        - 'Integratsiooni Sihtasutus'
+    address:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Address
+      description: 'Postal address; line breaks are kept.'
+      examples:
+        - "Example street 1\n10111 Tallinn"
+slots:
+  links:
+    title: Links
+    description: 'Links to the life situations.'
+  contact:
+    title: Contact
+    description: 'Phone, email and other contact details.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      links: '<ul><li><a href="#">I have arrived in Estonia</a></li><li><a href="#">I am learning Estonian</a></li><li><a href="#">I am returning to Estonia</a></li><li><a href="#">Estonians abroad</a></li><li><a href="#">Take part</a></li></ul>'
+      contact: '<p><a href="tel:+3726000000">+372 600 0000</a></p>'

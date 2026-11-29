@@ -1,0 +1,21 @@
+uuid: 7a7124e2-8f01-4eab-b78b-30695b115096
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_languages
+    - node.type.counselling_point
+  module:
+    - options
+id: node.counselling_point.field_service_languages
+field_name: field_service_languages
+entity_type: node
+bundle: counselling_point
+label: Teeninduskeeled
+description: 'Millistes keeltes nõustatakse.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

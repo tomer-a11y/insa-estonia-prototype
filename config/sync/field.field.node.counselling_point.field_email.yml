@@ -1,0 +1,19 @@
+uuid: 4e1d28d0-a4ba-4978-9a12-143bfbee54e4
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_email
+    - node.type.counselling_point
+id: node.counselling_point.field_email
+field_name: field_email
+entity_type: node
+bundle: counselling_point
+label: E-post
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 29241f8a-77d6-42f1-bf55-af66bb3ea786
+  bundle: image
+  default_langcode: et
+  depends:
+    b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: Maailm
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Joonistus: maakera.'
+      title: ''
+      width: 1200
+      height: 800
+      entity: b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: 'The world'
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Illustration: a globe.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Мир
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Рисунок: земной шар.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb

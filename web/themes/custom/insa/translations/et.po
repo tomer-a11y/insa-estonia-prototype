@@ -1,0 +1,66 @@
+# Interface strings of theme insa, et.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+# Strings that already have a Drupal community translation are not repeated here.
+msgid ""
+msgstr ""
+"Project-Id-Version: insa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: et\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Book a meeting"
+msgstr "Broneeri aeg"
+
+msgid "Cost"
+msgstr "Hind"
+
+msgid "More details"
+msgstr "Lisateave"
+
+msgid "Opening hours"
+msgstr "Lahtiolekuajad"
+
+msgid "opens an external site"
+msgstr "avab välise veebilehe"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "What do you get?"
+msgstr "Mida sa saad?"
+
+msgid "What to do now?"
+msgstr "Mida teha nüüd?"
+
+msgid "Who is it for?"
+msgstr "Kellele see on mõeldud?"
+
+msgid "1 service found"
+msgid_plural "@count services found"
+msgstr[0] "Leiti 1 teenus"
+msgstr[1] "Leiti @count teenust"
+
+msgid "Filter services"
+msgstr "Filtreeri teenuseid"
+
+msgid "No services match your choices"
+msgstr "Sinu valikutele vastavaid teenuseid ei leitud"
+
+msgid "Read the news item"
+msgstr "Loe uudist"
+
+msgid "Show all services"
+msgstr "Näita kõiki teenuseid"
+
+msgid "Try removing a filter, or ask a counsellor for help."
+msgstr "Proovi mõni filter eemaldada või küsi nõustajalt abi."
+
+msgid "Ask a counsellor"
+msgstr "Küsi nõustajalt"
+
+# The core string "Email" stays English in the Russian community translation.
+msgctxt "contact channel"
+msgid "Email"
+msgstr "E-post"

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: d2cb2cb6-0da7-40d6-b52e-e6ef2908d950
+  default_langcode: en
+default:
+  path:
+    -
+      value: /teenused
+  alias:
+    -
+      value: /services
+  status:
+    -
+      value: true

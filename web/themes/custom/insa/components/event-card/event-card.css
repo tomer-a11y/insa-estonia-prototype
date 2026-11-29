@@ -1,0 +1,52 @@
+/* Event card: a TEDI card with a top brand accent; languages are TEDI's
+   secondary tags. */
+.event-card {
+  display: grid;
+  gap: var(--insa-space-05);
+  align-content: start;
+  block-size: 100%;
+  padding: var(--insa-card-padding);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-block-start: var(--insa-border-width-accent) solid var(--insa-color-brand);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.event-card__title {
+  margin: 0;
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+.event-card__date {
+  display: flex;
+  align-items: center;
+  gap: var(--insa-space-05);
+  margin: 0;
+  font-weight: var(--insa-font-weight-bold);
+}
+
+.event-card__venue {
+  margin: 0;
+  color: var(--insa-color-text-secondary);
+}
+
+.event-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--insa-space-03);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.event-card__badge {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+  padding-inline: var(--insa-space-03);
+  border-radius: var(--insa-radius);
+  background-color: var(--insa-color-surface-tertiary);
+  font-size: var(--insa-font-size-small);
+  line-height: var(--insa-line-height-small);
+}

@@ -1,0 +1,21 @@
+uuid: 607f94f6-609b-425b-ac69-b56becfbc5cc
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.event
+  module:
+    - datetime_range
+id: node.event.field_date
+field_name: field_date
+entity_type: node
+bundle: event
+label: Aeg
+description: 'Algus ja lõpp.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: daterange

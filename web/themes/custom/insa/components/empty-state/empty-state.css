@@ -1,0 +1,63 @@
+/* Empty state: TEDI's empty state, centred in a white bordered box; the
+   ways forward are TEDI secondary buttons. */
+.empty-state {
+  display: grid;
+  justify-items: center;
+  gap: var(--insa-space-05);
+  padding: var(--insa-space-10);
+  margin-block-end: var(--insa-space-13);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+  text-align: center;
+}
+
+.empty-state__heading {
+  margin: 0;
+  color: var(--insa-color-brand);
+  font-size: var(--insa-font-size-h3);
+  line-height: var(--insa-line-height-h3);
+}
+
+.empty-state__text {
+  margin: 0;
+  color: var(--insa-color-text-secondary);
+}
+
+.empty-state__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--insa-space-05);
+  margin-block-start: var(--insa-space-05);
+}
+
+.empty-state__actions a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-control-height);
+  padding: var(--insa-button-padding-y) var(--insa-button-padding-x);
+  border: var(--insa-border-width) solid var(--insa-color-border-strong);
+  border-radius: var(--insa-radius-pill);
+  background-color: var(--insa-color-surface);
+  color: var(--insa-color-link);
+  text-decoration: none;
+}
+
+.empty-state__actions a:hover {
+  border-color: var(--insa-color-brand);
+  background-color: var(--insa-color-surface-brand-light);
+  color: var(--insa-color-link-hover);
+}
+
+.empty-state__actions a:active {
+  border-color: var(--insa-color-brand-darker);
+  background-color: var(--insa-color-surface-brand-tint);
+  color: var(--insa-color-brand-darker);
+}
+
+@media (min-width: 48rem) {
+  .empty-state {
+    padding: var(--insa-space-13);
+  }
+}

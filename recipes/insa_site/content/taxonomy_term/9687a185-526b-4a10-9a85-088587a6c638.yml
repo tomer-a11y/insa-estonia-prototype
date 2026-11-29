@@ -1,0 +1,94 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 9687a185-526b-4a10-9a85-088587a6c638
+  bundle: service_format
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Intensiivne
+  weight:
+    -
+      value: 3
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_key:
+    -
+      value: intensive
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: Intensive
+    weight:
+      -
+        value: 3
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: intensive
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: Интенсивный
+    weight:
+      -
+        value: 3
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: intensive

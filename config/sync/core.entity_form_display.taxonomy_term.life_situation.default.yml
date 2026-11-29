@@ -1,0 +1,75 @@
+uuid: e01f8057-5170-4b9a-b872-d5ed1be09d6a
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.life_situation.field_card_description
+    - field.field.taxonomy_term.life_situation.field_icon
+    - field.field.taxonomy_term.life_situation.field_key
+    - taxonomy.vocabulary.life_situation
+  module:
+    - text
+id: taxonomy_term.life_situation.default
+targetEntityType: taxonomy_term
+bundle: life_situation
+mode: default
+content:
+  description:
+    type: text_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_card_description:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_icon:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_key:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 32
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  path: true

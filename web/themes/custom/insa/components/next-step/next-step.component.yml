@@ -1,0 +1,42 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Next step
+description: 'The main action of a service page, for example registering for a course. Answers "What to do now?".'
+group: Services
+status: stable
+props:
+  type: object
+  required:
+    - label
+    - url
+    - type
+  properties:
+    label:
+      type: string
+      title: Button text
+      description: 'What the reader does, for example "Register for the course".'
+      examples:
+        - 'Register for the course'
+    url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'Where the action takes place.'
+      examples:
+        - 'https://example.com/register'
+    type:
+      type: string
+      title: Type of action
+      description: 'Sets the icon of the button.'
+      enum:
+        - register
+        - apply
+        - contact
+        - read
+      examples:
+        - register
+    is_external:
+      type: boolean
+      title: External site
+      description: 'The link leads to another website.'
+      examples:
+        - true

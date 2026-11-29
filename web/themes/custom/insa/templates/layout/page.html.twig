@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * Theme override for a page that no Canvas page variant renders.
+ *
+ * Front-end pages render through the Canvas page variants insa_default and
+ * insa_entity: header, main and footer come from the page-frame component
+ * (docs/DECISIONS.md, D10.1). Drupal uses this template only where no variant
+ * applies, for example in Canvas's own preview of a variant, so it keeps just
+ * the main landmark, the skip link's target. Core puts the status messages
+ * and the main content into the content region.
+ */
+#}
+<main id="main-content" class="page__main" tabindex="-1">
+  <div class="page__container">
+    {{ page.content }}
+  </div>
+</main>

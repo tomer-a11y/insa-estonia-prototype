@@ -1,0 +1,12 @@
+settings:
+  allowed_values:
+    -
+      label: Чемодан
+    -
+      label: Книга
+    -
+      label: Дом
+    -
+      label: Глобус
+    -
+      label: Люди

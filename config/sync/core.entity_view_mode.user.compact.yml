@@ -1,0 +1,13 @@
+uuid: af38905d-e9e3-4ccd-a854-22d3841acf3b
+langcode: et
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: TtD7OuGskOsQfoGyxXkrdtllBpR37J19d5BMQDZWJgA
+id: user.compact
+label: Kompaktne
+description: ''
+targetEntityType: user
+cache: true

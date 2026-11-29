@@ -1,0 +1,29 @@
+{#
+/**
+ * @file
+ * Page frame: header, main and footer landmarks around the page variant's
+ * content. A Canvas page variant replaces page.html.twig, so the landmarks
+ * come from here (docs/DECISIONS.md, D10.1). main#main-content is the skip
+ * link's target.
+ */
+#}
+<div{{ attributes.addClass('page') }}>
+  {# The header sets its own containers, so its bars can span the width. #}
+  <header class="page__header">
+    {{ header }}
+  </header>
+
+  <main id="main-content" class="page__main" tabindex="-1">
+    <div class="page__container">
+      {{ content }}
+    </div>
+  </main>
+
+  {% if footer is not empty %}
+    <footer class="page__footer insa-surface-dark">
+      <div class="page__container">
+        {{ footer }}
+      </div>
+    </footer>
+  {% endif %}
+</div>

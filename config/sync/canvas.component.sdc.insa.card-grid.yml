@@ -1,0 +1,35 @@
+uuid: 0cd956d2-7f09-42ee-952e-d82624747caf
+langcode: et
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - insa
+active_version: 58298b9a3d7c6068
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        columns:
+          required: false
+          field_type: list_integer
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: 3
+          expression: ℹ︎list_integer␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        items:
+          title: Cards
+          description: 'The cards to arrange.'
+label: 'Card grid'
+id: sdc.insa.card-grid
+provider: insa
+source: sdc
+source_local_id: 'insa:card-grid'

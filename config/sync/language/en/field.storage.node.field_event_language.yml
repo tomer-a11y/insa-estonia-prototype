@@ -1,0 +1,10 @@
+settings:
+  allowed_values:
+    -
+      label: Estonian
+    -
+      label: English
+    -
+      label: Russian
+    -
+      label: Other

@@ -1,0 +1,10 @@
+uuid: 058321ff-af27-439e-b0e4-144afe05a57a
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: BCM-vV1zzRaLHN18dqAR_CuGOj8AFJvTx7BKl_8Gcxc
+id: tools
+label: Tööriistad
+description: 'Kasutaja tööriistalingid, mida lisavad sageli moodulid'
+locked: true

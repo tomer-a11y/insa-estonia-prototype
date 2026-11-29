@@ -1,0 +1,13 @@
+uuid: a3f82b41-e8a5-4001-90c8-7d069af31735
+langcode: et
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: FrZy1tmuXJcOxhXlBoI1Hsnen5TT-9OCC1iolWH84go
+id: media_delete_action
+label: 'Kustuta meedia'
+type: media
+plugin: 'entity:delete_action:media'
+configuration: {  }

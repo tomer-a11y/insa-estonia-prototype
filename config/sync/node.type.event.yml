@@ -1,0 +1,17 @@
+uuid: 574f5dfb-694a-4435-a71c-0fc63da01e40
+langcode: et
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Sündmus
+type: event
+description: 'Üritus, kursuse kohtumine või infopäev kindlal ajal.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

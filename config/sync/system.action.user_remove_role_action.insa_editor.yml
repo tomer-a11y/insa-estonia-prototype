@@ -1,0 +1,14 @@
+uuid: 6390a27c-7c74-4dbb-8bf9-c0a04fc743ff
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_editor
+  module:
+    - user
+id: user_remove_role_action.insa_editor
+label: 'Remove the Toimetaja role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: insa_editor

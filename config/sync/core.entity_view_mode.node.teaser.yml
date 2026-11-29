@@ -1,0 +1,13 @@
+uuid: e215e39f-5829-48b6-b57c-e93cd324daaf
+langcode: et
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: KgGJDZFpMaz_8bTv6fN1bXS3Qi5LWmRJI9R53kEGsNQ
+id: node.teaser
+label: Juhtlõik
+description: ''
+targetEntityType: node
+cache: true

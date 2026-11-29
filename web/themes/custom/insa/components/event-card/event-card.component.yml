@@ -1,0 +1,43 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Event card
+description: 'A short preview of an upcoming event: name, date, place and languages.'
+group: Services
+status: stable
+props:
+  type: object
+  required:
+    - date_text
+  properties:
+    title:
+      type: string
+      title: Event name
+      description: 'The name of the event. Leave it out on the event''s own page, where the page title names it.'
+      examples:
+        - 'Information day for newcomers'
+    date_text:
+      type: string
+      title: Date and time
+      description: 'Written out, for example "12 March 2027, 17:00–19:00".'
+      examples:
+        - '12 March 2027, 17:00–19:00'
+    venue:
+      type: string
+      title: Venue
+      description: 'Where the event takes place.'
+      examples:
+        - 'Tartu Public Library, Kompanii 3'
+    url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'The event page. Without it, the name is not a link.'
+      examples:
+        - '/et/sundmused/infopaev'
+    language_badges:
+      type: array
+      title: Languages
+      description: 'The languages of the event.'
+      items:
+        type: string
+      examples:
+        - ['Estonian', 'Russian']

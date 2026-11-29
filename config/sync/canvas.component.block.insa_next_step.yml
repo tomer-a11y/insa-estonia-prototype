@@ -1,0 +1,22 @@
+uuid: cc0d8277-f7f1-4280-a6ec-dca791c4aebd
+langcode: et
+status: true
+dependencies:
+  module:
+    - insa_core
+active_version: b9d2ba0a6d7ca184
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: insa_next_step
+        label: 'Järgmine samm'
+        label_display: '0'
+        provider: insa_core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Järgmine samm'
+id: block.insa_next_step
+provider: insa_core
+source: block
+source_local_id: insa_next_step

@@ -1,0 +1,7 @@
+.text {
+  margin-block-end: var(--insa-space-13);
+}
+
+.text > :last-child {
+  margin-block-end: 0;
+}

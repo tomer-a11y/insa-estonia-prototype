@@ -1,0 +1,41 @@
+{#
+/**
+ * @file
+ * Contact block: counselling channels with text labels.
+ */
+#}
+<div{{ attributes.addClass('contact-block') }}>
+  <h2 class="contact-block__heading">{{ heading }}</h2>
+  {% if phone or email or booking_url %}
+  <ul class="contact-block__channels">
+    {% if phone %}
+      <li class="contact-block__channel">
+        <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-phone"></use></svg>
+        <span class="contact-block__label">{{ 'Phone'|t }}:</span>
+        <a href="tel:{{ phone|replace({' ': ''}) }}">{{ phone }}</a>
+      </li>
+    {% endif %}
+    {% if email %}
+      <li class="contact-block__channel">
+        <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-email"></use></svg>
+        <span class="contact-block__label">{{ 'Email'|t({}, {'context': 'contact channel'}) }}:</span>
+        <a href="mailto:{{ email }}">{{ email }}</a>
+      </li>
+    {% endif %}
+    {% if booking_url %}
+      <li class="contact-block__channel">
+        <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-arrow-right"></use></svg>
+        <a href="{{ booking_url }}">{{ 'Book a meeting'|t }}</a>
+      </li>
+    {% endif %}
+  </ul>
+  {% endif %}
+  {% if hours %}
+    <h3 class="contact-block__subheading">{{ 'Opening hours'|t }}</h3>
+    <p class="contact-block__hours">{{ hours|nl2br }}</p>
+  {% endif %}
+  {% if languages is not empty %}
+    <h3 class="contact-block__subheading">{{ 'Languages'|t }}</h3>
+    <p class="contact-block__languages">{{ languages|join(', ') }}</p>
+  {% endif %}
+</div>

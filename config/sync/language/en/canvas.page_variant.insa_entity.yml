@@ -1,0 +1,44 @@
+label: 'INSA – content'
+description: 'Pages of content templates and Canvas pages, which show their own title; with the translation notice.'
+component_tree:
+  f51c0db1-4964-4458-90e7-059c850a0a6f:
+    inputs:
+      label: 'Site name'
+  ee23513d-79f8-4566-8c5f-387146562170:
+    inputs:
+      label: 'Main menu'
+  b1a1bdab-9a33-459c-b4c7-9e67852cace1:
+    inputs:
+      label: 'Language switcher'
+  5b7caa74-b6da-4804-beb3-9404bf96bec9:
+    inputs:
+      label: Messages
+  64fb313a-292a-41d3-871e-5c1abaad84a8:
+    inputs:
+      label: Tabs
+  c241ed79-e567-4ca4-8fcb-59c45e892d01:
+    inputs:
+      label: Actions
+  601ff2ea-25e8-4ca9-8729-f61c4f262cde:
+    inputs:
+      label: 'Translation notice'
+  e53b1ebb-a69a-43eb-9b0f-c2968b4115bc:
+    inputs:
+      address: |-
+        Sample street 1
+        10111 Tallinn, Estonia
+  72018a0c-9d90-4e44-bc81-7b4ae6f46be7:
+    inputs:
+      label: 'Life situations'
+  bfed84fa-c6db-4478-9646-e66142c2c0ac:
+    inputs:
+      text:
+        value: '<p>Sample contact: <a href="mailto:info@example.com">info@example.com</a></p>'
+  31379c3f-d492-4a2c-af8b-0baee4fe3830:
+    inputs:
+      contact_label: Contact
+      contact_url:
+        uri: /en/counselling/counselling-line
+  f300050f-dac8-418f-bb89-f10cdaed87d2:
+    inputs:
+      label: 'Legal information'

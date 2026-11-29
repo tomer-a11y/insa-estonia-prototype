@@ -1,0 +1,48 @@
+uuid: fcf07bdc-109d-4fe4-b4fe-5a5e846d9830
+langcode: et
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.service.field_audience_text
+    - field.field.node.service.field_benefit_text
+    - field.field.node.service.field_city
+    - field.field.node.service.field_cost
+    - field.field.node.service.field_counselling_point
+    - field.field.node.service.field_details
+    - field.field.node.service.field_featured
+    - field.field.node.service.field_format
+    - field.field.node.service.field_image
+    - field.field.node.service.field_language_level
+    - field.field.node.service.field_life_situation
+    - field.field.node.service.field_next_step_label
+    - field.field.node.service.field_next_step_type
+    - field.field.node.service.field_next_step_url
+    - field.field.node.service.field_summary
+    - field.field.node.service.field_target_group
+    - node.type.service
+id: node.service.teaser
+targetEntityType: node
+bundle: service
+mode: teaser
+content: {  }
+hidden:
+  content_moderation_control: true
+  field_audience_text: true
+  field_benefit_text: true
+  field_city: true
+  field_cost: true
+  field_counselling_point: true
+  field_details: true
+  field_featured: true
+  field_format: true
+  field_image: true
+  field_language_level: true
+  field_life_situation: true
+  field_next_step_label: true
+  field_next_step_type: true
+  field_next_step_url: true
+  field_summary: true
+  field_target_group: true
+  langcode: true
+  links: true

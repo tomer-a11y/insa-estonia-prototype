@@ -1,0 +1,10 @@
+settings:
+  allowed_values:
+    -
+      label: Register
+    -
+      label: Apply
+    -
+      label: Contact
+    -
+      label: Read

@@ -1,0 +1,55 @@
+/* Accordion: TEDI's accordion, on a native details/summary (works without
+   JavaScript). The open state shows the content below a separator. */
+.accordion {
+  margin-block-end: var(--insa-space-13);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.accordion__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--insa-space-10);
+  min-block-size: var(--insa-control-height);
+  padding: var(--insa-space-10);
+  border-radius: calc(var(--insa-radius-card) - var(--insa-border-width));
+  color: var(--insa-color-text-secondary);
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion__summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion__summary:hover {
+  background-color: var(--insa-color-surface-brand-light);
+}
+
+.accordion__summary:active {
+  background-color: var(--insa-color-surface-brand-tint);
+}
+
+.accordion[open] .accordion__summary {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+  border-block-end: var(--insa-border-width) solid var(--insa-color-border);
+}
+
+.accordion__icon {
+  color: var(--insa-color-brand);
+}
+
+.accordion[open] .accordion__icon {
+  transform: rotate(180deg);
+}
+
+.accordion__content {
+  padding: var(--insa-space-10);
+}
+
+.accordion__content > :last-child {
+  margin-block-end: 0;
+}

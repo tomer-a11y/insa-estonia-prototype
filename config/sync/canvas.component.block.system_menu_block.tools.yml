@@ -1,0 +1,27 @@
+uuid: 38e139d2-6920-44d9-97e0-39664cf771a7
+langcode: et
+status: false
+dependencies:
+  config:
+    - system.menu.tools
+  module:
+    - system
+active_version: c9478ac01f669342
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:tools'
+        label: Tööriistad
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: Tööriistad
+id: block.system_menu_block.tools
+provider: system
+source: block
+source_local_id: 'system_menu_block:tools'

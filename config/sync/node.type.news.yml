@@ -1,0 +1,17 @@
+uuid: fd20f082-8ca8-485e-bcd1-adc833a98b76
+langcode: et
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Uudis
+type: news
+description: 'Lühiuudis avalehele.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

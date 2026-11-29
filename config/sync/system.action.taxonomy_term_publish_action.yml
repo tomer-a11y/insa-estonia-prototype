@@ -1,0 +1,13 @@
+uuid: 35c0f569-f10e-4eb7-b1ef-fe07e36476d1
+langcode: et
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: DoVt_VGgVLcDD4XmVbSFzr0K17SJy9imFiYusKkJBgY
+id: taxonomy_term_publish_action
+label: 'Avalda klassifikaatori termin'
+type: taxonomy_term
+plugin: 'entity:publish_action:taxonomy_term'
+configuration: {  }

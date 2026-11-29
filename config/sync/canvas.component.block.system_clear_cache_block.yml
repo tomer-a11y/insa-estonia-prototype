@@ -1,0 +1,22 @@
+uuid: 3925bef6-6c01-43b2-b690-0f2d7641eefb
+langcode: et
+status: false
+dependencies:
+  module:
+    - system
+active_version: 6c705149412f050a
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_clear_cache_block
+        label: 'Vahemälu tühjendamine'
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: 'Vahemälu tühjendamine'
+id: block.system_clear_cache_block
+provider: system
+source: block
+source_local_id: system_clear_cache_block

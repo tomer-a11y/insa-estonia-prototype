@@ -1,0 +1,51 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Contact block
+description: 'Counselling contacts: phone, email, booking link, opening hours and languages.'
+group: Contact
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'For example the name of the counselling point.'
+      examples:
+        - 'Counselling line'
+    phone:
+      type: string
+      title: Phone
+      description: 'Written as people dial it, for example "+372 600 0000".'
+      examples:
+        - '+372 600 0000'
+    email:
+      type: string
+      format: email
+      title: Email
+      description: 'The email address for questions.'
+      examples:
+        - 'info@example.com'
+    booking_url:
+      type: string
+      format: uri-reference
+      title: Booking link
+      description: 'Where to book a meeting.'
+      examples:
+        - 'https://example.com/book'
+    hours:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Opening hours
+      description: 'Plain text; line breaks are kept.'
+      examples:
+        - 'Mon–Fri 9:00–17:00'
+    languages:
+      type: array
+      title: Languages
+      description: 'The languages counselling is offered in.'
+      items:
+        type: string
+      examples:
+        - ['Estonian', 'English', 'Russian']

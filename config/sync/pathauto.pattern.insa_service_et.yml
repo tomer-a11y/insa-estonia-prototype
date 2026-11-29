@@ -1,0 +1,33 @@
+uuid: 2a6b3702-bd4a-4b07-84ae-28fe220a6974
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - language
+    - node
+id: insa_service_et
+label: 'Teenus – eesti'
+type: 'canonical_entities:node'
+pattern: '/teenused/[node:title]'
+selection_criteria:
+  56d3314a-4938-4610-903b-1dfc658f2199:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+  4243e596-ed28-4ddf-aa85-9eeed797cc56:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      et: et
+selection_logic: and
+weight: 0
+relationships:
+  'node:langcode:language':
+    label: Language

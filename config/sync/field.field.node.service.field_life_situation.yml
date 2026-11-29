@@ -1,0 +1,25 @@
+uuid: 327bbe78-3a1f-4210-b706-e518b3a3ddd2
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_life_situation
+    - node.type.service
+    - taxonomy.vocabulary.life_situation
+id: node.service.field_life_situation
+field_name: field_life_situation
+entity_type: node
+bundle: service
+label: Elusündmus
+description: 'Millise elusündmuse alla teenus kuulub. Kasutatakse avalehe kaartidel, teenuste filtris ja lehe asukohareal.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      life_situation: life_situation
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,254 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3473acac-9557-4bc1-90de-4ff871da5fb9
+  bundle: service
+  default_langcode: et
+  depends:
+    dc622900-85c4-4cc9-a208-1f24fbadd9e1: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    392475c1-5436-4098-a1db-7cda0ff8de8e: taxonomy_term
+    4e7c5f30-7925-42b7-b10b-65db4b87f611: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+    c1540ddb-daf9-43d1-8457-2e227dc6d862: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Vabatahtlik töö kogukonnas, Pärnu'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/vabatahtlik-too-kogukonnas-parnu
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Kõik Pärnus elavad täiskasvanud, kes tahavad kaasa lüüa.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Saad uusi tutvusi, kogemusi ja võimaluse eesti keelt igapäevaselt kasutada.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: dc622900-85c4-4cc9-a208-1f24fbadd9e1
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  field_life_situation:
+    -
+      entity: 4e7c5f30-7925-42b7-b10b-65db4b87f611
+  field_next_step_label:
+    -
+      value: 'Võta ühendust'
+  field_next_step_type:
+    -
+      value: contact
+  field_next_step_url:
+    -
+      title: null
+      options: {  }
+      target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_summary:
+    -
+      value: 'Leia vabatahtlik töö Pärnu kogukonnas ja harjuta samal ajal eesti keelt.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+    -
+      entity: c1540ddb-daf9-43d1-8457-2e227dc6d862
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Volunteering in the community, Pärnu'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/volunteering-community-parnu
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>All adults living in Pärnu who want to take part.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You meet new people, gain experience and use Estonian every day.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: dc622900-85c4-4cc9-a208-1f24fbadd9e1
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_life_situation:
+      -
+        entity: 4e7c5f30-7925-42b7-b10b-65db4b87f611
+    field_next_step_label:
+      -
+        value: 'Get in touch'
+    field_next_step_type:
+      -
+        value: contact
+    field_next_step_url:
+      -
+        title: null
+        options: {  }
+        target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_summary:
+      -
+        value: 'Find volunteer work in the Pärnu community and practise Estonian at the same time.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: c1540ddb-daf9-43d1-8457-2e227dc6d862
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Волонтёрство в сообществе, Пярну'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/volontyorstvo-v-soobshchestve-pyarnu
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Все взрослые, живущие в Пярну, которые хотят участвовать.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы заведёте новые знакомства, получите опыт и сможете каждый день говорить по-эстонски.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: dc622900-85c4-4cc9-a208-1f24fbadd9e1
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_life_situation:
+      -
+        entity: 4e7c5f30-7925-42b7-b10b-65db4b87f611
+    field_next_step_label:
+      -
+        value: Связаться
+    field_next_step_type:
+      -
+        value: contact
+    field_next_step_url:
+      -
+        title: null
+        options: {  }
+        target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_summary:
+      -
+        value: 'Найдите волонтёрскую работу в сообществе Пярну и одновременно практикуйте эстонский язык.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: c1540ddb-daf9-43d1-8457-2e227dc6d862

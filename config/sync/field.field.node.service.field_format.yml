@@ -1,0 +1,25 @@
+uuid: d6ec749a-010e-4971-809d-5f590e2647ad
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_format
+    - node.type.service
+    - taxonomy.vocabulary.service_format
+id: node.service.field_format
+field_name: field_format
+entity_type: node
+bundle: service
+label: 'Teenuse vorm'
+description: 'Kuidas teenust pakutakse.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      service_format: service_format
+    auto_create: false
+field_type: entity_reference

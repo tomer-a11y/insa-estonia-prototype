@@ -1,0 +1,22 @@
+uuid: d5a670be-3832-4032-bbbb-293d61bf6184
+langcode: et
+status: false
+dependencies:
+  module:
+    - system
+active_version: bea7738f090b29d1
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_powered_by_block
+        label: 'Süsteemimootor Drupal'
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: 'Süsteemimootor Drupal'
+id: block.system_powered_by_block
+provider: system
+source: block
+source_local_id: system_powered_by_block

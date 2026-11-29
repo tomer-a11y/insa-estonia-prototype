@@ -1,0 +1,19 @@
+uuid: cca2e30f-d1dc-4776-ba41-5b21ec1c4efc
+langcode: et
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_registration_url
+field_name: field_registration_url
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

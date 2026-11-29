@@ -1,0 +1,32 @@
+uuid: 2eab9e47-1f98-4f6f-b1e7-9c4fb9323386
+langcode: et
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.event.field_city
+    - field.field.node.event.field_date
+    - field.field.node.event.field_event_language
+    - field.field.node.event.field_pesa_id
+    - field.field.node.event.field_registration_url
+    - field.field.node.event.field_summary
+    - field.field.node.event.field_target_group
+    - field.field.node.event.field_venue
+    - node.type.event
+id: node.event.teaser
+targetEntityType: node
+bundle: event
+mode: teaser
+content: {  }
+hidden:
+  content_moderation_control: true
+  field_city: true
+  field_date: true
+  field_event_language: true
+  field_pesa_id: true
+  field_registration_url: true
+  field_summary: true
+  field_target_group: true
+  field_venue: true
+  langcode: true
+  links: true

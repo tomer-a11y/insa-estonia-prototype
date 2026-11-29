@@ -1,0 +1,23 @@
+display:
+  default:
+    display_title: Vaikimisi
+    display_options:
+      pager:
+        options:
+          tags:
+            next: ››
+          expose:
+            items_per_page_label: 'Kirjeid lehel'
+            items_per_page_options_all_label: '- Kõik -'
+            offset_label: Nihe
+      exposed_form:
+        options:
+          submit_button: Rakenda
+          reset_button_label: Tühjenda
+          exposed_sorts_label: 'Sorteerimise alus'
+          sort_asc_label: Kasvav
+          sort_desc_label: Kahanev
+  block_1:
+    display_title: Plokk
+  page_1:
+    display_title: Lehekülg

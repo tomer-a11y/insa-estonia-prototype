@@ -1,0 +1,13 @@
+uuid: c95bf810-629b-4d40-b10e-fa85cc910aad
+langcode: et
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: nh83qNNrmWE-CDdHz2MdFOAk60T9mzv3R-MaKfZR2jw
+id: media_publish_action
+label: 'Avalda meedia'
+type: media
+plugin: 'entity:publish_action:media'
+configuration: {  }

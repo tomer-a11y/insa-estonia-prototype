@@ -1,0 +1,89 @@
+uuid: 6377bc5e-bfa0-47df-af6c-f998065db66c
+langcode: et
+status: true
+dependencies:
+  module:
+    - link
+  theme:
+    - insa
+active_version: 61b91a3c0f9bc317
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        title:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Estonian course A2, evening, Tartu'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        summary:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'An evening course for adults at level A2. Classes twice a week in central Tartu.'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        url:
+          required: true
+          field_type: link
+          field_storage_settings: {  }
+          field_instance_settings:
+            title: 0
+            link_type: 17
+          field_widget: link_default
+          default_value:
+            -
+              uri: /et/teenused/eesti-keele-kursus-a2
+              options: {  }
+          expression: ℹ︎link␟url
+          derived_schema_metadata:
+            string_shape:
+              format: uri-reference
+        cost:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Free
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        tags:
+          required: false
+          field_type: string
+          cardinality: -1
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: A2
+            -
+              value: Evening
+            -
+              value: Tartu
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Service card'
+id: sdc.insa.service-card
+provider: insa
+source: sdc
+source_local_id: 'insa:service-card'

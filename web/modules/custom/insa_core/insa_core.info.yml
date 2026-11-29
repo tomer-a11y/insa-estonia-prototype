@@ -1,0 +1,8 @@
+name: 'INSA core'
+type: module
+description: 'Site-specific functionality of the Integratsiooni Sihtasutus sample website: the component library page, Canvas template helpers, the translation notice, security headers and content model rules.'
+package: INSA
+core_version_requirement: ^11.3
+# Interface strings of this module (docs/SPEC.md, section 5), read locally (D3.4).
+'interface translation project': insa_core
+'interface translation server pattern': modules/custom/insa_core/translations/%language.po

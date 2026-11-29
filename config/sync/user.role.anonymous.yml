@@ -1,0 +1,16 @@
+uuid: 6118ab80-ca8a-4bfc-928e-d301982c3012
+langcode: et
+status: true
+dependencies:
+  module:
+    - media
+    - system
+_core:
+  default_config_hash: j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow
+id: anonymous
+label: 'Anonüümne kasutaja'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'view media'

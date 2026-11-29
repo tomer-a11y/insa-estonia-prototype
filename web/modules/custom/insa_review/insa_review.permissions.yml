@@ -1,0 +1,3 @@
+view insa review reports:
+  title: 'View the review reports'
+  description: 'Read the content model, modules, roles and permissions, and the configuration at /admin/reports/insa. The reports only read data and change nothing.'

@@ -1,0 +1,21 @@
+uuid: 31da66bf-3a48-434b-b5dc-a105b6dc89cf
+langcode: et
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: taxonomy_term.field_key
+field_name: field_key
+entity_type: taxonomy_term
+type: string
+settings:
+  max_length: 64
+  case_sensitive: true
+  is_ascii: true
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

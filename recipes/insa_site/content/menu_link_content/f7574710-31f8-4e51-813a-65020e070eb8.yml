@@ -1,0 +1,133 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: f7574710-31f8-4e51-813a-65020e070eb8
+  bundle: menu_link_content
+  default_langcode: et
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Õpin eesti keelt'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      uri: 'internal:/teenused?life_situation=learning'
+      title: null
+      options: {  }
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: true
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'I am learning Estonian'
+    menu_name:
+      -
+        value: footer
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=learning'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 1
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Я учу эстонский язык'
+    menu_name:
+      -
+        value: footer
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=learning'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 1
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

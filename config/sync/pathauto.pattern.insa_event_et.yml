@@ -1,0 +1,33 @@
+uuid: f98f4dc9-5b72-4214-88da-c393fb21c692
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.event
+  module:
+    - language
+    - node
+id: insa_event_et
+label: 'Sündmus – eesti'
+type: 'canonical_entities:node'
+pattern: '/sundmused/[node:title]'
+selection_criteria:
+  d8d29af1-5364-4b6f-b97f-332f4c1767b2:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      event: event
+  18ba87e5-22dd-449f-a5fd-5b90f39754ba:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      et: et
+selection_logic: and
+weight: 3
+relationships:
+  'node:langcode:language':
+    label: Language

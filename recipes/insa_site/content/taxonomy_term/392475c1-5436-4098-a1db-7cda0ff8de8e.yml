@@ -1,0 +1,94 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  bundle: service_format
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Kohapeal
+  weight:
+    -
+      value: 0
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_key:
+    -
+      value: in_person
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'In person'
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: in_person
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: Очно
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: in_person

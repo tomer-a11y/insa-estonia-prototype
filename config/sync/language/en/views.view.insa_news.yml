@@ -1,0 +1,11 @@
+label: News
+description: 'Block of the latest news.'
+display:
+  default:
+    display_title: Default
+    display_options:
+      title: News
+  latest:
+    display_title: 'Latest news'
+    display_options:
+      block_description: 'Latest news'

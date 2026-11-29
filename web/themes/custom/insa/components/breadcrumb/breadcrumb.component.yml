@@ -1,0 +1,30 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Breadcrumb
+description: 'Shows where the page sits in the site, from the home page to the current page.'
+group: Navigation
+status: stable
+noUi: true
+props:
+  type: object
+  required:
+    - items
+  properties:
+    items:
+      type: array
+      title: Items
+      description: 'From the home page to the current page. Every item has a label; all except the last have a URL.'
+      items:
+        type: object
+        properties:
+          label:
+            type: string
+            title: Label
+          url:
+            type: string
+            title: Link address
+      examples:
+        - - label: 'Home'
+            url: '/et'
+          - label: 'I am learning Estonian'
+            url: '/et/teenused?life_situation=learning'
+          - label: 'Estonian course A2, evening, Tartu'

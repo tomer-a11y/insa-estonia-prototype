@@ -1,0 +1,45 @@
+label: Услуги
+description: 'Список услуг с фильтрами и блоки избранных и связанных услуг.'
+display:
+  default:
+    display_title: 'По умолчанию'
+    display_options:
+      title: Услуги
+      pager:
+        options:
+          tags:
+            previous: '‹ Назад'
+            next: 'Вперёд ›'
+            first: '« В начало'
+            last: 'В конец »'
+      exposed_form:
+        options:
+          submit_button: 'Показать услуги'
+  page_1:
+    display_title: 'Список услуг'
+    display_options:
+      filters:
+        life_situation:
+          expose:
+            label: 'Жизненная ситуация'
+        level:
+          expose:
+            label: 'Уровень языка'
+        format:
+          expose:
+            label: Формат
+        city:
+          expose:
+            label: Город
+      header:
+        intro:
+          content:
+            value: '<p>Найдите подходящую услугу. Уточните результаты по жизненной ситуации, уровню языка, формату или городу.</p>'
+  featured:
+    display_title: 'Избранные услуги'
+    display_options:
+      block_description: 'Избранные услуги'
+  related:
+    display_title: 'Связанные услуги'
+    display_options:
+      block_description: 'Связанные услуги'

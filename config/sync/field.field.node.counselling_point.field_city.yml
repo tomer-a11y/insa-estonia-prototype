@@ -1,0 +1,25 @@
+uuid: d8f28684-9bdd-41fd-aa33-946ae3effd93
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_city
+    - node.type.counselling_point
+    - taxonomy.vocabulary.city
+id: node.counselling_point.field_city
+field_name: field_city
+entity_type: node
+bundle: counselling_point
+label: Linn
+description: 'Kus nõustamispunkt asub.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      city: city
+    auto_create: false
+field_type: entity_reference

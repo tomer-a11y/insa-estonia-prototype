@@ -1,0 +1,17 @@
+name: INSA
+type: theme
+description: 'Theme for the Integratsiooni Sihtasutus sample website: TEDI design tokens, accessible page layout and the Single Directory Component library.'
+core_version_requirement: ^11.3
+base theme: false
+libraries:
+  - insa/global
+# Pages render through Canvas page variants (docs/DECISIONS.md, D10.1); the
+# block layout keeps only the region Drupal requires.
+regions:
+  content: Content
+features:
+  - name
+# Interface strings of the theme and its components (docs/SPEC.md, section 5).
+# Locale reads them locally, like the files in /translations (D3.4).
+'interface translation project': insa
+'interface translation server pattern': themes/custom/insa/translations/%language.po

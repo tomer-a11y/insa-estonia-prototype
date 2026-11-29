@@ -1,0 +1,33 @@
+uuid: 599a5c9d-57a7-46eb-a366-e5ce553de9d8
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - language
+    - node
+id: insa_service_en
+label: 'Teenus – inglise'
+type: 'canonical_entities:node'
+pattern: '/services/[node:title]'
+selection_criteria:
+  2dd37dd5-3d87-471d-871b-53a0712b7ecd:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+  61d98b9a-15d4-40a1-bfb0-44d99438982b:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      en: en
+selection_logic: and
+weight: 1
+relationships:
+  'node:langcode:language':
+    label: Language

@@ -1,0 +1,43 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Life situation card
+description: 'An entry point into a life situation, for example "I am learning Estonian". Leads to the services for that situation.'
+group: Services
+status: stable
+props:
+  type: object
+  required:
+    - title
+    - icon
+    - url
+  properties:
+    title:
+      type: string
+      title: Title
+      description: 'The life situation in the reader''s words.'
+      examples:
+        - 'I am learning Estonian'
+    description:
+      type: string
+      title: Description
+      description: 'What the reader finds behind the card, in one sentence.'
+      examples:
+        - 'Find an Estonian course, self-study materials and chances to practise.'
+    icon:
+      type: string
+      title: Icon
+      description: 'A picture that supports the title.'
+      enum:
+        - suitcase
+        - book
+        - house
+        - globe
+        - people
+      examples:
+        - book
+    url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'The service list filtered by this life situation.'
+      examples:
+        - '/et/teenused?life_situation=learning'

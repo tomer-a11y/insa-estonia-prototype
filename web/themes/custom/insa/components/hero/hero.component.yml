@@ -1,0 +1,38 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Hero
+description: 'The opening of a page: a heading that says what the page is for, a short text, and optional actions and image.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'Say in one sentence what the reader can do here.'
+      examples:
+        - 'Information and services for people who live in Estonia or are moving back'
+    text:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Text
+      description: 'A short explanation under the heading.'
+      examples:
+        - 'Find language courses, counselling and support for your life situation, in Estonian, English or Russian.'
+    image:
+      type: object
+      title: Image
+      description: 'Optional image next to the text. Describe it in the alternative text, or leave that empty if it is decorative.'
+      $ref: json-schema-definitions://canvas.module/image
+slots:
+  actions:
+    title: Actions
+    description: 'Optional buttons or links under the text.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      actions: '<a href="#">See all services</a>'

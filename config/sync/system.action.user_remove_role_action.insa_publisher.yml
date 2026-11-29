@@ -1,0 +1,14 @@
+uuid: 43367496-933e-4701-b634-f4ac9ba6c529
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_publisher
+  module:
+    - user
+id: user_remove_role_action.insa_publisher
+label: 'Remove the Avaldaja role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: insa_publisher

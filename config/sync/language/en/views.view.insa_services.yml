@@ -1,0 +1,45 @@
+label: Services
+description: 'Service list with filters, and blocks of featured and related services.'
+display:
+  default:
+    display_title: Default
+    display_options:
+      title: Services
+      pager:
+        options:
+          tags:
+            previous: '‹ Previous'
+            next: 'Next ›'
+            first: '« First'
+            last: 'Last »'
+      exposed_form:
+        options:
+          submit_button: 'Show services'
+  page_1:
+    display_title: 'Service list'
+    display_options:
+      filters:
+        life_situation:
+          expose:
+            label: 'Life situation'
+        level:
+          expose:
+            label: 'Language level'
+        format:
+          expose:
+            label: Format
+        city:
+          expose:
+            label: City
+      header:
+        intro:
+          content:
+            value: '<p>Find a service that suits you. Narrow the results by life situation, language level, format or city.</p>'
+  featured:
+    display_title: 'Featured services'
+    display_options:
+      block_description: 'Featured services'
+  related:
+    display_title: 'Related services'
+    display_options:
+      block_description: 'Related services'

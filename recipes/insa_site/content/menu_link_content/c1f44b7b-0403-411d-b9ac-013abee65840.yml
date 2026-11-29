@@ -1,0 +1,135 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: c1f44b7b-0403-411d-b9ac-013abee65840
+  bundle: menu_link_content
+  default_langcode: et
+  depends:
+    b3459fb4-92fe-43a9-a4f6-6c667bd98866: canvas_page
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Isikuandmete töötlemine'
+  menu_name:
+    -
+      value: insa_legal
+  link:
+    -
+      title: null
+      options: {  }
+      target_uuid: b3459fb4-92fe-43a9-a4f6-6c667bd98866
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Privacy notice'
+    menu_name:
+      -
+        value: insa_legal
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: b3459fb4-92fe-43a9-a4f6-6c667bd98866
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 1
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Обработка персональных данных'
+    menu_name:
+      -
+        value: insa_legal
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: b3459fb4-92fe-43a9-a4f6-6c667bd98866
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 1
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

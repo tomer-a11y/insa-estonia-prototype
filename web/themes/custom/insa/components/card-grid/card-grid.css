@@ -1,0 +1,22 @@
+.card-grid {
+  display: grid;
+  /* Also styles the result lists of views (a <ul> with this class). */
+  max-inline-size: none;
+  padding: 0;
+  margin: 0 0 var(--insa-space-13);
+  list-style: none;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--insa-space-13);
+}
+
+@media (min-width: 48rem) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 75rem) {
+  .card-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

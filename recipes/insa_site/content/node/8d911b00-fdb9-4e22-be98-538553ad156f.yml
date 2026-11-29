@@ -1,0 +1,264 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8d911b00-fdb9-4e22-be98-538553ad156f
+  bundle: service
+  default_langcode: et
+  depends:
+    aaef007e-f93a-44fd-958f-23a2217f22fb: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    125fd183-b863-4415-89bc-900eca1e6f1b: taxonomy_term
+    8023f094-fa96-4075-90ef-347b692d2004: taxonomy_term
+    1a814e62-f519-48cd-a2ce-23c63ce494f9: taxonomy_term
+    f7b37796-16b9-4e73-8121-1a3898b78234: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele kursus B1, veebis'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-kursus-b1-veebis
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Täiskasvanud, kes oskavad eesti keelt A2 tasemel ja tahavad jõuda B1 tasemele.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Harjutad rääkimist ja kirjutamist töö- ja igapäevaelu teemadel ning valmistud B1 taseme eksamiks.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    -
+      entity: 8023f094-fa96-4075-90ef-347b692d2004
+  field_language_level:
+    -
+      entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+  field_life_situation:
+    -
+      entity: f7b37796-16b9-4e73-8121-1a3898b78234
+  field_next_step_label:
+    -
+      value: 'Registreeru kursusele'
+  field_next_step_type:
+    -
+      value: register
+  field_next_step_url:
+    -
+      uri: 'https://example.com/b1-veebis'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Veebikursus neile, kes oskavad eesti keelt A2 tasemel. Tunnid on õhtuti videokõnes.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Estonian course B1, online'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/estonian-course-b1-online
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Adults who know Estonian at A2 level and want to reach B1.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You practise speaking and writing about work and everyday life, and prepare for the B1 exam.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+      -
+        entity: 8023f094-fa96-4075-90ef-347b692d2004
+    field_language_level:
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Register for the course'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/b1-veebis'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'An online course for people who know Estonian at A2 level. Classes are on video calls in the evening.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Курс эстонского языка B1, онлайн'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/kurs-estonskogo-yazyka-b1-onlayn
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Взрослые, которые владеют эстонским на уровне A2 и хотят достичь уровня B1.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы тренируете устную и письменную речь на рабочие и бытовые темы и готовитесь к экзамену B1.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+      -
+        entity: 8023f094-fa96-4075-90ef-347b692d2004
+    field_language_level:
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Зарегистрироваться на курс'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/b1-veebis'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Онлайн-курс для тех, кто владеет эстонским на уровне A2. Занятия вечером по видеосвязи.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844

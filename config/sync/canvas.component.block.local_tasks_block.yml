@@ -1,0 +1,22 @@
+uuid: d28e31aa-5894-4cab-be92-04428052e8e9
+langcode: et
+status: false
+dependencies: {  }
+active_version: d7c0d9e6106554bb
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: local_tasks_block
+        label: Sakid
+        label_display: '0'
+        provider: core
+        primary: true
+        secondary: true
+    fallback_metadata:
+      slot_definitions: null
+label: Sakid
+id: block.local_tasks_block
+provider: core
+source: block
+source_local_id: local_tasks_block

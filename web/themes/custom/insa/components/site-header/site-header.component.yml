@@ -1,0 +1,43 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Site header
+description: 'The top of every page: site name, main menu, language switcher and contact link. On small screens the menu opens from a button.'
+group: Navigation
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+props:
+  type: object
+  properties:
+    contact_url:
+      type: string
+      format: uri-reference
+      title: Contact link address
+      description: 'Where the always-visible contact link leads.'
+      examples:
+        - '/et/noustamine/noustamise-infoliin'
+    contact_label:
+      type: string
+      title: Contact link text
+      description: 'For example "Contact".'
+      examples:
+        - 'Contact'
+slots:
+  branding:
+    title: Site name
+    description: 'The site name or logo, linking to the home page.'
+  navigation:
+    title: Main menu
+    description: 'The main menu block.'
+  language:
+    title: Language switcher
+    description: 'The language switcher block.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      branding: '<a href="#" rel="home">Integratsiooni Sihtasutus</a>'
+      navigation: '<nav aria-label="Main"><ul><li><a href="#">I have arrived in Estonia</a></li><li><a href="#">I am learning Estonian</a></li><li><a href="#">I am returning to Estonia</a></li><li><a href="#">Estonians abroad</a></li><li><a href="#">Take part</a></li><li><a href="#">About INSA</a></li></ul></nav>'
+      language: '<ul class="links"><li><a href="#" lang="et" hreflang="et">Eesti</a></li><li><a href="#" lang="en" hreflang="en">English</a></li><li><a href="#" lang="ru" hreflang="ru">Русский</a></li></ul>'

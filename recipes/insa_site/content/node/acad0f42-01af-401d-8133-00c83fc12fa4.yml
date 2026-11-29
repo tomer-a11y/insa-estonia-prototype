@@ -1,0 +1,264 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: acad0f42-01af-401d-8133-00c83fc12fa4
+  bundle: service
+  default_langcode: et
+  depends:
+    6c3c64f2-6189-45ab-8244-6517dba65f60: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    392475c1-5436-4098-a1db-7cda0ff8de8e: taxonomy_term
+    5f4592ce-9ba8-45a7-88d7-822e7242fc76: taxonomy_term
+    f7b37796-16b9-4e73-8121-1a3898b78234: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+    0e0b8592-9e8f-4719-bc31-f172b5a7c6aa: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele kursus A1, Narva'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-kursus-a1-narva
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Täiskasvanud, kes alles alustavad eesti keele õppimist.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Õpid enda tutvustamist, arvude kasutamist ja lihtsaid igapäevaseid vestlusi.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: 6c3c64f2-6189-45ab-8244-6517dba65f60
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+  field_language_level:
+    -
+      entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+  field_life_situation:
+    -
+      entity: f7b37796-16b9-4e73-8121-1a3898b78234
+  field_next_step_label:
+    -
+      value: 'Registreeru kursusele'
+  field_next_step_type:
+    -
+      value: register
+  field_next_step_url:
+    -
+      uri: 'https://example.com/a1-narva'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Algajate eesti keele kursus Narvas. Tunnid on päeval, väikestes rühmades.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+    -
+      entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Estonian course A1, Narva'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/estonian-course-a1-narva
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Adults who are just starting to learn Estonian.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You learn to introduce yourself, use numbers and hold simple everyday conversations.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: 6c3c64f2-6189-45ab-8244-6517dba65f60
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_language_level:
+      -
+        entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Register for the course'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/a1-narva'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'An Estonian course for beginners in Narva. Classes are in the daytime, in small groups.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Курс эстонского языка A1, Нарва'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/kurs-estonskogo-yazyka-a1-narva
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Взрослые, которые только начинают учить эстонский язык.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы научитесь представляться, называть числа и вести простые повседневные разговоры.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: 6c3c64f2-6189-45ab-8244-6517dba65f60
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 392475c1-5436-4098-a1db-7cda0ff8de8e
+    field_language_level:
+      -
+        entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Зарегистрироваться на курс'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/a1-narva'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Курс эстонского языка для начинающих в Нарве. Занятия днём, в небольших группах.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa

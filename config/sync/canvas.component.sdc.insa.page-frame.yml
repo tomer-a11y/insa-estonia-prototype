@@ -1,0 +1,27 @@
+uuid: 52041a82-2d3e-44d2-bef1-665b37cea638
+langcode: et
+status: false
+dependencies:
+  theme:
+    - insa
+active_version: 690833757b7e7ac1
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {  }
+    fallback_metadata:
+      slot_definitions:
+        header:
+          title: Header
+          description: 'The site header.'
+        content:
+          title: 'Main content'
+          description: 'Status messages, the page title and the page content.'
+        footer:
+          title: Footer
+          description: 'The site footer.'
+label: 'Page frame'
+id: sdc.insa.page-frame
+provider: insa
+source: sdc
+source_local_id: 'insa:page-frame'

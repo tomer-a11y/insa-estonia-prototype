@@ -1,0 +1,112 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 4ce0bec8-13d5-4791-b4fd-6609af4f3760
+  bundle: life_situation
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Eestlased välismaal'
+  weight:
+    -
+      value: 3
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_card_description:
+    -
+      value: 'Eesti keel, kultuur ja kogukonnad välismaal elavatele eestlastele.'
+  field_icon:
+    -
+      value: globe
+  field_key:
+    -
+      value: abroad
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Estonians abroad'
+    weight:
+      -
+        value: 3
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Estonian language, culture and communities for Estonians living abroad.'
+    field_icon:
+      -
+        value: globe
+    field_key:
+      -
+        value: abroad
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Эстонцы за рубежом'
+    weight:
+      -
+        value: 3
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Эстонский язык, культура и общины для эстонцев, живущих за рубежом.'
+    field_icon:
+      -
+        value: globe
+    field_key:
+      -
+        value: abroad

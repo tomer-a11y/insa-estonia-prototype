@@ -1,0 +1,38 @@
+/* Hero: TEDI has no hero component; this is a TEDI card with the
+   brand-quaternary background and the card radius (docs/DESIGN-GAPS.md). */
+.hero {
+  display: grid;
+  gap: var(--insa-space-13);
+  padding: var(--insa-space-14) var(--insa-card-padding);
+  margin-block-end: var(--insa-space-16);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface-brand-light);
+}
+
+.hero__heading {
+  margin-block-end: var(--insa-space-10);
+}
+
+.hero__text {
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--insa-space-05);
+}
+
+.hero__image {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: var(--insa-radius);
+}
+
+@media (min-width: 48rem) {
+  .hero--with-image {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: center;
+  }
+}

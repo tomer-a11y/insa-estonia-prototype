@@ -1,0 +1,57 @@
+uuid: 4550ada6-c551-4a35-b019-8aa8fec495fa
+langcode: et
+status: false
+dependencies:
+  module:
+    - link
+  theme:
+    - insa
+active_version: 32150c4c2265a4e1
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        contact_url:
+          required: false
+          field_type: link
+          field_storage_settings: {  }
+          field_instance_settings:
+            title: 0
+            link_type: 17
+          field_widget: link_default
+          default_value:
+            -
+              uri: /et/noustamine/noustamise-infoliin
+              options: {  }
+          expression: ℹ︎link␟url
+          derived_schema_metadata:
+            string_shape:
+              format: uri-reference
+        contact_label:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Contact
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        branding:
+          title: 'Site name'
+          description: 'The site name or logo, linking to the home page.'
+        navigation:
+          title: 'Main menu'
+          description: 'The main menu block.'
+        language:
+          title: 'Language switcher'
+          description: 'The language switcher block.'
+label: 'Site header'
+id: sdc.insa.site-header
+provider: insa
+source: sdc
+source_local_id: 'insa:site-header'

@@ -1,0 +1,3 @@
+# The UUID of the general counselling point, which is sample content. The
+# site's configuration (config/sync) sets it; see docs/DECISIONS.md, D11.4.
+general_counselling_point: null

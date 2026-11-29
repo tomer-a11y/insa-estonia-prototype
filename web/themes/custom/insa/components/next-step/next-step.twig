@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * Next step: the primary action of a service, with an external-link marker.
+ */
+#}
+{% set icons = {register: 'arrow-right', apply: 'arrow-right', contact: 'phone', read: 'chevron-right'} %}
+<div{{ attributes.addClass('next-step') }}>
+  <h2 class="next-step__heading">{{ 'What to do now?'|t }}</h2>
+  <a class="next-step__button" href="{{ url }}"{% if is_external %} rel="external"{% endif %}>
+    <span class="next-step__label">{{ label }}</span>
+    {% if is_external %}
+      <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-external"></use></svg>
+      <span class="visually-hidden">({{ 'opens an external site'|t }})</span>
+    {% else %}
+      <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-{{ icons[type]|default('arrow-right') }}"></use></svg>
+    {% endif %}
+  </a>
+</div>

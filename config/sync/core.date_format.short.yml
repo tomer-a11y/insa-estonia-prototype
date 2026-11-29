@@ -1,0 +1,10 @@
+uuid: 5b1111d3-b6f0-46ab-872a-5553d91a8d1a
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: SAeixlV7Djy_Ggv_1P95TiqD4KUihA5icvU521tA84Y
+id: short
+label: 'Vaikimisi lühike kuupäevaformaat'
+locked: false
+pattern: 'j M Y - H:i'

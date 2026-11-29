@@ -1,0 +1,181 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 49fb53e4-972f-4385-9d3d-828327e67f11
+  bundle: service
+  default_langcode: et
+  depends:
+    aaef007e-f93a-44fd-958f-23a2217f22fb: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    125fd183-b863-4415-89bc-900eca1e6f1b: taxonomy_term
+    8ae95d10-d37f-411b-a229-723079bd0d68: taxonomy_term
+    1a814e62-f519-48cd-a2ce-23c63ce494f9: taxonomy_term
+    4ce0bec8-13d5-4791-b4fd-6609af4f3760: taxonomy_term
+    c172cb45-7a0f-4e95-b6bb-647cda360529: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele veebitunnid välismaal elavatele eestlastele'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-veebitunnid-valismaal-elavatele-eestlastele
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Välismaal elavad eestlased ja nende pereliikmed.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Hoiad eesti keele oskust ja suhtled teiste välismaal elavate eestlastega.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+  field_language_level:
+    -
+      entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+    -
+      entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+  field_life_situation:
+    -
+      entity: 4ce0bec8-13d5-4791-b4fd-6609af4f3760
+  field_next_step_label:
+    -
+      value: 'Registreeru tundidesse'
+  field_next_step_type:
+    -
+      value: register
+  field_next_step_url:
+    -
+      uri: 'https://example.com/valismaal'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Veebitunnid neile, kes elavad välismaal ja tahavad eesti keelt hoida või uuesti õppida.'
+  field_target_group:
+    -
+      entity: c172cb45-7a0f-4e95-b6bb-647cda360529
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Online Estonian lessons for Estonians abroad'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/online-estonian-lessons-estonians-abroad
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Estonians living abroad and their family members.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You keep your Estonian up and meet other Estonians living abroad.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    field_language_level:
+      -
+        entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: 4ce0bec8-13d5-4791-b4fd-6609af4f3760
+    field_next_step_label:
+      -
+        value: 'Register for the lessons'
+    field_next_step_type:
+      -
+        value: register
+    field_next_step_url:
+      -
+        uri: 'https://example.com/valismaal'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Online lessons for people living abroad who want to keep up or relearn their Estonian.'
+    field_target_group:
+      -
+        entity: c172cb45-7a0f-4e95-b6bb-647cda360529

@@ -1,0 +1,17 @@
+uuid: 884205fd-78a2-450d-900a-ffa1a4dfe5a7
+langcode: et
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Nõustamispunkt
+type: counselling_point
+description: 'Nõustamise kontaktid: telefon, e-post, aja broneerimine ja lahtiolekuajad.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

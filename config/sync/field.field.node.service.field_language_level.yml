@@ -1,0 +1,25 @@
+uuid: c4a37938-2172-4e64-99df-e1d45c07f404
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_language_level
+    - node.type.service
+    - taxonomy.vocabulary.language_level
+id: node.service.field_language_level
+field_name: field_language_level
+entity_type: node
+bundle: service
+label: Keeletase
+description: 'Keeleõppe teenuste puhul.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      language_level: language_level
+    auto_create: false
+field_type: entity_reference

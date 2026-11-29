@@ -1,0 +1,24 @@
+label: Editorial
+type_settings:
+  states:
+    draft:
+      label: Draft
+    needs_review:
+      label: 'Needs review'
+    published:
+      label: Published
+    archived:
+      label: Archived
+  transitions:
+    create_new_draft:
+      label: 'Create new draft'
+    submit_for_review:
+      label: 'Submit for review'
+    send_back:
+      label: 'Send back to draft'
+    publish:
+      label: Publish
+    archive:
+      label: Archive
+    restore:
+      label: 'Restore as draft'

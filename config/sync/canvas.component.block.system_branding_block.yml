@@ -1,0 +1,25 @@
+uuid: c4d3ec72-2a02-4aeb-878d-95f03fc47f77
+langcode: et
+status: false
+dependencies:
+  module:
+    - system
+active_version: 943393e2842dc622
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_branding_block
+        label: 'Saidi bränding'
+        label_display: '0'
+        provider: system
+        use_site_logo: true
+        use_site_name: true
+        use_site_slogan: true
+    fallback_metadata:
+      slot_definitions: null
+label: 'Saidi bränding'
+id: block.system_branding_block
+provider: system
+source: block
+source_local_id: system_branding_block

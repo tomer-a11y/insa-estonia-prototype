@@ -1,0 +1,19 @@
+component_tree:
+  69af9f1e-1a32-476c-af9e-09f4eb404d84:
+    inputs:
+      label: Breadcrumb
+  f5335118-c4fa-4274-ab72-18596ce136ea:
+    inputs:
+      label: 'Next step'
+  d5bf0076-bb4d-48de-b461-a241a96fc75e:
+    inputs:
+      label: 'Counselling contact'
+  0dd1a23e-7dfb-4e06-9d95-9ee91435038a:
+    inputs:
+      heading: 'Related services'
+  bbf9346e-0c11-4c01-93f4-7718314dec34:
+    inputs:
+      label: 'Related services'
+  a4ea80a7-2943-4d9a-afac-7a76d1928f5f:
+    inputs:
+      label: 'More details'

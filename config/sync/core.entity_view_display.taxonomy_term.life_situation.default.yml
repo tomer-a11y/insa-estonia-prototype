@@ -1,0 +1,28 @@
+uuid: 75da3b3a-c5a2-42ce-8a3f-fcface58b8be
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.life_situation.field_card_description
+    - field.field.taxonomy_term.life_situation.field_icon
+    - field.field.taxonomy_term.life_situation.field_key
+    - taxonomy.vocabulary.life_situation
+  module:
+    - text
+id: taxonomy_term.life_situation.default
+targetEntityType: taxonomy_term
+bundle: life_situation
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_card_description: true
+  field_icon: true
+  field_key: true
+  langcode: true

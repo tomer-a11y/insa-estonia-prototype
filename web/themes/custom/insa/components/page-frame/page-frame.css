@@ -1,0 +1,5 @@
+/* The page frame's layout is the theme's (css/layout.css: .page, .page__*). */
+.page__header .site-header,
+.page__footer .site-footer {
+  inline-size: 100%;
+}

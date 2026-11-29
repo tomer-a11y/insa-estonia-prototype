@@ -1,0 +1,7 @@
+component_tree:
+  8e13915a-56f5-43fc-8ddf-9854c4d0e502:
+    inputs:
+      label: 'Сведения о мероприятии'
+  5d60ca6f-3a9b-439b-872d-5ae7125f8b01:
+    inputs:
+      label: Регистрация

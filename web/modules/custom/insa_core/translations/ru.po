@@ -1,0 +1,86 @@
+# Interface strings of module insa_core, ru.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+msgid ""
+msgstr ""
+"Project-Id-Version: insa_core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Component library"
+msgstr "Библиотека компонентов"
+
+msgid "Every component of theme insa, first with its example values and then with long Russian text and a 40-character word."
+msgstr "Все компоненты темы insa: сначала с примерами значений, затем с длинным русским текстом и словом из 40 букв."
+
+msgid "Not rendered here: every page of the site shows this component."
+msgstr "Здесь не показан: этот компонент есть на каждой странице сайта."
+
+msgid "Example values"
+msgstr "Примеры значений"
+
+msgid "Long Russian text and a 40-character word"
+msgstr "Длинный русский текст и слово из 40 букв"
+
+msgid "See every component of theme insa with its example values at /insa/components."
+msgstr "Просмотр всех компонентов темы insa с примерами значений по адресу /insa/components."
+
+msgid "View the component library"
+msgstr "Просмотр библиотеки компонентов"
+
+msgid "Translation notice"
+msgstr "Уведомление о переводе"
+
+msgid "Counselling contact"
+msgstr "Контакты консультации"
+
+msgid "This page is not available in @language."
+msgstr "Эта страница недоступна на русском языке."
+
+msgid "Read it in Estonian"
+msgstr "Прочитать на эстонском языке"
+
+msgid "Read the original version"
+msgstr "Прочитать исходную версию"
+
+msgid "Basic information"
+msgstr "Основная информация"
+
+msgid "Four questions"
+msgstr "Четыре вопроса"
+
+msgid "More information and contact"
+msgstr "Дополнительная информация и контакты"
+
+msgid "Classification"
+msgstr "Классификация"
+
+msgid "Use only lowercase letters, digits and underscores."
+msgstr "Используйте только строчные латинские буквы, цифры и подчёркивания."
+
+msgid "The key %key is already used by another term in this vocabulary."
+msgstr "Ключ %key уже используется другим термином в этом словаре."
+
+msgctxt "Validation"
+msgid "Unique term key within the vocabulary"
+msgstr "Уникальный ключ термина в словаре"
+
+msgid "@field (by key)"
+msgstr "@field (по ключу)"
+
+msgid "Filters by the field_key of the referenced term, so URLs carry stable keys instead of term IDs."
+msgstr "Фильтрует по ключу (field_key) связанного термина, поэтому в адресах вместо ID терминов используются постоянные ключи."
+
+msgid "Next step"
+msgstr "Следующий шаг"
+
+msgid "Event details"
+msgstr "Сведения о мероприятии"
+
+msgid "Register for the event"
+msgstr "Зарегистрироваться на мероприятие"
+
+msgid "More details"
+msgstr "Подробнее"

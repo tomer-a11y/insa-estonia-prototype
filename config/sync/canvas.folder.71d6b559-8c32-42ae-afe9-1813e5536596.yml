@@ -1,0 +1,27 @@
+uuid: 71d6b559-8c32-42ae-afe9-1813e5536596
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.block.insa_counselling_contact
+    - canvas.component.block.insa_event_details
+    - canvas.component.block.insa_next_step
+    - canvas.component.block.insa_service_details
+    - canvas.component.block.insa_translation_notice
+    - canvas.component.block.views_block.insa_events-upcoming
+    - canvas.component.block.views_block.insa_news-latest
+    - canvas.component.block.views_block.insa_services-featured
+    - canvas.component.block.views_block.insa_services-related
+name: INSA
+configEntityTypeId: component
+weight: 0
+items:
+  - block.insa_counselling_contact
+  - block.insa_event_details
+  - block.insa_next_step
+  - block.insa_service_details
+  - block.insa_translation_notice
+  - block.views_block.insa_events-upcoming
+  - block.views_block.insa_news-latest
+  - block.views_block.insa_services-featured
+  - block.views_block.insa_services-related

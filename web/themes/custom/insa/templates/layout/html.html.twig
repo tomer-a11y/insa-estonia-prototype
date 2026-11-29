@@ -1,0 +1,28 @@
+{#
+/**
+ * @file
+ * Theme override for the basic structure of a page.
+ *
+ * Adds the skip link as the first focusable element and the inline SVG icon
+ * sprite. The lang and dir attributes come from html_attributes.
+ *
+ * @see template_preprocess_html()
+ */
+#}
+<!DOCTYPE html>
+<html{{ html_attributes }}>
+  <head>
+    <head-placeholder token="{{ placeholder_token }}">
+    <title>{{ head_title|safe_join(' | ') }}</title>
+    <css-placeholder token="{{ placeholder_token }}">
+    <js-placeholder token="{{ placeholder_token }}">
+  </head>
+  <body{{ attributes }}>
+    <a href="#main-content" class="skip-link visually-hidden focusable">{{ 'Skip to main content'|t }}</a>
+    {% include '@insa/misc/icon-sprite.html.twig' %}
+    {{ page_top }}
+    {{ page }}
+    {{ page_bottom }}
+    <js-bottom-placeholder token="{{ placeholder_token }}">
+  </body>
+</html>

@@ -1,0 +1,24 @@
+# Mobile first (docs/SPEC.md, section 6): sm 0, md 768 px, lg 1200 px.
+# TEDI's own grid uses 576, 768, 992, 1200 and 1400 px; these three are a
+# subset of it (docs/DESIGN.md).
+insa.sm:
+  label: 'Small'
+  mediaQuery: 'all and (min-width: 0)'
+  weight: 0
+  multipliers:
+    - 1x
+    - 2x
+insa.md:
+  label: 'Medium'
+  mediaQuery: 'all and (min-width: 48rem)'
+  weight: 1
+  multipliers:
+    - 1x
+    - 2x
+insa.lg:
+  label: 'Large'
+  mediaQuery: 'all and (min-width: 75rem)'
+  weight: 2
+  multipliers:
+    - 1x
+    - 2x

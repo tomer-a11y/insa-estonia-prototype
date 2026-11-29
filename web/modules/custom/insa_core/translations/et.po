@@ -1,0 +1,86 @@
+# Interface strings of module insa_core, et.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+msgid ""
+msgstr ""
+"Project-Id-Version: insa_core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: et\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Component library"
+msgstr "Komponentide teek"
+
+msgid "Every component of theme insa, first with its example values and then with long Russian text and a 40-character word."
+msgstr "Teema insa kõik komponendid: kõigepealt näidisväärtustega, seejärel pika venekeelse teksti ja 40-tähelise sõnaga."
+
+msgid "Not rendered here: every page of the site shows this component."
+msgstr "Siin ei kuvata: seda komponenti näitab saidi iga lehekülg."
+
+msgid "Example values"
+msgstr "Näidisväärtused"
+
+msgid "Long Russian text and a 40-character word"
+msgstr "Pikk venekeelne tekst ja 40-täheline sõna"
+
+msgid "See every component of theme insa with its example values at /insa/components."
+msgstr "Näe teema insa kõiki komponente näidisväärtustega aadressil /insa/components."
+
+msgid "View the component library"
+msgstr "Komponentide teegi vaatamine"
+
+msgid "Translation notice"
+msgstr "Tõlketeade"
+
+msgid "Counselling contact"
+msgstr "Nõustamise kontakt"
+
+msgid "This page is not available in @language."
+msgstr "See leht ei ole eesti keeles saadaval."
+
+msgid "Read it in Estonian"
+msgstr "Loe eesti keeles"
+
+msgid "Read the original version"
+msgstr "Loe algversiooni"
+
+msgid "Basic information"
+msgstr "Põhiinfo"
+
+msgid "Four questions"
+msgstr "Neli küsimust"
+
+msgid "More information and contact"
+msgstr "Lisainfo ja kontakt"
+
+msgid "Classification"
+msgstr "Liigitus"
+
+msgid "Use only lowercase letters, digits and underscores."
+msgstr "Kasuta ainult väiketähti, numbreid ja alakriipse."
+
+msgid "The key %key is already used by another term in this vocabulary."
+msgstr "Võtit %key kasutab selles sõnastikus juba teine termin."
+
+msgctxt "Validation"
+msgid "Unique term key within the vocabulary"
+msgstr "Termini võti on sõnastikus ainulaadne"
+
+msgid "@field (by key)"
+msgstr "@field (võtme järgi)"
+
+msgid "Filters by the field_key of the referenced term, so URLs carry stable keys instead of term IDs."
+msgstr "Filtreerib viidatud termini võtme (field_key) järgi, nii et aadressides on terminite ID-de asemel püsivad võtmed."
+
+msgid "Next step"
+msgstr "Järgmine samm"
+
+msgid "Event details"
+msgstr "Sündmuse andmed"
+
+msgid "Register for the event"
+msgstr "Registreeru sündmusele"
+
+msgid "More details"
+msgstr "Lisateave"

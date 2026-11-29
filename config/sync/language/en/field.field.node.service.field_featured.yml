@@ -1,0 +1,5 @@
+label: 'Feature on the home page'
+description: 'The home page shows three featured services.'
+settings:
+  on_label: 'Yes'
+  off_label: 'No'

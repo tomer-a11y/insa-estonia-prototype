@@ -1,0 +1,12 @@
+settings:
+  allowed_values:
+    -
+      label: Suitcase
+    -
+      label: Book
+    -
+      label: House
+    -
+      label: Globe
+    -
+      label: People

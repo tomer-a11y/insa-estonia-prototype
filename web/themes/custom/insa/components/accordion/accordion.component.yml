@@ -1,0 +1,32 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Accordion
+description: 'A section the reader can open and close, for details that not everyone needs.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'What the reader finds inside.'
+      examples:
+        - 'More details'
+    open:
+      type: boolean
+      title: Open at first
+      description: 'Show the content when the page loads.'
+      examples:
+        - false
+slots:
+  content:
+    title: Content
+    description: 'The text shown when the section is open.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      content: '<p>Classes take place twice a week in the evening.</p>'

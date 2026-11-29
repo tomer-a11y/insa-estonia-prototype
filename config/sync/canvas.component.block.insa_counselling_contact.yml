@@ -1,0 +1,22 @@
+uuid: 49825e8f-b0b7-4022-8e65-fb62365e1ba6
+langcode: et
+status: true
+dependencies:
+  module:
+    - insa_core
+active_version: 93ec1280aa2fdde6
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: insa_counselling_contact
+        label: 'Nõustamise kontakt'
+        label_display: '0'
+        provider: insa_core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Nõustamise kontakt'
+id: block.insa_counselling_contact
+provider: insa_core
+source: block
+source_local_id: insa_counselling_contact

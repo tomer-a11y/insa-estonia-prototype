@@ -1,0 +1,28 @@
+/* Translation notice: TEDI's info alert, a 1 px border on every side. */
+.translation-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--insa-space-05);
+  padding: var(--insa-space-10);
+  margin-block-end: var(--insa-space-13);
+  border: var(--insa-border-width) solid var(--insa-color-info-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-info-surface);
+}
+
+.translation-notice__text {
+  margin: 0;
+}
+
+.translation-notice__icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+  margin-block-start: var(--insa-space-02);
+  color: var(--insa-color-text);
+}
+
+@media (min-width: 48rem) {
+  .translation-notice {
+    padding-inline: var(--insa-alert-padding-x);
+  }
+}

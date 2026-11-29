@@ -1,0 +1,24 @@
+uuid: 8bb44fcb-11c9-4430-b4d9-7d7a1581068c
+langcode: et
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.news.body
+    - field.field.node.news.field_image
+    - field.field.node.news.field_summary
+    - field.field.node.news.field_target_group
+    - node.type.news
+id: node.news.teaser
+targetEntityType: node
+bundle: news
+mode: teaser
+content: {  }
+hidden:
+  body: true
+  content_moderation_control: true
+  field_image: true
+  field_summary: true
+  field_target_group: true
+  langcode: true
+  links: true

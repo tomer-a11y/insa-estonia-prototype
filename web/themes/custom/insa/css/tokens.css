@@ -1,0 +1,156 @@
+/**
+ * @file
+ * Design tokens of theme insa.
+ *
+ * Values come from TEDI Core 6.14.0 (npm @tedi-design-system/core,
+ * tokens.json, default theme), https://github.com/TEDI-Design-System/core.
+ * TEDI Core: Copyright (c) 2026 TEDI Design System, MIT License; the full
+ * notice is in TEDI-LICENSE.txt next to this file. The comment on each token
+ * names the TEDI token it takes its value from. docs/DESIGN.md explains the
+ * choices and lists the contrast checks.
+ *
+ * Components and base styles use only these custom properties.
+ */
+
+:root {
+  /* Text. */
+  --insa-color-text: rgb(21 25 38); /* general-text-primary, 17.52:1 on white */
+  --insa-color-text-secondary: rgb(75 78 98); /* general-text-secondary, 8.19:1 */
+  --insa-color-text-on-brand: rgb(255 255 255); /* general-text-white, 7.02:1 on brand */
+
+  /* Links. */
+  --insa-color-link: rgb(0 90 163); /* link-primary-default, 7.02:1 */
+  --insa-color-link-hover: rgb(0 66 119); /* link-primary-hover, 10.27:1 */
+  --insa-color-link-active: rgb(0 54 98); /* link-primary-active */
+
+  /* Surfaces. */
+  --insa-color-page: rgb(249 249 249); /* tedi-neutral-200: lighter than TEDI's page (tedi-neutral-300), D16.3 */
+  --insa-color-surface: rgb(255 255 255); /* general-surface-primary */
+  --insa-color-surface-secondary: rgb(249 249 249); /* general-surface-secondary */
+  --insa-color-surface-tertiary: rgb(240 240 242); /* general-surface-tertiary */
+  --insa-color-surface-brand-light: rgb(231 240 246); /* general-surface-brand-quaternary */
+  --insa-color-surface-brand-tint: rgb(208 225 238); /* general-surface-brand-tertiary */
+  --insa-color-brand: rgb(0 90 163); /* general-surface-brand-primary */
+  --insa-color-brand-dark: rgb(0 66 119); /* general-surface-brand-secondary */
+  --insa-color-brand-darker: rgb(0 54 98); /* button-main-primary-background-active */
+
+  /* Borders. */
+  --insa-color-border: rgb(225 226 229); /* general-border-primary, decorative only */
+  --insa-color-border-strong: rgb(146 147 164); /* general-border-secondary, 3.03:1 for controls */
+  --insa-color-input-border: rgb(131 132 148); /* form-input-border-default, 3.69:1 on white */
+  --insa-color-card-hover-border: rgb(153 189 218); /* button-card-hover-border */
+  --insa-color-card-active-border: rgb(69 135 188); /* card button active border */
+  --insa-color-text-disabled: rgb(146 147 164); /* general-text-disabled */
+  /* Footer: TEDI's inverted surface. */
+  --insa-color-footer: rgb(52 57 76); /* general-surface-inverted-secondary, 11.44:1 with white */
+
+  /* Status. */
+  --insa-color-danger: rgb(172 50 50); /* general-status-danger-text, 6.45:1 */
+  --insa-color-danger-surface: rgb(251 236 236); /* general-status-danger-background-primary */
+  --insa-color-danger-border: rgb(223 101 101); /* alert danger border */
+  --insa-color-success: rgb(38 107 66); /* general-status-success-text, 6.43:1 */
+  --insa-color-success-surface: rgb(234 243 238); /* general-status-success-background-primary */
+  --insa-color-success-border: rgb(89 158 117); /* alert success border */
+  --insa-color-warning: rgb(102 72 7); /* general-status-warning-text */
+  --insa-color-warning-surface: rgb(255 240 207); /* general-status-warning-background-light */
+  --insa-color-warning-border: rgb(186 131 13); /* alert warning border */
+  --insa-color-info: rgb(0 66 119); /* general-status-info-text */
+  --insa-color-info-surface: rgb(208 225 238); /* general-status-info-background-light */
+  --insa-color-info-border: rgb(51 123 181); /* general-status-info-border */
+
+  /* Focus: TEDI's "outset" ring on light surfaces, "inverted" on dark ones. */
+  --insa-focus-color: rgb(0 90 163); /* general-effect-colors-focus-outset-outer-shadow */
+  --insa-focus-color-inverted: rgb(255 255 255); /* general-effect-colors-focus-inverted-outer-shadow */
+  --insa-focus-width: 0.125rem; /* tedi-borders-02, 2 px; docs/SPEC.md, section 6: at least 2 px */
+  --insa-focus-offset: 0.0625rem; /* tedi-borders-01 */
+
+  /* Typography. */
+  --insa-font-family: Roboto, "Helvetica Neue", Arial, sans-serif; /* family-default */
+  --insa-font-weight-light: 300; /* heading-h1-weight */
+  --insa-font-weight-regular: 400; /* body-regular-weight */
+  --insa-font-weight-bold: 700; /* body-bold-weight */
+  --insa-font-size-body: 1rem; /* body-regular-size */
+  --insa-line-height-body: 1.5; /* body-regular-line-height 1.5rem / 1rem */
+  --insa-font-size-small: 0.875rem; /* body-small-regular-size */
+  --insa-line-height-small: 1.25rem; /* body-small-regular-line-height */
+  --insa-measure: 75ch; /* docs/SPEC.md, section 6: line length at most 75 characters */
+
+  /* Headings, mobile first: TEDI's mobile values, desktop values from md up. */
+  --insa-font-size-h1: 1.5rem; /* mobile heading-h1-size */
+  --insa-line-height-h1: 2rem; /* mobile heading-h1-line-height */
+  --insa-font-size-h2: 1.375rem; /* mobile heading-h2-size */
+  --insa-line-height-h2: 1.75rem; /* mobile heading-h2-line-height */
+  --insa-font-size-h3: 1.25rem; /* mobile heading-h3-size */
+  --insa-line-height-h3: 1.625rem; /* mobile heading-h3-line-height */
+  --insa-font-size-h4: 1.125rem; /* mobile heading-h4-size */
+  --insa-line-height-h4: 1.5rem; /* mobile heading-h4-line-height */
+
+  /* Spacing: TEDI's dimension scale (tedi-dimensions-NN). */
+  --insa-space-02: 0.125rem;
+  --insa-space-03: 0.25rem;
+  --insa-space-05: 0.5rem;
+  --insa-space-07: 0.75rem;
+  --insa-space-10: 1rem;
+  --insa-space-13: 1.5rem;
+  --insa-space-14: 2rem;
+  --insa-space-16: 2.5rem;
+  --insa-space-18: 3rem;
+  --insa-space-21: 4rem;
+
+  /* Radius. */
+  --insa-radius: 0.25rem; /* tedi-radius-02-default, card-radius-rounded */
+  --insa-radius-large: 0.5rem; /* tedi-radius-03 */
+  --insa-radius-pill: 22.5rem; /* tedi-radius-09, button-radius-default, icon-background-radius */
+  --insa-radius-card: 0.75rem; /* tedi-dimensions-07, 12 px: cards as on terviseportaal.ee, a TEDI site (D16.3) */
+  --insa-border-width: 0.0625rem; /* general-border-width-default */
+  --insa-border-width-selected: 0.125rem; /* general-border-width-selected */
+  --insa-border-width-accent: 0.25rem; /* tedi-dimensions-03 */
+
+  /* Controls and icons. */
+  --insa-control-height: 2.75rem; /* mobile form-field-height, button-md-height */
+  --insa-button-padding-x: 1.125rem; /* button-md-padding-x */
+  --insa-button-padding-y: 0.5rem; /* button-md-padding-y */
+  --insa-icon-size: 1.5rem; /* icon-05, 24 px */
+  --insa-icon-size-small: 1.125rem; /* icon-03, 18 px: buttons, links, alerts */
+  --insa-icon-size-xs: 1rem; /* icon-02, 16 px: breadcrumb separators */
+  /* Cards. */
+  --insa-card-padding: 1rem; /* card-padding-md-default */
+  --insa-alert-padding-x: 1.25rem; /* alert-default-padding-x, 20 px (from 48rem) */
+  --insa-underline-offset: 0.15em; /* not a TEDI token; docs/DESIGN.md */
+
+  /* Layout. */
+  --insa-container-max: 82.5rem; /* layout-container-max-width-xl, 1320 px */
+  --insa-page-gutter: var(--insa-space-10); /* mobile */
+  --insa-page-spacing-top: 1.5rem; /* layout-page-spacing-top */
+  --insa-header-height: 3.5rem; /* mobile layout-header-height, 56 px */
+  --insa-shadow-header: 0 0.0625rem 0.3125rem 0 rgb(0 0 0 / 20%); /* header shadow, tedi-alpha-20 */
+  --insa-target-min: 1.5rem; /* 24 px, WCAG 2.5.8 target size */
+
+  /*
+   * Breakpoints, for reference only (custom properties can't be used in media
+   * queries; see insa.breakpoints.yml): md 48rem (768 px), lg 75rem (1200 px).
+   */
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --insa-font-size-h1: 2rem; /* heading-h1-size */
+    --insa-line-height-h1: 2.875rem; /* heading-h1-line-height */
+    --insa-font-size-h2: 1.75rem; /* heading-h2-size */
+    --insa-line-height-h2: 2.25rem; /* heading-h2-line-height */
+    --insa-font-size-h3: 1.5rem; /* heading-h3-size */
+    --insa-line-height-h3: 2rem; /* heading-h3-line-height */
+    --insa-font-size-h4: 1.25rem; /* heading-h4-size */
+    --insa-line-height-h4: 1.625rem; /* heading-h4-line-height */
+    --insa-page-gutter: var(--insa-space-13);
+    --insa-control-height: 2.5rem; /* form-field-height, button-md-height */
+    --insa-card-padding: 1.5rem; /* card-padding-lg */
+  }
+}
+
+@media (min-width: 75rem) {
+  :root {
+    --insa-page-gutter: var(--insa-space-16); /* layout-page-spacing-x, 40 px */
+    --insa-header-height: 5.25rem; /* layout-header-height, 84 px */
+  }
+}

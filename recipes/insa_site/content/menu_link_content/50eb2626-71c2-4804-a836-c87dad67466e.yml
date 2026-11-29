@@ -1,0 +1,135 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 50eb2626-71c2-4804-a836-c87dad67466e
+  bundle: menu_link_content
+  default_langcode: et
+  depends:
+    b2b09c0b-c5f6-4c33-8b94-c08d2b180425: canvas_page
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Ligipääsetavuse teatis'
+  menu_name:
+    -
+      value: insa_legal
+  link:
+    -
+      title: null
+      options: {  }
+      target_uuid: b2b09c0b-c5f6-4c33-8b94-c08d2b180425
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 0
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Accessibility statement'
+    menu_name:
+      -
+        value: insa_legal
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: b2b09c0b-c5f6-4c33-8b94-c08d2b180425
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 0
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Заявление о доступности'
+    menu_name:
+      -
+        value: insa_legal
+    link:
+      -
+        title: null
+        options: {  }
+        target_uuid: b2b09c0b-c5f6-4c33-8b94-c08d2b180425
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: false
+    weight:
+      -
+        value: 0
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

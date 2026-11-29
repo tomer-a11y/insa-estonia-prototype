@@ -1,0 +1,332 @@
+/**
+ * @file
+ * Base styles: typography, links, focus, form controls and helpers.
+ *
+ * Uses only the custom properties in tokens.css and logical properties
+ * (docs/SPEC.md, section 6).
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--insa-font-family);
+  font-size: 100%;
+  line-height: var(--insa-line-height-body);
+  color: var(--insa-color-text);
+  /* TEDI's page background; the header, cards and panels are white on it. */
+  background-color: var(--insa-color-page);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-size: var(--insa-font-size-body);
+  font-weight: var(--insa-font-weight-regular);
+  /*
+   * Long words and URLs wrap instead of overflowing (docs/SPEC.md, section 6).
+   * "anywhere" (unlike "break-word") also lets flex and grid items shrink
+   * below the width of their longest word; a word only breaks when it doesn't
+   * fit on a line of its own.
+   */
+  overflow-wrap: anywhere;
+}
+
+/* Headings. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-block: 0 var(--insa-space-10);
+  font-weight: var(--insa-font-weight-regular);
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-size: var(--insa-font-size-h1);
+  font-weight: var(--insa-font-weight-light);
+  line-height: var(--insa-line-height-h1);
+}
+
+h2 {
+  font-size: var(--insa-font-size-h2);
+  line-height: var(--insa-line-height-h2);
+}
+
+h3 {
+  font-size: var(--insa-font-size-h3);
+  line-height: var(--insa-line-height-h3);
+}
+
+h4 {
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+h5,
+h6 {
+  font-size: var(--insa-font-size-body);
+  line-height: var(--insa-line-height-body);
+}
+
+h6 {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+/* Text blocks keep a readable line length. */
+p,
+ul,
+ol,
+dl,
+blockquote {
+  max-inline-size: var(--insa-measure);
+  margin-block: 0 var(--insa-space-10);
+}
+
+ul,
+ol {
+  padding-inline-start: var(--insa-space-13);
+}
+
+blockquote {
+  padding-inline-start: var(--insa-space-10);
+  border-inline-start: var(--insa-border-width-selected) solid var(--insa-color-border-strong);
+  margin-inline: 0;
+}
+
+strong,
+b {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+small {
+  font-size: var(--insa-font-size-small);
+  line-height: var(--insa-line-height-small);
+}
+
+img,
+svg,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+/* Links: underlined, so they don't depend on colour alone (WCAG 1.4.1). */
+a {
+  color: var(--insa-color-link);
+  text-decoration: underline;
+  text-decoration-thickness: var(--insa-border-width);
+  text-underline-offset: var(--insa-underline-offset);
+}
+
+a:hover {
+  color: var(--insa-color-link-hover);
+}
+
+a:active {
+  color: var(--insa-color-link-active);
+}
+
+/*
+ * Focus: a 3 px ring with a 2 px gap, 7.02:1 against white (docs/SPEC.md,
+ * section 6: at least 2 px and 3:1). Dark surfaces switch to the inverted ring.
+ */
+:focus-visible {
+  outline: var(--insa-focus-width) solid var(--insa-focus-color);
+  outline-offset: var(--insa-focus-offset);
+}
+
+.insa-surface-dark :focus-visible {
+  outline-color: var(--insa-focus-color-inverted);
+}
+
+/* The skip target receives focus from the skip link, not from the keyboard. */
+[tabindex="-1"]:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Form controls. */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* TEDI's form field: 1 px border, brand border on hover, and a 2 px brand
+   border (1 px border plus 1 px inset) on focus instead of an outline. */
+input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="hidden"]),
+select,
+textarea {
+  min-block-size: var(--insa-control-height);
+  padding: var(--insa-space-05);
+  border: var(--insa-border-width) solid var(--insa-color-input-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+  max-inline-size: 100%;
+}
+
+/* Single-line fields and selects are pill-shaped, like the buttons, as on
+   terviseportaal.ee (D16.3). The wider inline padding keeps the text and the
+   select arrow clear of the rounded ends. */
+input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="hidden"]),
+select {
+  padding-inline: var(--insa-space-10);
+  border-radius: var(--insa-radius-pill);
+}
+
+input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="hidden"]):hover,
+select:hover,
+textarea:hover {
+  border-color: var(--insa-color-brand);
+}
+
+input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="hidden"]):focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  border-color: var(--insa-color-brand);
+  outline: none;
+  box-shadow: inset 0 0 0 var(--insa-border-width) var(--insa-color-brand);
+}
+
+:is(input, select, textarea):is([aria-invalid="true"], .error) {
+  border-color: var(--insa-color-danger);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  inline-size: var(--insa-target-min);
+  block-size: var(--insa-target-min);
+  accent-color: var(--insa-color-brand);
+}
+
+/* TEDI's label: body size, regular weight, secondary text colour. */
+label {
+  display: inline-block;
+  color: var(--insa-color-text-secondary);
+}
+
+button,
+input[type="submit"],
+input[type="button"] {
+  min-block-size: var(--insa-control-height);
+  min-inline-size: var(--insa-target-min);
+  padding: var(--insa-button-padding-y) var(--insa-button-padding-x);
+  border: var(--insa-border-width) solid var(--insa-color-brand);
+  border-radius: var(--insa-radius-pill);
+  background-color: var(--insa-color-brand);
+  color: var(--insa-color-text-on-brand);
+  font-weight: var(--insa-font-weight-regular);
+  cursor: pointer;
+}
+
+/* De-emphasised while an AJAX request runs: Drupal disables the button. */
+button:disabled,
+input[type="submit"]:disabled,
+input[type="button"]:disabled,
+.progress-disabled {
+  border-color: var(--insa-color-border);
+  background-color: var(--insa-color-surface-tertiary);
+  color: var(--insa-color-text-disabled);
+  cursor: progress;
+}
+
+button:hover:not(:disabled),
+input[type="submit"]:hover:not(:disabled),
+input[type="button"]:hover:not(:disabled) {
+  background-color: var(--insa-color-brand-dark);
+  border-color: var(--insa-color-brand-dark);
+}
+
+button:active:not(:disabled),
+input[type="submit"]:active:not(:disabled),
+input[type="button"]:active:not(:disabled) {
+  background-color: var(--insa-color-brand-darker);
+  border-color: var(--insa-color-brand-darker);
+}
+
+/* Visually hidden, but available to screen readers. */
+.visually-hidden:not(:focus):not(:active) {
+  position: absolute !important;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  inline-size: 1px;
+  block-size: 1px;
+  white-space: nowrap;
+  word-wrap: normal;
+}
+
+/* Skip link: the first focusable element, visible when focused. */
+.skip-link:focus {
+  position: absolute;
+  z-index: 100;
+  inset-block-start: var(--insa-space-05);
+  inset-inline-start: var(--insa-space-05);
+  padding: var(--insa-space-05) var(--insa-space-10);
+  border-radius: var(--insa-radius);
+  background-color: var(--insa-color-brand);
+  color: var(--insa-color-text-on-brand);
+  font-weight: var(--insa-font-weight-bold);
+  outline-color: var(--insa-color-brand-darker);
+}
+
+/* Status messages as TEDI's alert: 1 px border on every side, no accent bar. */
+[data-drupal-messages] > div,
+.messages {
+  max-inline-size: var(--insa-measure);
+  padding: var(--insa-space-10);
+  margin-block-end: var(--insa-space-10);
+  border: var(--insa-border-width) solid var(--insa-color-info-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-info-surface);
+}
+
+@media (min-width: 48rem) {
+  [data-drupal-messages] > div,
+  .messages {
+    padding-inline: var(--insa-alert-padding-x);
+  }
+}
+
+.messages--error {
+  border-color: var(--insa-color-danger-border);
+  background-color: var(--insa-color-danger-surface);
+}
+
+.messages--warning {
+  border-color: var(--insa-color-warning-border);
+  background-color: var(--insa-color-warning-surface);
+}
+
+.messages--status {
+  border-color: var(--insa-color-success-border);
+  background-color: var(--insa-color-success-surface);
+}
+
+/*
+ * The icon sprite holds the symbols but takes no space. A class, not an inline
+ * style, so the Content-Security-Policy needs no 'unsafe-inline' (D9.4).
+ */
+.insa-icon-sprite {
+  position: absolute;
+  inline-size: 0;
+  block-size: 0;
+  overflow: hidden;
+}
+
+/* Icons from the sprite (templates/misc/icon-sprite.html.twig). */
+.insa-icon {
+  display: inline-block;
+  inline-size: var(--insa-icon-size);
+  block-size: var(--insa-icon-size);
+  fill: currentcolor;
+  vertical-align: middle;
+  flex-shrink: 0;
+}

@@ -1,0 +1,8 @@
+name: 'INSA review reports'
+type: module
+description: 'Read-only reports for evaluators: content types and fields, modules, roles and permissions, and the active configuration (Annex 7, section 5.3).'
+package: INSA
+core_version_requirement: ^11.3
+# Interface strings of this module (docs/SPEC.md, section 5), read locally (D3.4).
+'interface translation project': insa_review
+'interface translation server pattern': modules/custom/insa_review/translations/%language.po

@@ -1,0 +1,9 @@
+uuid: c0a1a80d-4ce7-4048-8e27-d3fe854fc01d
+langcode: et
+status: true
+dependencies: {  }
+name: 'Teenuse vorm'
+vid: service_format
+description: 'Kuidas teenust pakutakse.'
+weight: 3
+new_revision: false

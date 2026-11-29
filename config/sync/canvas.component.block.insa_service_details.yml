@@ -1,0 +1,22 @@
+uuid: 659307d8-2a5e-474b-8091-dd2fae8c2724
+langcode: et
+status: true
+dependencies:
+  module:
+    - insa_core
+active_version: e0e1847bdbb9643e
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: insa_service_details
+        label: Lisateave
+        label_display: '0'
+        provider: insa_core
+    fallback_metadata:
+      slot_definitions: null
+label: Lisateave
+id: block.insa_service_details
+provider: insa_core
+source: block
+source_local_id: insa_service_details

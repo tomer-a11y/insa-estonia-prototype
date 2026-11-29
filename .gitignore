@@ -1,0 +1,44 @@
+# Composer-managed code: restored by `composer install`.
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+/drush/Commands/contrib/
+
+# Site files and environment-specific settings.
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/settings.local.php
+/web/sites/*/settings.ddev.php
+/web/sites/*/services.local.yml
+# Scaffolded by Composer. Listed here because DDEV regenerates
+# web/sites/default/.gitignore and drops the scaffold plugin's entries.
+/web/sites/default/default.settings.php
+/web/sites/default/default.services.yml
+
+# Test and tool output.
+/web/sites/simpletest/
+/.phpunit.cache/
+/.phpunit.result.cache
+/tests/playwright/test-results/
+/tests/playwright/playwright-report/
+/tests/playwright/blob-report/
+/tests/playwright/.cache/
+/tests/playwright/.auth/
+node_modules/
+
+# Editors and operating systems.
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+/.editorconfig
+/.gitattributes
+# Server-specific (cPanel)
+/web/sites/*/settings.php
+error_log
+/web/php.ini
+/web/.user.ini
+.env

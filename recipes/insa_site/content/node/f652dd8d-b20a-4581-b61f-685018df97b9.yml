@@ -1,0 +1,181 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+  bundle: counselling_point
+  default_langcode: et
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nõustamise infoliin'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /noustamine/noustamise-infoliin
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_booking_url:
+    -
+      uri: 'https://example.com/broneeri'
+      title: null
+      options: {  }
+  field_email:
+    -
+      value: noustamine@example.com
+  field_hours:
+    -
+      value: 'E–R 9.00–17.00'
+  field_phone:
+    -
+      value: '+372 000 0000'
+  field_service_languages:
+    -
+      value: et
+    -
+      value: en
+    -
+      value: ru
+    -
+      value: uk
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Counselling line'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /counselling/counselling-line
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_booking_url:
+      -
+        uri: 'https://example.com/broneeri'
+        title: null
+        options: {  }
+    field_email:
+      -
+        value: noustamine@example.com
+    field_hours:
+      -
+        value: 'Mon–Fri 9:00–17:00'
+    field_phone:
+      -
+        value: '+372 000 0000'
+    field_service_languages:
+      -
+        value: et
+      -
+        value: en
+      -
+        value: ru
+      -
+        value: uk
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Линия консультаций'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /konsultatsii/liniya-konsultaciy
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_booking_url:
+      -
+        uri: 'https://example.com/broneeri'
+        title: null
+        options: {  }
+    field_email:
+      -
+        value: noustamine@example.com
+    field_hours:
+      -
+        value: 'Пн–Пт 9:00–17:00'
+    field_phone:
+      -
+        value: '+372 000 0000'
+    field_service_languages:
+      -
+        value: et
+      -
+        value: en
+      -
+        value: ru
+      -
+        value: uk

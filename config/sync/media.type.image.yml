@@ -1,0 +1,14 @@
+uuid: 1250f69d-9952-4c7e-8d5d-752773178a3b
+langcode: et
+status: true
+dependencies: {  }
+id: image
+label: Pilt
+description: 'Foto või illustratsioon. Alternatiivtekst on kohustuslik.'
+source: image
+queue_thumbnail_downloads: false
+new_revision: false
+source_configuration:
+  source_field: field_media_image
+field_map:
+  name: name

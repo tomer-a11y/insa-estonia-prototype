@@ -1,0 +1,23 @@
+uuid: 5557aead-1676-4a27-8cf7-7483afcc0c6d
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured
+    - node.type.service
+id: node.service.field_featured
+field_name: field_featured
+entity_type: node
+bundle: service
+label: 'Tõsta avalehel esile'
+description: 'Avalehel näidatakse kolme esiletõstetud teenust.'
+required: false
+translatable: false
+default_value:
+  -
+    value: false
+default_value_callback: ''
+settings:
+  on_label: Jah
+  off_label: Ei
+field_type: boolean

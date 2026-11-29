@@ -1,0 +1,46 @@
+uuid: fcf777ef-16f7-4d25-adc3-19554d38c797
+langcode: et
+status: true
+dependencies:
+  theme:
+    - insa
+active_version: ddaf8051b54336b8
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'No services match your choices'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        text:
+          required: false
+          field_type: string_long
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textarea
+          default_value:
+            -
+              value: 'Try removing a filter, or ask a counsellor for help.'
+          expression: ℹ︎string_long␟value
+          derived_schema_metadata:
+            string_shape:
+              pattern: '(.|\r?\n)*'
+    fallback_metadata:
+      slot_definitions:
+        actions:
+          title: Actions
+          description: 'A way forward, for example a link to counselling.'
+label: 'Empty state'
+id: sdc.insa.empty-state
+provider: insa
+source: sdc
+source_local_id: 'insa:empty-state'

@@ -1,0 +1,166 @@
+uuid: 8b3f9ca0-05b0-4b93-9e90-786f9141cac0
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.block.language_block.language_interface
+    - canvas.component.block.local_actions_block
+    - canvas.component.block.local_tasks_block
+    - canvas.component.block.page_title_block
+    - canvas.component.block.system_branding_block
+    - canvas.component.block.system_menu_block.footer
+    - canvas.component.block.system_menu_block.insa_legal
+    - canvas.component.block.system_menu_block.main
+    - canvas.component.block.system_messages_block
+    - canvas.component.marker.page_content
+    - canvas.component.sdc.insa.page-frame
+    - canvas.component.sdc.insa.site-footer
+    - canvas.component.sdc.insa.site-header
+    - canvas.component.sdc.insa.text
+    - filter.format.canvas_html_block
+  module:
+    - link
+    - text
+id: insa_default
+label: 'INSA – vaikimisi'
+description: 'Lehed, millel pealkiri tuleb Drupalist: nimekirjad, sisselogimine, veateated.'
+component_tree:
+  c601e07b-b12d-4155-ad21-7ae99f699c71:
+    uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    component_id: sdc.insa.page-frame
+    component_version: 690833757b7e7ac1
+    inputs: {  }
+  a4775241-6a22-4684-b804-8db2e02fd5f1:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: header
+    uuid: a4775241-6a22-4684-b804-8db2e02fd5f1
+    component_id: sdc.insa.site-header
+    component_version: 32150c4c2265a4e1
+    inputs:
+      contact_url:
+        uri: /et/noustamine/noustamise-infoliin
+        options: {  }
+      contact_label: Kontakt
+  7e6c7832-4239-4d7b-9d03-4c4f1b95c178:
+    parent_uuid: a4775241-6a22-4684-b804-8db2e02fd5f1
+    slot: branding
+    uuid: 7e6c7832-4239-4d7b-9d03-4c4f1b95c178
+    component_id: block.system_branding_block
+    component_version: 943393e2842dc622
+    inputs:
+      label: 'Saidi nimi'
+      label_display: '0'
+      use_site_logo: false
+      use_site_name: true
+      use_site_slogan: false
+  6c16b2b8-8f34-48bf-938d-547734fa9e18:
+    parent_uuid: a4775241-6a22-4684-b804-8db2e02fd5f1
+    slot: navigation
+    uuid: 6c16b2b8-8f34-48bf-938d-547734fa9e18
+    component_id: block.system_menu_block.main
+    component_version: b57edcef9659433f
+    inputs:
+      label: Põhimenüü
+      label_display: '0'
+      level: 1
+      depth: null
+      expand_all_items: false
+  f099799e-d35d-4ad9-af5d-b80af1bbccb5:
+    parent_uuid: a4775241-6a22-4684-b804-8db2e02fd5f1
+    slot: language
+    uuid: f099799e-d35d-4ad9-af5d-b80af1bbccb5
+    component_id: block.language_block.language_interface
+    component_version: 67ec6ac14d9f3a98
+    inputs:
+      label: Keelevalik
+      label_display: '0'
+  e5a67fda-9247-49fd-bb07-f29be1f91f60:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: content
+    uuid: e5a67fda-9247-49fd-bb07-f29be1f91f60
+    component_id: block.system_messages_block
+    component_version: 382bcd34098f0b6a
+    inputs:
+      label: Teated
+      label_display: '0'
+  db269e74-7529-41e0-b9d9-134814eddd61:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: content
+    uuid: db269e74-7529-41e0-b9d9-134814eddd61
+    component_id: block.local_tasks_block
+    component_version: d7c0d9e6106554bb
+    inputs:
+      label: Vahekaardid
+      label_display: '0'
+      primary: true
+      secondary: true
+  33ce7a85-fd08-4520-8992-fc64cfe911a2:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: content
+    uuid: 33ce7a85-fd08-4520-8992-fc64cfe911a2
+    component_id: block.local_actions_block
+    component_version: 3edb809ffe7c3559
+    inputs:
+      label: Tegevused
+      label_display: '0'
+  45668d2d-3320-476e-9d44-7c3515d3a72a:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: content
+    uuid: 45668d2d-3320-476e-9d44-7c3515d3a72a
+    component_id: block.page_title_block
+    component_version: 68a77c1b8f379e86
+    inputs:
+      label: 'Lehe pealkiri'
+      label_display: '0'
+  606e6ad5-fab3-40e5-8f51-e78314b6f5a8:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: content
+    uuid: 606e6ad5-fab3-40e5-8f51-e78314b6f5a8
+    component_id: marker.page_content
+    component_version: 3b12c0b99a6caecc
+    inputs: {  }
+  c6955a6c-5ec6-496d-8183-de7c8352bcac:
+    parent_uuid: c601e07b-b12d-4155-ad21-7ae99f699c71
+    slot: footer
+    uuid: c6955a6c-5ec6-496d-8183-de7c8352bcac
+    component_id: sdc.insa.site-footer
+    component_version: 15bb1b088111bd3b
+    inputs:
+      org_name: 'Integratsiooni Sihtasutus'
+      address: |-
+        Näidistänav 1
+        10111 Tallinn
+  5027dd49-352f-4233-9233-b9379d1e0305:
+    parent_uuid: c6955a6c-5ec6-496d-8183-de7c8352bcac
+    slot: links
+    uuid: 5027dd49-352f-4233-9233-b9379d1e0305
+    component_id: block.system_menu_block.footer
+    component_version: bcded42a37686c28
+    inputs:
+      label: Elusündmused
+      label_display: visible
+      level: 1
+      depth: null
+      expand_all_items: false
+  74eb55aa-c329-4ceb-b01d-e0d9d12b58ab:
+    parent_uuid: c6955a6c-5ec6-496d-8183-de7c8352bcac
+    slot: links
+    uuid: 74eb55aa-c329-4ceb-b01d-e0d9d12b58ab
+    component_id: block.system_menu_block.insa_legal
+    component_version: 8c11b65d767b23e5
+    inputs:
+      label: 'Õiguslik teave'
+      label_display: visible
+      level: 1
+      depth: null
+      expand_all_items: false
+  65229d19-bd1e-4cf0-8d70-1e89d3925c07:
+    parent_uuid: c6955a6c-5ec6-496d-8183-de7c8352bcac
+    slot: contact
+    uuid: 65229d19-bd1e-4cf0-8d70-1e89d3925c07
+    component_id: sdc.insa.text
+    component_version: 5454e9654ab6a802
+    inputs:
+      text:
+        value: '<p>Näidiskontakt: <a href="mailto:info@example.com">info@example.com</a></p>'
+        format: canvas_html_block

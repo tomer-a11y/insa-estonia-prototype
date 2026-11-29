@@ -1,0 +1,24 @@
+uuid: c3f7c4f2-4f52-4ded-aac5-2da3f45d79c5
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_details
+    - filter.format.basic_html
+    - node.type.service
+  module:
+    - text
+id: node.service.field_details
+field_name: field_details
+entity_type: node
+bundle: service
+label: Lisateave
+description: 'Valikuline. Kuvatakse lehel avatava lisainfona.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

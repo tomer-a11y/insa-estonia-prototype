@@ -1,0 +1,26 @@
+uuid: 04b571d0-b7e7-415e-949b-cde085307199
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.target_group.field_key
+    - taxonomy.vocabulary.target_group
+  module:
+    - text
+id: taxonomy_term.target_group.default
+targetEntityType: taxonomy_term
+bundle: target_group
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_card_description: true
+  field_icon: true
+  field_key: true
+  langcode: true

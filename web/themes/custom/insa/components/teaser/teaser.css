@@ -1,0 +1,28 @@
+/* Teaser: a TEDI card with a link. */
+.teaser {
+  display: grid;
+  gap: var(--insa-space-05);
+  align-content: start;
+  padding: var(--insa-card-padding);
+  margin-block-end: var(--insa-space-13);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.teaser__heading,
+.teaser__text {
+  margin: 0;
+}
+
+.teaser__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+  min-block-size: var(--insa-target-min);
+}
+
+.teaser__link .insa-icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+}

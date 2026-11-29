@@ -1,0 +1,189 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9cdc3d1c-6d6b-45ef-af61-9fa1787893a0
+  bundle: event
+  default_langcode: et
+  depends:
+    0437a6f0-9ef8-434f-b00e-f1cf8b131139: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Kohanemisprogrammi tutvustus Tallinnas'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /sundmused/kohanemisprogrammi-tutvustus-tallinnas
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_city:
+    -
+      entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+  field_date:
+    -
+      value: '2027-05-20T11:00:00'
+      end_value: '2027-05-20T12:30:00'
+  field_event_language:
+    -
+      value: et
+    -
+      value: en
+    -
+      value: ru
+  field_registration_url:
+    -
+      uri: 'https://example.com/tutvustus'
+      title: 'Registreeru tutvustusele'
+      options: {  }
+  field_summary:
+    -
+      value: 'Tutvu kohanemisprogrammiga ja küsi, kuidas sellega liituda.'
+  field_venue:
+    -
+      value: 'Näidistänav 1, Tallinn'
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Welcome programme introduction in Tallinn'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /events/welcome-programme-introduction-tallinn
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+    field_date:
+      -
+        value: '2027-05-20T11:00:00'
+        end_value: '2027-05-20T12:30:00'
+    field_event_language:
+      -
+        value: et
+      -
+        value: en
+      -
+        value: ru
+    field_registration_url:
+      -
+        uri: 'https://example.com/tutvustus'
+        title: 'Register for the introduction'
+        options: {  }
+    field_summary:
+      -
+        value: 'Learn about the welcome programme and how to join it.'
+    field_venue:
+      -
+        value: 'Näidistänav 1, Tallinn'
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Презентация программы адаптации в Таллинне'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /sobytiya/prezentaciya-programmy-adaptacii-v-tallinne
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: 0437a6f0-9ef8-434f-b00e-f1cf8b131139
+    field_date:
+      -
+        value: '2027-05-20T11:00:00'
+        end_value: '2027-05-20T12:30:00'
+    field_event_language:
+      -
+        value: et
+      -
+        value: en
+      -
+        value: ru
+    field_registration_url:
+      -
+        uri: 'https://example.com/tutvustus'
+        title: 'Зарегистрироваться на презентацию'
+        options: {  }
+    field_summary:
+      -
+        value: 'Узнайте о программе адаптации и о том, как к ней присоединиться.'
+    field_venue:
+      -
+        value: 'Näidistänav 1, Таллин'

@@ -1,0 +1,14 @@
+uuid: c265c168-728c-4f70-96fb-719e4fdc200e
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_editor
+  module:
+    - user
+id: user_add_role_action.insa_editor
+label: 'Lisa roll Toimetaja valitud kasutajatele'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: insa_editor

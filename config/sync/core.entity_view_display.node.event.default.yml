@@ -1,0 +1,90 @@
+uuid: ee3392f0-9a3f-4baf-8797-35f07c8481a6
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.node.event.field_city
+    - field.field.node.event.field_date
+    - field.field.node.event.field_event_language
+    - field.field.node.event.field_pesa_id
+    - field.field.node.event.field_registration_url
+    - field.field.node.event.field_summary
+    - field.field.node.event.field_target_group
+    - field.field.node.event.field_venue
+    - node.type.event
+  module:
+    - datetime_range
+    - link
+    - options
+    - user
+id: node.event.default
+targetEntityType: node
+bundle: event
+mode: default
+content:
+  field_city:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_date:
+    type: daterange_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+      from_to: both
+      separator: '-'
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_event_language:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_registration_url:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_target_group:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_venue:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_pesa_id: true
+  langcode: true
+  links: true

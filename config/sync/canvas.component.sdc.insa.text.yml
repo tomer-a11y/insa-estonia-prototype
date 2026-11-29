@@ -1,0 +1,39 @@
+uuid: 134d29f6-5a34-4c54-8595-2c61df95149c
+langcode: et
+status: true
+dependencies:
+  config:
+    - filter.format.canvas_html_block
+  module:
+    - text
+  theme:
+    - insa
+active_version: 5454e9654ab6a802
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        text:
+          required: true
+          field_type: text_long
+          field_storage_settings: {  }
+          field_instance_settings:
+            allowed_formats:
+              - canvas_html_block
+          field_widget: text_textarea
+          default_value:
+            -
+              value: '<p>Integratsiooni Sihtasutus supports people who settle in Estonia, learn Estonian or return home.</p>'
+              format: canvas_html_block
+          expression: ℹ︎text_long␟processed
+          derived_schema_metadata:
+            string_shape:
+              contentMediaType: text/html
+              x-formatting-context: block
+    fallback_metadata:
+      slot_definitions: {  }
+label: Text
+id: sdc.insa.text
+provider: insa
+source: sdc
+source_local_id: 'insa:text'

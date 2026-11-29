@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: a3c55baa-e966-4e04-a424-674b1cbba6e4
+  default_langcode: ru
+default:
+  path:
+    -
+      value: /teenused
+  alias:
+    -
+      value: /uslugi
+  status:
+    -
+      value: true

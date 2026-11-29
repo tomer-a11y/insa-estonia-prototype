@@ -1,0 +1,13 @@
+uuid: f9b8bb9d-8a3b-414c-a615-2a51df2caafe
+langcode: et
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: CsK6TseQ2DatEbZgbd30swOlZ28_HHwAESU2LvEnWq0
+id: media_unpublish_action
+label: 'Avaldamata meedia'
+type: media
+plugin: 'entity:unpublish_action:media'
+configuration: {  }

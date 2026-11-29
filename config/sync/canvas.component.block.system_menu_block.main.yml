@@ -1,0 +1,27 @@
+uuid: c8fdca07-4e5b-4385-b32e-785b93511471
+langcode: et
+status: false
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+active_version: b57edcef9659433f
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:main'
+        label: Põhinavigatsioon
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: Põhinavigatsioon
+id: block.system_menu_block.main
+provider: system
+source: block
+source_local_id: 'system_menu_block:main'

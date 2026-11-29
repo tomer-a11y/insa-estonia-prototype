@@ -1,0 +1,2 @@
+label: 'Life situation'
+description: 'Which life situations the service belongs to. Used for the home page cards, the service filter and the breadcrumb.'

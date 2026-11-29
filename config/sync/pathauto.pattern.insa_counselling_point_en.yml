@@ -1,0 +1,33 @@
+uuid: 63b32624-136e-4d46-b2bd-a00fa0ac7d2a
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.counselling_point
+  module:
+    - language
+    - node
+id: insa_counselling_point_en
+label: 'Nõustamispunkt – inglise'
+type: 'canonical_entities:node'
+pattern: '/counselling/[node:title]'
+selection_criteria:
+  389363c6-3d46-41a8-a2f8-98681e0f4b69:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      counselling_point: counselling_point
+  93e52cbf-6688-48c6-8faf-cdb935a27db7:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      en: en
+selection_logic: and
+weight: 7
+relationships:
+  'node:langcode:language':
+    label: Language

@@ -1,0 +1,13 @@
+uuid: f0db3387-1ccd-43f5-bab1-4e8df6a577fd
+langcode: et
+status: false
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: dTfAUHooYV0uOVPO3saGpgv-c5PppJXDwxvwRTJOycM
+id: media.full
+label: 'Kogu sisu'
+description: ''
+targetEntityType: media
+cache: true

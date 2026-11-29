@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * Event card: name (linked when there is a URL), date, venue and languages.
+ * On the event's own page it shows only the details (EventDetailsBlock).
+ */
+#}
+<article{{ attributes.addClass('event-card') }}>
+  {% if title %}
+    <h3 class="event-card__title">
+      {% if url %}<a href="{{ url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
+    </h3>
+  {% endif %}
+  <p class="event-card__date">
+    <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-time"></use></svg>
+    <span>{{ date_text }}</span>
+  </p>
+  {% if venue %}
+    <p class="event-card__venue">{{ venue }}</p>
+  {% endif %}
+  {% if language_badges is not empty %}
+    <div class="event-card__languages">
+      <span class="visually-hidden">{{ 'Languages'|t }}:</span>
+      <ul class="event-card__badges">
+        {% for language in language_badges %}
+          <li class="event-card__badge">{{ language }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+</article>

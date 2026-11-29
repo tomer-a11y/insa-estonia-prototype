@@ -1,0 +1,19 @@
+uuid: 4879ed15-79e2-4545-ada4-d4c92f366487
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.service
+id: node.service.field_summary
+field_name: field_summary
+entity_type: node
+bundle: service
+label: Kokkuvõte
+description: 'Kaks lauset, kuni 300 tähemärki. Kuvatakse teenuse kaardil ja lehe alguses.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

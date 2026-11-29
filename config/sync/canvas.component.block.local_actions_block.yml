@@ -1,0 +1,20 @@
+uuid: 135c358d-d22c-40fd-8ee1-9d91dd5b7488
+langcode: et
+status: false
+dependencies: {  }
+active_version: 3edb809ffe7c3559
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: local_actions_block
+        label: 'Peamised administraatori toimingud'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Peamised administraatori toimingud'
+id: block.local_actions_block
+provider: core
+source: block
+source_local_id: local_actions_block

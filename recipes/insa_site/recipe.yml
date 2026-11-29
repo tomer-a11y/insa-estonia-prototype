@@ -1,0 +1,6 @@
+name: 'INSA site content'
+description: 'Creates the content of the Integratsiooni Sihtasutus sample website. Applied by ddev insa-install after the site is installed from config/sync.'
+type: 'Site'
+# Content lives in content/, exported with core's default content exporter
+# (vendor/bin/dr content:export). Build step 4 adds the taxonomy seed terms;
+# step 13 adds the rest of the sample content (docs/SPEC.md, section 7).

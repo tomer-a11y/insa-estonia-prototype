@@ -1,0 +1,20 @@
+uuid: 39b5c225-6b91-4169-bde0-94c9b31b2fa7
+langcode: et
+status: true
+dependencies:
+  module:
+    - datetime_range
+    - node
+id: node.field_date
+field_name: field_date
+entity_type: node
+type: daterange
+settings:
+  datetime_type: datetime
+module: datetime_range
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

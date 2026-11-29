@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Translation notice: the page isn't available in the current language.
+ */
+#}
+<div{{ attributes.addClass('translation-notice') }} role="note">
+  <svg class="insa-icon translation-notice__icon" aria-hidden="true" focusable="false"><use href="#insa-icon-globe"></use></svg>
+  <p class="translation-notice__text">
+    {{ message }}
+    {% if link_url and link_label %}
+      <a class="translation-notice__link" href="{{ link_url }}" hreflang="et">{{ link_label }}</a>
+    {% endif %}
+  </p>
+</div>

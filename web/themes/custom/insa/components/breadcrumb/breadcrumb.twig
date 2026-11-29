@@ -1,0 +1,30 @@
+{#
+/**
+ * @file
+ * Breadcrumb: a labelled nav with an ordered list; the last item is current.
+ */
+#}
+<nav{{ attributes.addClass('breadcrumb') }} aria-label="{{ 'Breadcrumb'|t }}">
+  <ol class="breadcrumb__list">
+    {% for item in items %}
+      {# The parent of the current page is the back link on phones (TEDI's
+         short breadcrumb). #}
+      {% set is_parent = loop.revindex == 2 %}
+      <li class="breadcrumb__item{{ is_parent ? ' breadcrumb__item--parent' }}">
+        {% if not loop.first %}
+          <svg class="insa-icon breadcrumb__separator" aria-hidden="true" focusable="false"><use href="#insa-icon-chevron-right"></use></svg>
+        {% endif %}
+        {% if item.url and not loop.last %}
+          <a class="breadcrumb__link" href="{{ item.url }}">
+            {%- if is_parent -%}
+              <svg class="insa-icon breadcrumb__back" aria-hidden="true" focusable="false"><use href="#insa-icon-arrow-right"></use></svg>
+            {%- endif -%}
+            {{- item.label -}}
+          </a>
+        {% else %}
+          <span class="breadcrumb__current" aria-current="page">{{ item.label }}</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+</nav>

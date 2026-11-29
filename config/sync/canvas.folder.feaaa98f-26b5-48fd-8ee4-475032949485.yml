@@ -1,0 +1,13 @@
+uuid: feaaa98f-26b5-48fd-8ee4-475032949485
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.insa.site-footer
+    - canvas.component.sdc.insa.site-header
+name: Navigation
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.insa.site-footer
+  - sdc.insa.site-header

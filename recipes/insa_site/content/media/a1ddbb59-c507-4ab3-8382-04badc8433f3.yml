@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: a1ddbb59-c507-4ab3-8382-04badc8433f3
+  bundle: image
+  default_langcode: et
+  depends:
+    b548ab72-88ac-4890-b5fa-2486494926b2: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: 'Eesti keele õppimine'
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Joonistus: avatud raamat ja kaks kõnemulli.'
+      title: ''
+      width: 1200
+      height: 800
+      entity: b548ab72-88ac-4890-b5fa-2486494926b2
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: 'Learning Estonian'
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Illustration: an open book and two speech bubbles.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b548ab72-88ac-4890-b5fa-2486494926b2
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: 'Изучение эстонского языка'
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Рисунок: открытая книга и два облачка с репликами.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b548ab72-88ac-4890-b5fa-2486494926b2

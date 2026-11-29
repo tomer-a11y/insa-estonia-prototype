@@ -1,0 +1,11 @@
+uuid: 9e05569c-9b2b-4d23-9e9b-4ec9352b21f2
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.insa.contact-block
+name: Contact
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.insa.contact-block

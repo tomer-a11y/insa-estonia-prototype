@@ -1,0 +1,11 @@
+uuid: dd25644e-9cec-46a3-b71e-7e9164f7bfeb
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: lBXDpdDPXQtrfTJQhr6MjRJJEEyYSoRJ0acdvHLsWeA
+id: en
+label: 'Inglise keel'
+direction: ltr
+weight: 1
+locked: false

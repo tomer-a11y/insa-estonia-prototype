@@ -1,0 +1,68 @@
+/**
+ * @file
+ * Page frame: header, main and footer landmarks, mobile first.
+ *
+ * Uses only the custom properties in tokens.css and logical properties.
+ */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100vh;
+}
+
+.page__container {
+  inline-size: 100%;
+  max-inline-size: var(--insa-container-max);
+  margin-inline: auto;
+  padding-inline: var(--insa-page-gutter);
+}
+
+/* TEDI's header: white, with a light shadow on the grey page. */
+.page__header {
+  position: relative;
+  z-index: 1;
+  background-color: var(--insa-color-surface);
+  box-shadow: var(--insa-shadow-header);
+}
+
+/* Main. */
+.page__main {
+  flex: 1 0 auto;
+  padding-block: var(--insa-page-spacing-top) var(--insa-space-18);
+}
+
+/* TEDI's footer: the inverted surface, white text and links. The site
+   footer sets the vertical padding. */
+.page__footer {
+  background-color: var(--insa-color-footer);
+  color: var(--insa-color-text-on-brand);
+}
+
+.page__footer a {
+  color: var(--insa-color-text-on-brand);
+}
+
+/* Local tasks (editing tabs) for logged-in users. */
+.page__main nav.tabs ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--insa-space-05);
+  padding: 0;
+  margin-block: 0 var(--insa-space-13);
+  list-style: none;
+}
+
+.page__main nav.tabs a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+  padding: var(--insa-space-03) var(--insa-space-07);
+  border: var(--insa-border-width) solid var(--insa-color-border-strong);
+  border-radius: var(--insa-radius);
+  text-decoration: none;
+}
+
+.page__main nav.tabs a.is-active {
+  background-color: var(--insa-color-surface-brand-light);
+}

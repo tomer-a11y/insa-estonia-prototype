@@ -1,0 +1,48 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Section
+description: 'A titled part of a page, with an optional "see all" link. Put cards, lists or text inside.'
+group: Layout
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'The title of this part of the page.'
+      examples:
+        - 'Featured services'
+    heading_level:
+      type: integer
+      title: Heading level
+      description: 'Use 2 for a main section of the page and 3 for a section inside another section.'
+      enum:
+        - 2
+        - 3
+      examples:
+        - 2
+    link_label:
+      type: string
+      title: Link text
+      description: 'Optional "see all" link. Make the text meaningful on its own, for example "All services".'
+      examples:
+        - 'All services'
+    link_url:
+      type: string
+      format: uri-reference
+      title: Link address
+      description: 'Where the "see all" link leads.'
+      examples:
+        - '/et/teenused'
+slots:
+  content:
+    title: Content
+    description: 'Cards, lists or text of this section.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      content: '<p>Section content.</p>'

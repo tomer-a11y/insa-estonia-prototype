@@ -1,0 +1,19 @@
+uuid: c65b318c-7a95-4fb2-ae00-67ce7c9d5fd0
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.news
+id: node.news.field_summary
+field_name: field_summary
+entity_type: node
+bundle: news
+label: Kokkuvõte
+description: 'Lühike tekst avalehe uudisekaardil.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

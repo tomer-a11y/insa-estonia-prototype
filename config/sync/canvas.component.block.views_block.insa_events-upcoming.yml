@@ -1,0 +1,26 @@
+uuid: dd3be499-67ec-4b0e-8575-9b508d2a437a
+langcode: et
+status: true
+dependencies:
+  config:
+    - views.view.insa_events
+  module:
+    - views
+active_version: 8b3d9ecce77956ad
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:insa_events-upcoming'
+        label: 'Eelseisvad sündmused'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Eelseisvad sündmused'
+id: block.views_block.insa_events-upcoming
+provider: views
+source: block
+source_local_id: 'views_block:insa_events-upcoming'

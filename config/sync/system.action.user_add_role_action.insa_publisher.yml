@@ -1,0 +1,14 @@
+uuid: c25cdd5f-1211-47be-bb56-732817c01f31
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_publisher
+  module:
+    - user
+id: user_add_role_action.insa_publisher
+label: 'Lisa roll Avaldaja valitud kasutajatele'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: insa_publisher

@@ -1,0 +1,25 @@
+{#
+/**
+ * @file
+ * Hero: the purpose statement of a page (h1), a short text, optional actions
+ * and an optional image.
+ */
+#}
+{% set classes = ['hero'] %}
+{% if image.src %}
+  {% set classes = classes|merge(['hero--with-image']) %}
+{% endif %}
+<div{{ attributes.addClass(classes) }}>
+  <div class="hero__body">
+    <h1 class="hero__heading">{{ heading }}</h1>
+    {% if text %}
+      <p class="hero__text">{{ text }}</p>
+    {% endif %}
+    {% if actions is not empty %}
+      <div class="hero__actions">{{ actions }}</div>
+    {% endif %}
+  </div>
+  {% if image.src %}
+    <img class="hero__image" src="{{ image.src }}" alt="{{ image.alt }}"{% if image.width %} width="{{ image.width }}"{% endif %}{% if image.height %} height="{{ image.height }}"{% endif %}>
+  {% endif %}
+</div>

@@ -1,0 +1,303 @@
+_meta:
+  version: '1.0'
+  entity_type: canvas_page
+  uuid: b2b09c0b-c5f6-4c33-8b94-c08d2b180425
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  owner:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ligipääsetavuse teatis'
+  description:
+    -
+      value: 'Näidistekst. Päris teksti koostab ja kinnitab sihtasutus enne veebilehe avaldamist.'
+  components:
+    -
+      uuid: a9722296-85ef-4e18-b269-0454563c79ca
+      component_id: sdc.insa.page-title
+      inputs:
+        title: 'Ligipääsetavuse teatis'
+        lead: 'Näidistekst. Päris teksti koostab ja kinnitab sihtasutus enne veebilehe avaldamist.'
+      label: Pealkiri
+    -
+      uuid: ef5612e6-b677-43e3-bcce-5efd087c162d
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>See veebileht on tehtud vastama veebisisu ligipääsetavuse suuniste WCAG 2.2 AA-taseme nõuetele ja standardile EN 301 549. Avaliku sektori veebilehtede ligipääsetavuse nõuded tulenevad Euroopa Liidu direktiivist 2016/2102.</p>'
+          format: canvas_html_block
+      label: Sissejuhatus
+    -
+      uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+      component_id: sdc.insa.section
+      inputs:
+        heading: Vastavus
+        heading_level: 2
+      label: Vastavus
+    -
+      parent_uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+      slot: content
+      uuid: ea9d428f-5fd5-4523-a7c6-3f0f1e542501
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Veebileht vastab nõuetele osaliselt. Kui veebilehte on hinnatud, loetleme siin teadaolevad puudused ja nende parandamise aja.</p>'
+          format: canvas_html_block
+      label: Tekst
+    -
+      uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+      component_id: sdc.insa.section
+      inputs:
+        heading: Tagasiside
+        heading_level: 2
+      label: Tagasiside
+    -
+      parent_uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+      slot: content
+      uuid: 4c6c6fba-2f27-4444-aba3-4736c6a29b18
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Kui leiad veebilehelt ligipääsetavuse probleemi, kirjuta meile: <a href="mailto:ligipaasetavus@example.com">ligipaasetavus@example.com</a>.</p>'
+          format: canvas_html_block
+      label: Tekst
+    -
+      uuid: 7c80e75a-1872-4455-82db-348c25504e38
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Teatise koostamine'
+        heading_level: 2
+      label: 'Teatise koostamine'
+    -
+      parent_uuid: 7c80e75a-1872-4455-82db-348c25504e38
+      slot: content
+      uuid: 0b00ac23-28b9-4c94-8c89-d13452cfab0e
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Teatis on näidis. Koostamise ja viimase ülevaatuse kuupäev lisatakse pärast veebilehe hindamist.</p>'
+          format: canvas_html_block
+      label: Tekst
+  page_variant:
+    -
+      value: insa_entity
+  path:
+    -
+      alias: /ligipaasetavus
+      langcode: et
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 1
+translations:
+  en:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Accessibility statement'
+    description:
+      -
+        value: 'Sample text. The foundation writes and approves the real text before the website is published.'
+    components:
+      -
+        uuid: a9722296-85ef-4e18-b269-0454563c79ca
+        component_id: sdc.insa.page-title
+        inputs:
+          title: 'Accessibility statement'
+          lead: 'Sample text. The foundation writes and approves the real text before the website is published.'
+        label: Title
+      -
+        uuid: ef5612e6-b677-43e3-bcce-5efd087c162d
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>This website is built to meet level AA of the Web Content Accessibility Guidelines WCAG 2.2 and the standard EN 301 549. The accessibility requirements for public sector websites come from European Union Directive 2016/2102.</p>'
+            format: canvas_html_block
+        label: Introduction
+      -
+        uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+        component_id: sdc.insa.section
+        inputs:
+          heading: Compliance
+          heading_level: 2
+        label: Compliance
+      -
+        parent_uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+        slot: content
+        uuid: ea9d428f-5fd5-4523-a7c6-3f0f1e542501
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>The website is partially compliant. Once the website has been assessed, the known issues and the dates for fixing them are listed here.</p>'
+            format: canvas_html_block
+        label: Text
+      -
+        uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+        component_id: sdc.insa.section
+        inputs:
+          heading: Feedback
+          heading_level: 2
+        label: Feedback
+      -
+        parent_uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+        slot: content
+        uuid: 4c6c6fba-2f27-4444-aba3-4736c6a29b18
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>If you find an accessibility problem on the website, write to us: <a href="mailto:ligipaasetavus@example.com">ligipaasetavus@example.com</a>.</p>'
+            format: canvas_html_block
+        label: Text
+      -
+        uuid: 7c80e75a-1872-4455-82db-348c25504e38
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'About this statement'
+          heading_level: 2
+        label: 'About this statement'
+      -
+        parent_uuid: 7c80e75a-1872-4455-82db-348c25504e38
+        slot: content
+        uuid: 0b00ac23-28b9-4c94-8c89-d13452cfab0e
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>This statement is a sample. The dates of preparation and of the last review are added after the website has been assessed.</p>'
+            format: canvas_html_block
+        label: Text
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /accessibility
+        langcode: en
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1
+  ru:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Заявление о доступности'
+    description:
+      -
+        value: 'Пример текста. Настоящий текст фонд составит и утвердит перед публикацией сайта.'
+    components:
+      -
+        uuid: a9722296-85ef-4e18-b269-0454563c79ca
+        component_id: sdc.insa.page-title
+        inputs:
+          title: 'Заявление о доступности'
+          lead: 'Пример текста. Настоящий текст фонд составит и утвердит перед публикацией сайта.'
+        label: Заголовок
+      -
+        uuid: ef5612e6-b677-43e3-bcce-5efd087c162d
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Этот сайт создан в соответствии с уровнем AA руководства по доступности веб-контента WCAG 2.2 и стандартом EN 301 549. Требования к доступности сайтов публичного сектора установлены директивой Европейского союза 2016/2102.</p>'
+            format: canvas_html_block
+        label: Введение
+      -
+        uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+        component_id: sdc.insa.section
+        inputs:
+          heading: Соответствие
+          heading_level: 2
+        label: Соответствие
+      -
+        parent_uuid: e4e027ec-5f90-4837-8cd9-ef88b149feb8
+        slot: content
+        uuid: ea9d428f-5fd5-4523-a7c6-3f0f1e542501
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Сайт соответствует требованиям частично. После оценки сайта здесь будут перечислены известные недостатки и сроки их исправления.</p>'
+            format: canvas_html_block
+        label: Текст
+      -
+        uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Обратная связь'
+          heading_level: 2
+        label: 'Обратная связь'
+      -
+        parent_uuid: 64ae73f9-c8b1-4715-8a0c-102de6138d4b
+        slot: content
+        uuid: 4c6c6fba-2f27-4444-aba3-4736c6a29b18
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Если вы нашли на сайте проблему с доступностью, напишите нам: <a href="mailto:ligipaasetavus@example.com">ligipaasetavus@example.com</a>.</p>'
+            format: canvas_html_block
+        label: Текст
+      -
+        uuid: 7c80e75a-1872-4455-82db-348c25504e38
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'О заявлении'
+          heading_level: 2
+        label: 'О заявлении'
+      -
+        parent_uuid: 7c80e75a-1872-4455-82db-348c25504e38
+        slot: content
+        uuid: 0b00ac23-28b9-4c94-8c89-d13452cfab0e
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Это заявление является примером. Даты составления и последнего пересмотра будут добавлены после оценки сайта.</p>'
+            format: canvas_html_block
+        label: Текст
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /dostupnost
+        langcode: ru
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1

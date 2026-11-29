@@ -1,0 +1,94 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+  bundle: language_level
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: A1
+  weight:
+    -
+      value: 0
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_key:
+    -
+      value: a1
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: A1
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: a1
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: A1
+    weight:
+      -
+        value: 0
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: a1

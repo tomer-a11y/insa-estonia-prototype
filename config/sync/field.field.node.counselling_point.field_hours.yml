@@ -1,0 +1,19 @@
+uuid: 543bf048-9db3-4c66-82cd-9745d4cddfb6
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hours
+    - node.type.counselling_point
+id: node.counselling_point.field_hours
+field_name: field_hours
+entity_type: node
+bundle: counselling_point
+label: Lahtiolekuajad
+description: 'Lihttekst, näiteks „E–R 9–17“.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

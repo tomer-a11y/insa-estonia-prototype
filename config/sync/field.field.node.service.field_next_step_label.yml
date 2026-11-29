@@ -1,0 +1,19 @@
+uuid: 712a4900-8108-427e-91db-85f8f72534d5
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_next_step_label
+    - node.type.service
+id: node.service.field_next_step_label
+field_name: field_next_step_label
+entity_type: node
+bundle: service
+label: 'Mida teha nüüd? Nupu tekst'
+description: 'Järgmine samm, näiteks „Registreeru kursusele“.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

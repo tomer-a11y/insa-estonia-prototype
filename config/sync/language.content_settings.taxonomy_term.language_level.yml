@@ -1,0 +1,18 @@
+uuid: a2e2cdca-e231-4bf3-a0a9-4d91ccbdea3f
+langcode: et
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.language_level
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: taxonomy_term.language_level
+target_entity_type_id: taxonomy_term
+target_bundle: language_level
+default_langcode: site_default
+language_alterable: false

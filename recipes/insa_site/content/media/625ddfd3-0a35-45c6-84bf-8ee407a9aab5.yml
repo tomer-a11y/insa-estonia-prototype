@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 625ddfd3-0a35-45c6-84bf-8ee407a9aab5
+  bundle: image
+  default_langcode: et
+  depends:
+    b9146751-98b0-4a52-b92b-b260088ce9f1: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: Tagasitulek
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Joonistus: maja ja sellele viiv tee.'
+      title: ''
+      width: 1200
+      height: 800
+      entity: b9146751-98b0-4a52-b92b-b260088ce9f1
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: 'Returning home'
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Illustration: a house and a path leading to it.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b9146751-98b0-4a52-b92b-b260088ce9f1
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: 'Возвращение домой'
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Рисунок: дом и ведущая к нему дорожка.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: b9146751-98b0-4a52-b92b-b260088ce9f1

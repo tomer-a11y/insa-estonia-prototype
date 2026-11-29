@@ -1,0 +1,292 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be60fae4-3cd6-4aa0-be8f-dd5ea1ad35cf
+  bundle: service
+  default_langcode: et
+  depends:
+    aaef007e-f93a-44fd-958f-23a2217f22fb: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    d41d0f51-ebe6-4da2-8230-3c6ccbd0c37b: taxonomy_term
+    125fd183-b863-4415-89bc-900eca1e6f1b: taxonomy_term
+    5f4592ce-9ba8-45a7-88d7-822e7242fc76: taxonomy_term
+    8ae95d10-d37f-411b-a229-723079bd0d68: taxonomy_term
+    1a814e62-f519-48cd-a2ce-23c63ce494f9: taxonomy_term
+    f7b37796-16b9-4e73-8121-1a3898b78234: taxonomy_term
+    ddc698fa-4973-4417-b038-e37cfa001844: taxonomy_term
+    0e0b8592-9e8f-4719-bc31-f172b5a7c6aa: taxonomy_term
+    c172cb45-7a0f-4e95-b6bb-647cda360529: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele iseõppe materjalid'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/eesti-keele-iseoppe-materjalid
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Kõik, kes tahavad eesti keelt õppida omas tempos.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Saad harjutused, helifailid ja sõnavara teemade kaupa ning saad oma taset kontrollida.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: false
+  field_format:
+    -
+      entity: d41d0f51-ebe6-4da2-8230-3c6ccbd0c37b
+    -
+      entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+  field_language_level:
+    -
+      entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+    -
+      entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+    -
+      entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+  field_life_situation:
+    -
+      entity: f7b37796-16b9-4e73-8121-1a3898b78234
+  field_next_step_label:
+    -
+      value: 'Ava materjalid'
+  field_next_step_type:
+    -
+      value: read
+  field_next_step_url:
+    -
+      uri: 'https://example.com/iseope'
+      title: null
+      options: {  }
+  field_summary:
+    -
+      value: 'Tasuta veebimaterjalid eesti keele iseseisvaks õppimiseks A1 kuni B1 tasemel.'
+  field_target_group:
+    -
+      entity: ddc698fa-4973-4417-b038-e37cfa001844
+    -
+      entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+    -
+      entity: c172cb45-7a0f-4e95-b6bb-647cda360529
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Self-study materials for Estonian'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/self-study-materials-estonian
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Anyone who wants to learn Estonian at their own pace.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You get exercises, audio and vocabulary by topic, and can check your level.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: d41d0f51-ebe6-4da2-8230-3c6ccbd0c37b
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    field_language_level:
+      -
+        entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+      -
+        entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Open the materials'
+    field_next_step_type:
+      -
+        value: read
+    field_next_step_url:
+      -
+        uri: 'https://example.com/iseope'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Free online materials for learning Estonian on your own, from A1 to B1.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+      -
+        entity: c172cb45-7a0f-4e95-b6bb-647cda360529
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Материалы для самостоятельного изучения эстонского языка'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/materialy-dlya-samostoyatelnogo-izucheniya-estonskogo-yazyka
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Все, кто хочет учить эстонский язык в своём темпе.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы получите упражнения, аудиозаписи и лексику по темам и сможете проверить свой уровень.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: false
+    field_format:
+      -
+        entity: d41d0f51-ebe6-4da2-8230-3c6ccbd0c37b
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    field_language_level:
+      -
+        entity: 5f4592ce-9ba8-45a7-88d7-822e7242fc76
+      -
+        entity: 8ae95d10-d37f-411b-a229-723079bd0d68
+      -
+        entity: 1a814e62-f519-48cd-a2ce-23c63ce494f9
+    field_life_situation:
+      -
+        entity: f7b37796-16b9-4e73-8121-1a3898b78234
+    field_next_step_label:
+      -
+        value: 'Открыть материалы'
+    field_next_step_type:
+      -
+        value: read
+    field_next_step_url:
+      -
+        uri: 'https://example.com/iseope'
+        title: null
+        options: {  }
+    field_summary:
+      -
+        value: 'Бесплатные онлайн-материалы для самостоятельного изучения эстонского языка от A1 до B1.'
+    field_target_group:
+      -
+        entity: ddc698fa-4973-4417-b038-e37cfa001844
+      -
+        entity: 0e0b8592-9e8f-4719-bc31-f172b5a7c6aa
+      -
+        entity: c172cb45-7a0f-4e95-b6bb-647cda360529

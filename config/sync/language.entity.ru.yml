@@ -1,0 +1,9 @@
+uuid: ac23cdd7-8c8b-483e-a6be-dc1a914d0552
+langcode: et
+status: true
+dependencies: {  }
+id: ru
+label: Русский
+direction: ltr
+weight: 2
+locked: false

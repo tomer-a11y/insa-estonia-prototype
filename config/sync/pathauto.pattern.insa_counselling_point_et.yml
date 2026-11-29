@@ -1,0 +1,33 @@
+uuid: d5d81348-a9f5-46e1-b4d3-88ee6160424f
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.counselling_point
+  module:
+    - language
+    - node
+id: insa_counselling_point_et
+label: 'Nõustamispunkt – eesti'
+type: 'canonical_entities:node'
+pattern: '/noustamine/[node:title]'
+selection_criteria:
+  72b7fe4a-bc33-4d15-b5cf-39a811fc7324:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      counselling_point: counselling_point
+  e9964f81-7eee-455f-b896-753d10b03f72:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      et: et
+selection_logic: and
+weight: 6
+relationships:
+  'node:langcode:language':
+    label: Language

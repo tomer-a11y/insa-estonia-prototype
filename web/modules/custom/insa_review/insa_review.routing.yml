@@ -1,0 +1,49 @@
+# Every route only reads and renders data (docs/SPEC.md, section 5).
+insa_review.index:
+  path: '/admin/reports/insa'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::index'
+    _title: 'Review reports'
+  requirements:
+    _permission: 'view insa review reports'
+
+insa_review.content_model:
+  path: '/admin/reports/insa/content-model'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::contentModel'
+    _title: 'Content types and fields'
+  requirements:
+    _permission: 'view insa review reports'
+
+insa_review.modules:
+  path: '/admin/reports/insa/modules'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::modules'
+    _title: 'Modules and themes'
+  requirements:
+    _permission: 'view insa review reports'
+
+insa_review.roles:
+  path: '/admin/reports/insa/roles'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::roles'
+    _title: 'Roles and permissions'
+  requirements:
+    _permission: 'view insa review reports'
+
+insa_review.config:
+  path: '/admin/reports/insa/config'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::configList'
+    _title: 'Configuration'
+  requirements:
+    _permission: 'view insa review reports'
+
+insa_review.config_item:
+  path: '/admin/reports/insa/config/{name}'
+  defaults:
+    _controller: '\Drupal\insa_review\Controller\ReviewReportsController::configItem'
+    _title_callback: '\Drupal\insa_review\Controller\ReviewReportsController::configItemTitle'
+  requirements:
+    _permission: 'view insa review reports'
+    name: '[a-z0-9_.\-]+'

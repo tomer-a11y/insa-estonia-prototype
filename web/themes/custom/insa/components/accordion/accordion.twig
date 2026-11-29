@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Accordion: a native details/summary disclosure.
+ */
+#}
+<details{{ attributes.addClass('accordion') }}{{ open ? ' open' }}>
+  <summary class="accordion__summary">
+    <span class="accordion__heading">{{ heading }}</span>
+    <svg class="insa-icon accordion__icon" aria-hidden="true" focusable="false"><use href="#insa-icon-expand"></use></svg>
+  </summary>
+  <div class="accordion__content">
+    {{ content }}
+  </div>
+</details>

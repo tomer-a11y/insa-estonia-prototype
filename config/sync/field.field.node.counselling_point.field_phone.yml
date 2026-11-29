@@ -1,0 +1,21 @@
+uuid: 06ec8b52-72b5-4572-9967-6ba825efb9a7
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_phone
+    - node.type.counselling_point
+  module:
+    - telephone
+id: node.counselling_point.field_phone
+field_name: field_phone
+entity_type: node
+bundle: counselling_point
+label: Telefon
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: telephone

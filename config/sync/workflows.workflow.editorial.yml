@@ -1,0 +1,83 @@
+uuid: 9ef79cae-fa9f-4ffb-82e0-aa1510af01a6
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.counselling_point
+    - node.type.event
+    - node.type.news
+    - node.type.service
+  module:
+    - content_moderation
+id: editorial
+label: Toimetamine
+type: content_moderation
+type_settings:
+  states:
+    archived:
+      label: Arhiveeritud
+      weight: 3
+      published: false
+      default_revision: true
+    draft:
+      label: Mustand
+      weight: 0
+      published: false
+      default_revision: false
+    needs_review:
+      label: 'Ootab ülevaatust'
+      weight: 1
+      published: false
+      default_revision: false
+    published:
+      label: Avaldatud
+      weight: 2
+      published: true
+      default_revision: true
+  transitions:
+    archive:
+      label: Arhiveeri
+      from:
+        - published
+      to: archived
+      weight: 4
+    create_new_draft:
+      label: 'Loo uus mustand'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: Avalda
+      from:
+        - needs_review
+        - published
+      to: published
+      weight: 3
+    restore:
+      label: 'Taasta mustandina'
+      from:
+        - archived
+      to: draft
+      weight: 5
+    send_back:
+      label: 'Saada tagasi mustandiks'
+      from:
+        - needs_review
+      to: draft
+      weight: 2
+    submit_for_review:
+      label: 'Saada ülevaatusele'
+      from:
+        - draft
+        - needs_review
+      to: needs_review
+      weight: 1
+  entity_types:
+    node:
+      - counselling_point
+      - event
+      - news
+      - service
+  default_moderation_state: draft

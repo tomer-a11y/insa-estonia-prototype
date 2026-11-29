@@ -1,0 +1,74 @@
+/**
+ * @file
+ * Breadcrumb, after TEDI's breadcrumbs: underlined links at body size,
+ * 16 px brand-coloured chevrons, the current page in secondary text. Below
+ * 48rem only the parent page shows, as a back link (TEDI's short variant).
+ */
+
+.breadcrumb {
+  margin-block-end: var(--insa-space-10);
+}
+
+.breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--insa-space-03);
+  max-inline-size: none;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.breadcrumb__item {
+  display: none;
+  align-items: center;
+  gap: var(--insa-space-03);
+}
+
+.breadcrumb__item--parent {
+  display: inline-flex;
+}
+
+.breadcrumb__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+  min-block-size: var(--insa-target-min);
+}
+
+.breadcrumb__separator {
+  display: none;
+  inline-size: var(--insa-icon-size-xs);
+  block-size: var(--insa-icon-size-xs);
+  color: var(--insa-color-brand);
+}
+
+/* arrow_back is the mirror image of arrow_forward. */
+.breadcrumb__back {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+  transform: scaleX(-1);
+}
+
+.breadcrumb__current {
+  color: var(--insa-color-text-secondary);
+}
+
+@media (min-width: 48rem) {
+  .breadcrumb {
+    margin-block-end: var(--insa-space-13);
+  }
+
+  .breadcrumb__item {
+    display: inline-flex;
+  }
+
+  .breadcrumb__separator {
+    display: inline-block;
+  }
+
+  .breadcrumb__back {
+    display: none;
+  }
+}

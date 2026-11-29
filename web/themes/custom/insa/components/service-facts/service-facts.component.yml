@@ -1,0 +1,42 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Service facts
+description: 'The fixed questions of every service page: who it is for, what you get and what it costs, plus optional details.'
+group: Services
+status: stable
+props:
+  type: object
+  required:
+    - audience
+    - benefit
+    - cost
+  properties:
+    audience:
+      type: string
+      contentMediaType: text/html
+      x-formatting-context: block
+      title: Who is it for?
+      description: 'Who can use the service, and any conditions.'
+      examples:
+        - '<p>Adults who live in Tartu and have finished level A1.</p>'
+    benefit:
+      type: string
+      contentMediaType: text/html
+      x-formatting-context: block
+      title: What do you get?
+      description: 'What the person gets from the service.'
+      examples:
+        - '<p>Sixty hours of teaching in a small group, and a certificate.</p>'
+    cost:
+      type: string
+      title: Cost
+      description: 'For example "Free".'
+      examples:
+        - 'Free'
+    details:
+      type: string
+      contentMediaType: text/html
+      x-formatting-context: block
+      title: More details
+      description: 'Optional extra information.'
+      examples:
+        - '<p>Bring a notebook. Materials are provided.</p>'

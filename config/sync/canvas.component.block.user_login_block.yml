@@ -1,0 +1,22 @@
+uuid: e08af12b-de0b-471f-8507-61301c6921bd
+langcode: et
+status: false
+dependencies:
+  module:
+    - user
+active_version: 492df46f82efd31f
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: user_login_block
+        label: Sisenemine
+        label_display: '0'
+        provider: user
+    fallback_metadata:
+      slot_definitions: null
+label: Sisenemine
+id: block.user_login_block
+provider: user
+source: block
+source_local_id: user_login_block

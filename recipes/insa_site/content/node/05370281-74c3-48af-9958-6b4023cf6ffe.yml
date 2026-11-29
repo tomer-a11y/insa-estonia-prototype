@@ -1,0 +1,162 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 05370281-74c3-48af-9958-6b4023cf6ffe
+  bundle: event
+  default_langcode: et
+  depends:
+    a3c52316-625d-4bf9-8f2c-69f4d30460a6: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eesti keele vestlusklubi Tartus'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /sundmused/eesti-keele-vestlusklubi-tartus
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_city:
+    -
+      entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+  field_date:
+    -
+      value: '2027-02-10T15:00:00'
+      end_value: '2027-02-10T16:30:00'
+  field_event_language:
+    -
+      value: et
+  field_summary:
+    -
+      value: 'Harjuta eesti keelt vabas vestluses. Sobib A2 ja B1 tasemele.'
+  field_venue:
+    -
+      value: 'Kogukonnamaja, Tartu'
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Estonian conversation club in Tartu'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /events/estonian-conversation-club-tartu
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+    field_date:
+      -
+        value: '2027-02-10T15:00:00'
+        end_value: '2027-02-10T16:30:00'
+    field_event_language:
+      -
+        value: et
+    field_summary:
+      -
+        value: 'Practise Estonian in a relaxed conversation. Suitable for levels A2 and B1.'
+    field_venue:
+      -
+        value: 'Community house, Tartu'
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Разговорный клуб эстонского языка в Тарту'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /sobytiya/razgovornyy-klub-estonskogo-yazyka-v-tartu
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_city:
+      -
+        entity: a3c52316-625d-4bf9-8f2c-69f4d30460a6
+    field_date:
+      -
+        value: '2027-02-10T15:00:00'
+        end_value: '2027-02-10T16:30:00'
+    field_event_language:
+      -
+        value: et
+    field_summary:
+      -
+        value: 'Практикуйте эстонский язык в свободной беседе. Подходит для уровней A2 и B1.'
+    field_venue:
+      -
+        value: 'Общественный дом, Тарту'

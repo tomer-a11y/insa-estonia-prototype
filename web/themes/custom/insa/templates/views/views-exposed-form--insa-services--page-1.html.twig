@@ -1,0 +1,17 @@
+{#
+/**
+ * @file
+ * Theme override for the service list filters: one fieldset with a legend
+ * groups the labelled controls (docs/SPEC.md, section 6). The submit button
+ * stays, so the filters work without JavaScript.
+ */
+#}
+{% if q is not empty %}
+  {{ q }}
+{% endif %}
+<fieldset class="filter-form">
+  <legend class="filter-form__legend">{{ 'Filter services'|t }}</legend>
+  <div class="filter-form__fields">
+    {{ form }}
+  </div>
+</fieldset>

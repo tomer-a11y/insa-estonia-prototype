@@ -1,0 +1,112 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 947883d5-a01f-457a-a582-8dc03372c772
+  bundle: life_situation
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Tulen Eestisse tagasi'
+  weight:
+    -
+      value: 2
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_card_description:
+    -
+      value: 'Info ja tugi Eestisse naasmisel: töö, kool, elukoht ja dokumendid.'
+  field_icon:
+    -
+      value: house
+  field_key:
+    -
+      value: returning
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'I am returning to Estonia'
+    weight:
+      -
+        value: 2
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Information and support for moving back: work, school, housing and documents.'
+    field_icon:
+      -
+        value: house
+    field_key:
+      -
+        value: returning
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Я возвращаюсь в Эстонию'
+    weight:
+      -
+        value: 2
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Информация и поддержка при возвращении: работа, школа, жильё и документы.'
+    field_icon:
+      -
+        value: house
+    field_key:
+      -
+        value: returning

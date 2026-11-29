@@ -1,0 +1,153 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bcfd30ac-e810-4986-8d95-ef03fb092259
+  bundle: news
+  default_langcode: et
+  depends:
+    acc69753-2d80-46a7-8027-7db78a98deaa: media
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nõustamine nüüd ka ukraina keeles'
+  created:
+    -
+      value: 1794816000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  body:
+    -
+      value: '<p>Nõustajad vastavad infoliinil ja e-kirjadele eesti, inglise, vene ja ukraina keeles.</p>'
+      format: basic_html
+  field_image:
+    -
+      entity: acc69753-2d80-46a7-8027-7db78a98deaa
+  field_summary:
+    -
+      value: 'Nõustamise infoliin vastab nüüd ka ukraina keeles.'
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Counselling now also in Ukrainian'
+    created:
+      -
+        value: 1794816000
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    body:
+      -
+        value: '<p>Counsellors answer the line and emails in Estonian, English, Russian and Ukrainian.</p>'
+        format: basic_html
+    field_image:
+      -
+        entity: acc69753-2d80-46a7-8027-7db78a98deaa
+    field_summary:
+      -
+        value: 'The counselling line now also answers in Ukrainian.'
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Консультации теперь и на украинском языке'
+    created:
+      -
+        value: 1794816000
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    body:
+      -
+        value: '<p>Консультанты отвечают по телефону и на письма на эстонском, английском, русском и украинском языках.</p>'
+        format: basic_html
+    field_image:
+      -
+        entity: acc69753-2d80-46a7-8027-7db78a98deaa
+    field_summary:
+      -
+        value: 'Линия консультаций теперь отвечает и на украинском языке.'

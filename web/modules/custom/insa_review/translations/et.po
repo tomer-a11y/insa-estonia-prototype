@@ -1,0 +1,91 @@
+# Interface strings of module insa_review, et.
+# Drafted by the AI agent; pending native-speaker review (docs/AI-USE.md).
+msgid ""
+msgstr ""
+"Project-Id-Version: insa_review\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: et\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Review reports"
+msgstr "Ülevaated hindajale"
+
+msgid "Read-only reports on the content model, modules, roles and configuration."
+msgstr "Ainult lugemiseks: sisumudel, moodulid, rollid ja seadistus."
+
+msgid "Content types and fields"
+msgstr "Sisutüübid ja väljad"
+
+msgid "Modules and themes"
+msgstr "Moodulid ja teemad"
+
+msgid "Roles and permissions"
+msgstr "Rollid ja õigused"
+
+msgid "Configuration"
+msgstr "Seadistus"
+
+msgid "View the review reports"
+msgstr "Hindaja ülevaadete vaatamine"
+
+msgid "Read the content model, modules, roles and permissions, and the configuration at /admin/reports/insa. The reports only read data and change nothing."
+msgstr "Vaata sisumudelit, mooduleid, rolle ja õigusi ning seadistust aadressil /admin/reports/insa. Ülevaated ainult loevad andmeid ega muuda midagi."
+
+msgid "Every content type, vocabulary and media type, with its fields."
+msgstr "Kõik sisutüübid, sõnastikud ja meediatüübid koos väljadega."
+
+msgid "Every installed module and theme, with its version and origin."
+msgstr "Kõik paigaldatud moodulid ja teemad koos versiooni ja päritoluga."
+
+msgid "Every role and the permissions it has."
+msgstr "Kõik rollid ja nende õigused."
+
+msgid "Every item of the active configuration, shown as YAML."
+msgstr "Kõik aktiivse seadistuse kirjed YAML-vormingus."
+
+msgid "Report"
+msgstr "Ülevaade"
+
+msgid "What it shows"
+msgstr "Mida see näitab"
+
+msgid "These reports only show information; they change nothing."
+msgstr "Need ülevaated ainult näitavad andmeid ega muuda midagi."
+
+msgid "Values"
+msgstr "Väärtusi"
+
+msgid "Origin"
+msgstr "Päritolu"
+
+msgid "Drupal core"
+msgstr "Drupali tuum"
+
+msgid "Custom, made for this site"
+msgstr "Selle saidi jaoks tehtud"
+
+msgid "Contributed"
+msgstr "Kogukonna moodul"
+
+msgid "Modules (@count)"
+msgstr "Moodulid (@count)"
+
+msgid "Themes (@count)"
+msgstr "Teemad (@count)"
+
+msgid "All permissions: this is the administrator role."
+msgstr "Kõik õigused: see on administraatori roll."
+
+msgid "Restricted"
+msgstr "Piiratud"
+
+msgid "No permissions."
+msgstr "Õigusi pole."
+
+msgid "The active configuration, as the site uses it now. Translations are shown with each item."
+msgstr "Aktiivne seadistus, nagu sait seda praegu kasutab. Tõlked on näidatud iga kirje juures."
+
+msgid "All configuration"
+msgstr "Kogu seadistus"

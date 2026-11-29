@@ -1,0 +1,94 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: dc622900-85c4-4cc9-a208-1f24fbadd9e1
+  bundle: city
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Pärnu
+  weight:
+    -
+      value: 4
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_key:
+    -
+      value: parnu
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: Pärnu
+    weight:
+      -
+        value: 4
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: parnu
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: Пярну
+    weight:
+      -
+        value: 4
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_key:
+      -
+        value: parnu

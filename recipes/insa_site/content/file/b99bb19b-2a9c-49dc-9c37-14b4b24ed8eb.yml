@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b99bb19b-2a9c-49dc-9c37-14b4b24ed8eb
+  default_langcode: et
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: maailm.png
+  uri:
+    -
+      value: 'public://naidis/maailm.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13605
+  status:
+    -
+      value: true

@@ -1,0 +1,9 @@
+uuid: 68d489cb-4565-4e02-a277-49610ecbaf8b
+langcode: et
+status: true
+dependencies: {  }
+name: Sihtrühm
+vid: target_group
+description: 'Kellele teenus või sündmus on mõeldud.'
+weight: 1
+new_revision: false

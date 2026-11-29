@@ -1,0 +1,71 @@
+uuid: bc0c1682-7c9d-42c4-b41a-426cae809770
+langcode: et
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.canvas_html_block
+    - filter.format.canvas_html_inline
+    - media.type.image
+    - node.type.counselling_point
+    - node.type.event
+    - node.type.news
+    - node.type.service
+    - workflows.workflow.editorial
+  module:
+    - canvas
+    - content_moderation
+    - content_translation
+    - filter
+    - insa_core
+    - media
+    - node
+    - path
+    - system
+    - toolbar
+id: insa_editor
+label: Toimetaja
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access toolbar'
+  - 'administer content templates'
+  - 'create canvas_page'
+  - 'create content translations'
+  - 'create counselling_point content'
+  - 'create event content'
+  - 'create image media'
+  - 'create news content'
+  - 'create service content'
+  - 'create url aliases'
+  - 'delete own counselling_point content'
+  - 'delete own event content'
+  - 'delete own image media'
+  - 'delete own news content'
+  - 'delete own service content'
+  - 'edit any counselling_point content'
+  - 'edit any event content'
+  - 'edit any news content'
+  - 'edit any service content'
+  - 'edit canvas_page'
+  - 'edit own image media'
+  - 'translate editable entities'
+  - 'update content translations'
+  - 'use editorial transition create_new_draft'
+  - 'use editorial transition submit_for_review'
+  - 'use text format basic_html'
+  - 'use text format canvas_html_block'
+  - 'use text format canvas_html_inline'
+  - 'view any unpublished content'
+  - 'view counselling_point revisions'
+  - 'view event revisions'
+  - 'view insa component library'
+  - 'view latest version'
+  - 'view news revisions'
+  - 'view own unpublished content'
+  - 'view own unpublished media'
+  - 'view service revisions'
+  - 'view the administration theme'

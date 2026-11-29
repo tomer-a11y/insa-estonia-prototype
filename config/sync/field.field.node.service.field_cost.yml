@@ -1,0 +1,19 @@
+uuid: a0eac5b3-81e0-4e86-9394-431971e33259
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cost
+    - node.type.service
+id: node.service.field_cost
+field_name: field_cost
+entity_type: node
+bundle: service
+label: Hind
+description: 'Näiteks „Tasuta“ või „25 eurot kuus“.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,30 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Filter bar
+description: 'Holds the filters of a list and announces the number of results.'
+group: Services
+status: stable
+noUi: true
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/drupal.announce
+    - core/once
+props:
+  type: object
+  properties:
+    result_count_label:
+      type: string
+      title: Result count
+      description: 'For example "12 services found". Announced to screen readers when it changes.'
+      examples:
+        - '12 services found'
+slots:
+  filters:
+    title: Filters
+    description: 'The filter form.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      filters: '<form><label for="filter-example">City</label> <select id="filter-example"><option>Tartu</option></select></form>'

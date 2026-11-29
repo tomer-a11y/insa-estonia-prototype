@@ -1,0 +1,10 @@
+uuid: a7bd0d92-8e17-43cd-8dd2-d56eef6d80f3
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: q7pDV2d9qFh1IVqvymOxUUYGSziZDeg961wURC0cSLs
+id: medium
+label: 'Vaikimisi keskmine kuupäevaformaat'
+locked: false
+pattern: 'D, j M Y - H:i'

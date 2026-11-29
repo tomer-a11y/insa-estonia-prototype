@@ -1,0 +1,48 @@
+{#
+/**
+ * @file
+ * Site header: site name, main menu with a mobile disclosure, language
+ * switcher and contact link.
+ *
+ * Three rows, as TEDI's header: a top bar with the language switcher and the
+ * contact link (always visible), the main row with the site name and, below
+ * 1200 px, the menu button, and the main navigation, which is TEDI's blue
+ * top navigation from 1200 px and a panel behind the button below that
+ * (docs/DESIGN-GAPS.md). Each row has its own container, so the bars span
+ * the full width. Without JavaScript the button stays hidden and the
+ * navigation stays visible.
+ */
+#}
+{% set panel_id = 'site-header-menu'|clean_unique_id %}
+<div{{ attributes.addClass('site-header') }} data-site-header>
+  {% if language is not empty or (contact_url and contact_label) %}
+    <div class="site-header__top">
+      <div class="site-header__container site-header__top-inner">
+        {% if language is not empty %}
+          <div class="site-header__language">{{ language }}</div>
+        {% endif %}
+        {% if contact_url and contact_label %}
+          <a class="site-header__contact" href="{{ contact_url }}">
+            <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-phone"></use></svg>
+            {{- contact_label -}}
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+  <div class="site-header__main">
+    <div class="site-header__container site-header__main-inner">
+      <div class="site-header__branding">{{ branding }}</div>
+      <button type="button" class="site-header__toggle" aria-expanded="false" aria-controls="{{ panel_id }}" hidden data-site-header-toggle>
+        <svg class="insa-icon site-header__toggle-open" aria-hidden="true" focusable="false"><use href="#insa-icon-menu"></use></svg>
+        <svg class="insa-icon site-header__toggle-close" aria-hidden="true" focusable="false"><use href="#insa-icon-close"></use></svg>
+        <span>{{ 'Menu'|t }}</span>
+      </button>
+    </div>
+  </div>
+  <div class="site-header__menu" id="{{ panel_id }}" data-site-header-menu>
+    <div class="site-header__container">
+      {{ navigation }}
+    </div>
+  </div>
+</div>

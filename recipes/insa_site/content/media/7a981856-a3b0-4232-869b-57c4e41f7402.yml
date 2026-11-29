@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 7a981856-a3b0-4232-869b-57c4e41f7402
+  bundle: image
+  default_langcode: et
+  depends:
+    159a1b96-8ff7-41d6-afe1-9be1cc697f29: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: Kogukond
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Naeratav naine punases kampsunis, taustal vestlevad inimesed.'
+      title: ''
+      width: 960
+      height: 640
+      entity: 159a1b96-8ff7-41d6-afe1-9be1cc697f29
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Community
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'A smiling woman in a red jumper, with people talking in the background.'
+        title: ''
+        width: 960
+        height: 640
+        entity: 159a1b96-8ff7-41d6-afe1-9be1cc697f29
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Сообщество
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Улыбающаяся женщина в красном свитере, на заднем плане разговаривают люди.'
+        title: ''
+        width: 960
+        height: 640
+        entity: 159a1b96-8ff7-41d6-afe1-9be1cc697f29

@@ -1,0 +1,17 @@
+uuid: 3434ed28-5e90-45df-9b80-322863f43ea8
+langcode: et
+status: true
+dependencies: {  }
+name: 'Lihtne HTML'
+format: basic_html
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<br> <p> <h2> <h3> <h4> <strong> <em> <a href> <ul> <ol> <li> <blockquote>'
+      filter_html_help: false
+      filter_html_nofollow: false

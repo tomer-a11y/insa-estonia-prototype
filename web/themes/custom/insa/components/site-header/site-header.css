@@ -1,0 +1,197 @@
+/**
+ * @file
+ * Site header, after TEDI's header and top navigation (docs/DESIGN-GAPS.md).
+ *
+ * Mobile first: below 1200 px (75rem) the navigation is a panel behind the
+ * menu button; from 1200 px it is TEDI's blue top navigation bar.
+ */
+
+.site-header__container {
+  inline-size: 100%;
+  max-inline-size: var(--insa-container-max);
+  margin-inline: auto;
+  padding-inline: var(--insa-page-gutter);
+}
+
+/* Top bar: language switcher and contact link, always visible. */
+.site-header__top {
+  border-block-end: var(--insa-border-width) solid var(--insa-color-border);
+}
+
+.site-header__top-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--insa-space-03) var(--insa-space-13);
+  min-block-size: var(--insa-control-height);
+}
+
+.site-header__language ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--insa-space-03) var(--insa-space-10);
+  max-inline-size: none;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Header links: not underlined at rest, underlined on hover (TEDI). */
+.site-header__language a,
+.site-header__contact {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+  min-block-size: var(--insa-target-min);
+  text-decoration: none;
+}
+
+.site-header__language a:hover,
+.site-header__contact:hover {
+  text-decoration: underline;
+}
+
+.site-header__language .is-active {
+  color: var(--insa-color-text);
+  font-weight: var(--insa-font-weight-bold);
+}
+
+.site-header__contact .insa-icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+}
+
+/* Main row: site name and, below 1200 px, the menu button. */
+.site-header__main-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--insa-space-05) var(--insa-space-13);
+  min-block-size: var(--insa-header-height);
+  padding-block: var(--insa-space-05);
+}
+
+.site-header__branding a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+  color: var(--insa-color-text);
+  font-size: var(--insa-font-size-h4);
+  font-weight: var(--insa-font-weight-bold);
+  line-height: var(--insa-line-height-h4);
+  text-decoration: none;
+}
+
+.site-header__branding a:hover {
+  color: var(--insa-color-link-hover);
+  text-decoration: underline;
+}
+
+.site-header__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+}
+
+.site-header__toggle[hidden] {
+  display: none;
+}
+
+.site-header__toggle .insa-icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+}
+
+.site-header__toggle[aria-expanded="true"] .site-header__toggle-open,
+.site-header__toggle[aria-expanded="false"] .site-header__toggle-close {
+  display: none;
+}
+
+/* Navigation below 1200 px: a panel of full-width rows (TEDI's mobile menu). */
+.site-header__menu {
+  border-block-start: var(--insa-border-width) solid var(--insa-color-border);
+}
+
+.site-header__menu[hidden] {
+  display: none;
+}
+
+.site-header__menu ul {
+  display: flex;
+  flex-direction: column;
+  max-inline-size: none;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-header__menu li + li {
+  border-block-start: var(--insa-border-width) solid var(--insa-color-border);
+}
+
+.site-header__menu a {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--insa-control-height);
+  padding-block: var(--insa-space-05);
+  color: var(--insa-color-text);
+  text-decoration: none;
+}
+
+.site-header__menu a:hover {
+  color: var(--insa-color-link-hover);
+  text-decoration: underline;
+}
+
+.site-header__menu a.is-active,
+.site-header__menu a[aria-current="page"] {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+/* From 1200 px: TEDI's top navigation, a blue bar with white links. */
+@media (min-width: 75rem) {
+  .site-header__menu {
+    border-block-start: 0;
+    background-color: var(--insa-color-brand);
+    color: var(--insa-color-text-on-brand);
+  }
+
+  .site-header__menu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .site-header__menu li + li {
+    border-block-start: 0;
+  }
+
+  .site-header__menu a {
+    min-block-size: auto;
+    padding: var(--insa-space-07) var(--insa-space-10);
+    color: var(--insa-color-text-on-brand);
+    font-size: var(--insa-font-size-small);
+    line-height: var(--insa-line-height-small);
+  }
+
+  .site-header__menu li:first-child a {
+    margin-inline-start: calc(-1 * var(--insa-space-10));
+  }
+
+  .site-header__menu a:hover {
+    background-color: var(--insa-color-brand-dark);
+    color: var(--insa-color-text-on-brand);
+    text-decoration: none;
+  }
+
+  .site-header__menu a.is-active,
+  .site-header__menu a[aria-current="page"] {
+    background-color: var(--insa-color-brand-darker);
+  }
+
+  .site-header__menu a:focus-visible {
+    outline-color: var(--insa-focus-color-inverted);
+    outline-offset: calc(-1 * var(--insa-focus-width));
+  }
+}

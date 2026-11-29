@@ -1,0 +1,642 @@
+_meta:
+  version: '1.0'
+  entity_type: canvas_page
+  uuid: 5fbf304f-b3d2-4a4b-9dde-caa5625639e8
+  default_langcode: et
+  depends:
+    159a1b96-8ff7-41d6-afe1-9be1cc697f29: file
+    7a981856-a3b0-4232-869b-57c4e41f7402: media
+default:
+  status:
+    -
+      value: true
+  owner:
+    -
+      target_id: 1
+  title:
+    -
+      value: Avaleht
+  description:
+    -
+      value: 'Vali oma elusündmus ja leia sobiv kursus, nõustamine või sündmus – eesti, inglise või vene keeles.'
+  components:
+    -
+      uuid: 7442e285-9b74-495b-a722-135d7870ba9b
+      component_id: sdc.insa.hero
+      inputs:
+        heading: 'Tugi Eestis elamiseks, eesti keele õppimiseks ja Eestisse naasmiseks'
+        text: 'Vali oma elusündmus ja leia sobiv kursus, nõustamine või sündmus – eesti, inglise või vene keeles.'
+        image:
+          CANVAS_ENTITY_REFERENCE:
+            target_uuid: 7a981856-a3b0-4232-869b-57c4e41f7402
+            target_type: media
+      label: 'Avalehe sõnum (muudetav)'
+    -
+      uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Vali oma elusündmus'
+        heading_level: 2
+      label: 'Elusündmused (muudetavad kaardid)'
+    -
+      parent_uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+      slot: content
+      uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      component_id: sdc.insa.card-grid
+      inputs:
+        columns: 3
+      label: Kaardid
+    -
+      parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      slot: items
+      uuid: 0ed28a9d-1169-458e-a0ff-10d351f9dfb2
+      component_id: sdc.insa.life-situation-card
+      inputs:
+        title: 'Saabusin Eestisse'
+        description: 'Esimesed sammud Eestis: elukoht, dokumendid, töö ja abi kohanemisel.'
+        icon: suitcase
+        url:
+          uri: '/et/teenused?life_situation=arrived'
+          options: {  }
+      label: 'Saabusin Eestisse'
+    -
+      parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      slot: items
+      uuid: b661271b-42d4-4013-800c-888fe4343db0
+      component_id: sdc.insa.life-situation-card
+      inputs:
+        title: 'Õpin eesti keelt'
+        description: 'Leia eesti keele kursus, iseõppe materjalid ja võimalusi keelt harjutada.'
+        icon: book
+        url:
+          uri: '/et/teenused?life_situation=learning'
+          options: {  }
+      label: 'Õpin eesti keelt'
+    -
+      parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      slot: items
+      uuid: 7dced761-ff52-485c-af2a-21990cddba88
+      component_id: sdc.insa.life-situation-card
+      inputs:
+        title: 'Tulen Eestisse tagasi'
+        description: 'Info ja tugi Eestisse naasmisel: töö, kool, elukoht ja dokumendid.'
+        icon: house
+        url:
+          uri: '/et/teenused?life_situation=returning'
+          options: {  }
+      label: 'Tulen Eestisse tagasi'
+    -
+      parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      slot: items
+      uuid: 840cc7c0-b1a4-4daa-8f79-f185f02242be
+      component_id: sdc.insa.life-situation-card
+      inputs:
+        title: 'Eestlased välismaal'
+        description: 'Eesti keel, kultuur ja kogukonnad välismaal elavatele eestlastele.'
+        icon: globe
+        url:
+          uri: '/et/teenused?life_situation=abroad'
+          options: {  }
+      label: 'Eestlased välismaal'
+    -
+      parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+      slot: items
+      uuid: ad8d389d-0a3a-4344-8c24-24d5d88d916e
+      component_id: sdc.insa.life-situation-card
+      inputs:
+        title: 'Osalen ja panustan'
+        description: 'Osale kogukonna tegevustes, vabatahtlikus töös ja ühistes ettevõtmistes.'
+        icon: people
+        url:
+          uri: '/et/teenused?life_situation=take_part'
+          options: {  }
+      label: 'Osalen ja panustan'
+    -
+      uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Esiletõstetud teenused'
+        heading_level: 2
+        link_label: 'Kõik teenused'
+        link_url:
+          uri: /et/teenused
+          options: {  }
+      label: 'Esiletõstetud teenused'
+    -
+      parent_uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+      slot: content
+      uuid: efb7be2d-912d-47e6-8e6c-b46fd6825832
+      component_id: block.views_block.insa_services-featured
+      inputs:
+        label: 'Esiletõstetud teenused'
+        label_display: '0'
+        views_label: ''
+        items_per_page: null
+      label: 'Teenuste nimekiri'
+    -
+      uuid: 962c1609-6da2-445a-a57c-f3a8f947e3fb
+      component_id: sdc.insa.contact-block
+      inputs:
+        heading: 'Nõustamise infoliin'
+        phone: '+372 000 0000'
+        email: noustamine@example.com
+        booking_url:
+          uri: 'https://example.com/broneeri'
+          options: {  }
+        hours: 'E–R 9.00–17.00'
+        languages:
+          - 'eesti keel'
+          - 'inglise keel'
+          - 'vene keel'
+          - 'ukraina keel'
+      label: 'Nõustamise kontakt'
+    -
+      uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Eelseisvad sündmused'
+        heading_level: 2
+      label: 'Eelseisvad sündmused'
+    -
+      parent_uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+      slot: content
+      uuid: 5925d0b7-fb52-4f03-a944-cd70e2fdda87
+      component_id: block.views_block.insa_events-upcoming
+      inputs:
+        label: 'Eelseisvad sündmused'
+        label_display: '0'
+        views_label: ''
+        items_per_page: null
+      label: 'Sündmuste nimekiri'
+    -
+      uuid: 4e266479-5436-45e5-9182-c54d84cb3687
+      component_id: sdc.insa.teaser
+      inputs:
+        heading: 'Integratsiooni Sihtasutusest'
+        heading_level: 2
+        text: 'Toetame inimesi, kes asuvad Eestisse elama, õpivad eesti keelt või naasevad kodumaale.'
+        url:
+          uri: /et/meist
+          options: {  }
+        link_label: 'Loe meie tööst'
+      label: Tutvustus
+    -
+      uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+      component_id: sdc.insa.section
+      inputs:
+        heading: Uudised
+        heading_level: 2
+      label: Uudised
+    -
+      parent_uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+      slot: content
+      uuid: 433dc15c-8000-4bb2-908a-168f2b2a9350
+      component_id: block.views_block.insa_news-latest
+      inputs:
+        label: 'Viimased uudised'
+        label_display: '0'
+        views_label: ''
+        items_per_page: null
+      label: 'Uudiste nimekiri'
+  page_variant:
+    -
+      value: insa_entity
+  path:
+    -
+      alias: /avaleht
+      langcode: et
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 1
+translations:
+  en:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: Home
+    description:
+      -
+        value: 'Choose your life situation to find a course, counselling or an event – in Estonian, English or Russian.'
+    components:
+      -
+        uuid: 7442e285-9b74-495b-a722-135d7870ba9b
+        component_id: sdc.insa.hero
+        inputs:
+          heading: 'Support for living in Estonia, learning Estonian and returning home'
+          text: 'Choose your life situation to find a course, counselling or an event – in Estonian, English or Russian.'
+          image:
+            CANVAS_ENTITY_REFERENCE:
+              target_uuid: 7a981856-a3b0-4232-869b-57c4e41f7402
+              target_type: media
+        label: 'Home message (editable)'
+      -
+        uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Choose your life situation'
+          heading_level: 2
+        label: 'Life situations (editable cards)'
+      -
+        parent_uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+        slot: content
+        uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        component_id: sdc.insa.card-grid
+        inputs:
+          columns: 3
+        label: Cards
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 0ed28a9d-1169-458e-a0ff-10d351f9dfb2
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'I have arrived in Estonia'
+          description: 'First steps in Estonia: housing, documents, work and help with settling in.'
+          icon: suitcase
+          url:
+            uri: '/en/services?life_situation=arrived'
+            options: {  }
+        label: 'I have arrived in Estonia'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: b661271b-42d4-4013-800c-888fe4343db0
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'I am learning Estonian'
+          description: 'Find an Estonian course, self-study materials and chances to practise.'
+          icon: book
+          url:
+            uri: '/en/services?life_situation=learning'
+            options: {  }
+        label: 'I am learning Estonian'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 7dced761-ff52-485c-af2a-21990cddba88
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'I am returning to Estonia'
+          description: 'Information and support for moving back: work, school, housing and documents.'
+          icon: house
+          url:
+            uri: '/en/services?life_situation=returning'
+            options: {  }
+        label: 'I am returning to Estonia'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 840cc7c0-b1a4-4daa-8f79-f185f02242be
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Estonians abroad'
+          description: 'Estonian language, culture and communities for Estonians living abroad.'
+          icon: globe
+          url:
+            uri: '/en/services?life_situation=abroad'
+            options: {  }
+        label: 'Estonians abroad'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: ad8d389d-0a3a-4344-8c24-24d5d88d916e
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Take part'
+          description: 'Join community activities, volunteering and shared events.'
+          icon: people
+          url:
+            uri: '/en/services?life_situation=take_part'
+            options: {  }
+        label: 'Take part'
+      -
+        uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Featured services'
+          heading_level: 2
+          link_label: 'All services'
+          link_url:
+            uri: /en/services
+            options: {  }
+        label: 'Featured services'
+      -
+        parent_uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+        slot: content
+        uuid: efb7be2d-912d-47e6-8e6c-b46fd6825832
+        component_id: block.views_block.insa_services-featured
+        inputs:
+          label: 'Featured services'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'Service list'
+      -
+        uuid: 962c1609-6da2-445a-a57c-f3a8f947e3fb
+        component_id: sdc.insa.contact-block
+        inputs:
+          heading: 'Counselling line'
+          phone: '+372 000 0000'
+          email: noustamine@example.com
+          booking_url:
+            uri: 'https://example.com/broneeri'
+            options: {  }
+          hours: 'Mon–Fri 9:00–17:00'
+          languages:
+            - Estonian
+            - English
+            - Russian
+            - Ukrainian
+        label: 'Counselling contact'
+      -
+        uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Upcoming events'
+          heading_level: 2
+        label: 'Upcoming events'
+      -
+        parent_uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+        slot: content
+        uuid: 5925d0b7-fb52-4f03-a944-cd70e2fdda87
+        component_id: block.views_block.insa_events-upcoming
+        inputs:
+          label: 'Upcoming events'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'Event list'
+      -
+        uuid: 4e266479-5436-45e5-9182-c54d84cb3687
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'About the Integration Foundation'
+          heading_level: 2
+          text: 'We support people who settle in Estonia, learn Estonian or return home.'
+          url:
+            uri: /en/about
+            options: {  }
+          link_label: 'Read about our work'
+        label: 'About teaser'
+      -
+        uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+        component_id: sdc.insa.section
+        inputs:
+          heading: News
+          heading_level: 2
+        label: News
+      -
+        parent_uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+        slot: content
+        uuid: 433dc15c-8000-4bb2-908a-168f2b2a9350
+        component_id: block.views_block.insa_news-latest
+        inputs:
+          label: 'Latest news'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'News list'
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /home
+        langcode: en
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1
+  ru:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: Главная
+    description:
+      -
+        value: 'Выберите свою жизненную ситуацию и найдите курс, консультацию или мероприятие – на эстонском, английском или русском языке.'
+    components:
+      -
+        uuid: 7442e285-9b74-495b-a722-135d7870ba9b
+        component_id: sdc.insa.hero
+        inputs:
+          heading: 'Поддержка для жизни в Эстонии, изучения эстонского языка и возвращения домой'
+          text: 'Выберите свою жизненную ситуацию и найдите курс, консультацию или мероприятие – на эстонском, английском или русском языке.'
+          image:
+            CANVAS_ENTITY_REFERENCE:
+              target_uuid: 7a981856-a3b0-4232-869b-57c4e41f7402
+              target_type: media
+        label: 'Сообщение главной (редактируемое)'
+      -
+        uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Выберите свою жизненную ситуацию'
+          heading_level: 2
+        label: 'Жизненные ситуации (редактируемые карточки)'
+      -
+        parent_uuid: 3210cec3-f2b7-4354-a4ab-176d660d26c4
+        slot: content
+        uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        component_id: sdc.insa.card-grid
+        inputs:
+          columns: 3
+        label: Карточки
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 0ed28a9d-1169-458e-a0ff-10d351f9dfb2
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Я приехал(а) в Эстонию'
+          description: 'Первые шаги в Эстонии: жильё, документы, работа и помощь в адаптации.'
+          icon: suitcase
+          url:
+            uri: '/ru/uslugi?life_situation=arrived'
+            options: {  }
+        label: 'Я приехал(а) в Эстонию'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: b661271b-42d4-4013-800c-888fe4343db0
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Я учу эстонский язык'
+          description: 'Найдите курс эстонского языка, материалы для самостоятельной учёбы и разговорную практику.'
+          icon: book
+          url:
+            uri: '/ru/uslugi?life_situation=learning'
+            options: {  }
+        label: 'Я учу эстонский язык'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 7dced761-ff52-485c-af2a-21990cddba88
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Я возвращаюсь в Эстонию'
+          description: 'Информация и поддержка при возвращении: работа, школа, жильё и документы.'
+          icon: house
+          url:
+            uri: '/ru/uslugi?life_situation=returning'
+            options: {  }
+        label: 'Я возвращаюсь в Эстонию'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: 840cc7c0-b1a4-4daa-8f79-f185f02242be
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Эстонцы за рубежом'
+          description: 'Эстонский язык, культура и общины для эстонцев, живущих за рубежом.'
+          icon: globe
+          url:
+            uri: '/ru/uslugi?life_situation=abroad'
+            options: {  }
+        label: 'Эстонцы за рубежом'
+      -
+        parent_uuid: d0b39e4f-cbb8-4c39-af0a-64140d30ba58
+        slot: items
+        uuid: ad8d389d-0a3a-4344-8c24-24d5d88d916e
+        component_id: sdc.insa.life-situation-card
+        inputs:
+          title: 'Участвую и вношу вклад'
+          description: 'Участвуйте в жизни сообщества, волонтёрстве и совместных мероприятиях.'
+          icon: people
+          url:
+            uri: '/ru/uslugi?life_situation=take_part'
+            options: {  }
+        label: 'Участвую и вношу вклад'
+      -
+        uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Избранные услуги'
+          heading_level: 2
+          link_label: 'Все услуги'
+          link_url:
+            uri: /ru/uslugi
+            options: {  }
+        label: 'Избранные услуги'
+      -
+        parent_uuid: acfdb5d3-79a5-4e00-b92c-9ff114f0cf42
+        slot: content
+        uuid: efb7be2d-912d-47e6-8e6c-b46fd6825832
+        component_id: block.views_block.insa_services-featured
+        inputs:
+          label: 'Избранные услуги'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'Список услуг'
+      -
+        uuid: 962c1609-6da2-445a-a57c-f3a8f947e3fb
+        component_id: sdc.insa.contact-block
+        inputs:
+          heading: 'Линия консультаций'
+          phone: '+372 000 0000'
+          email: noustamine@example.com
+          booking_url:
+            uri: 'https://example.com/broneeri'
+            options: {  }
+          hours: 'Пн–Пт 9:00–17:00'
+          languages:
+            - эстонский
+            - английский
+            - русский
+            - украинский
+        label: 'Контакты консультации'
+      -
+        uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Предстоящие мероприятия'
+          heading_level: 2
+        label: 'Предстоящие мероприятия'
+      -
+        parent_uuid: 4331191a-3100-4db3-bd4b-ec80e4e57154
+        slot: content
+        uuid: 5925d0b7-fb52-4f03-a944-cd70e2fdda87
+        component_id: block.views_block.insa_events-upcoming
+        inputs:
+          label: 'Предстоящие мероприятия'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'Список мероприятий'
+      -
+        uuid: 4e266479-5436-45e5-9182-c54d84cb3687
+        component_id: sdc.insa.teaser
+        inputs:
+          heading: 'Об Интеграционном фонде'
+          heading_level: 2
+          text: 'Мы поддерживаем людей, которые переезжают в Эстонию, учат эстонский язык или возвращаются на родину.'
+          url:
+            uri: /ru/o-nas
+            options: {  }
+          link_label: 'О нашей работе'
+        label: 'О фонде'
+      -
+        uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+        component_id: sdc.insa.section
+        inputs:
+          heading: Новости
+          heading_level: 2
+        label: Новости
+      -
+        parent_uuid: bde930f2-97cb-4d61-80ca-9f9169b23922
+        slot: content
+        uuid: 433dc15c-8000-4bb2-908a-168f2b2a9350
+        component_id: block.views_block.insa_news-latest
+        inputs:
+          label: 'Последние новости'
+          label_display: '0'
+          views_label: ''
+          items_per_page: null
+        label: 'Список новостей'
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /glavnaya
+        langcode: ru
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1

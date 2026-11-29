@@ -1,0 +1,74 @@
+uuid: ddd3b79e-45a9-4c83-b825-676210d269e3
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.node.counselling_point.field_booking_url
+    - field.field.node.counselling_point.field_city
+    - field.field.node.counselling_point.field_email
+    - field.field.node.counselling_point.field_hours
+    - field.field.node.counselling_point.field_phone
+    - field.field.node.counselling_point.field_service_languages
+    - node.type.counselling_point
+  module:
+    - link
+    - options
+    - telephone
+    - user
+id: node.counselling_point.default
+targetEntityType: node
+bundle: counselling_point
+mode: default
+content:
+  field_booking_url:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_city:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_email:
+    type: email_mailto
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_hours:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_phone:
+    type: telephone_link
+    label: above
+    settings:
+      title: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_service_languages:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden:
+  langcode: true
+  links: true

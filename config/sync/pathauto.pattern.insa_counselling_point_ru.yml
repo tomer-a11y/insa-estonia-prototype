@@ -1,0 +1,33 @@
+uuid: bf4373ba-339b-4345-ab19-d9fae71b8157
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.counselling_point
+  module:
+    - language
+    - node
+id: insa_counselling_point_ru
+label: 'Nõustamispunkt – vene'
+type: 'canonical_entities:node'
+pattern: '/konsultatsii/[node:title]'
+selection_criteria:
+  717fd087-7a92-449e-84bc-714968f0cc01:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      counselling_point: counselling_point
+  82c34bef-8553-49d9-9411-c91f325a89d9:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      ru: ru
+selection_logic: and
+weight: 8
+relationships:
+  'node:langcode:language':
+    label: Language

@@ -1,0 +1,54 @@
+/* TEDI's footer: sections in columns on the inverted surface, bold white
+   section headings. The component carries its own surface, so it reads the
+   same in isolation; the page container sets the inline gutter. */
+.site-footer {
+  display: grid;
+  gap: var(--insa-space-13);
+  padding-block: var(--insa-space-10);
+  background-color: var(--insa-color-footer);
+  color: var(--insa-color-text-on-brand);
+}
+
+.site-footer h2 {
+  margin-block-end: var(--insa-space-05);
+  font-size: var(--insa-font-size-body);
+  font-weight: var(--insa-font-weight-bold);
+  line-height: var(--insa-line-height-body);
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+  color: var(--insa-color-text-on-brand);
+}
+
+.site-footer ul {
+  display: grid;
+  gap: var(--insa-space-05);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Several menus in the links slot, such as life situations and legal links,
+   read as separate groups (D11.2). */
+.site-footer__links {
+  display: grid;
+  gap: var(--insa-space-13);
+}
+
+.site-footer p {
+  margin-block: 0 var(--insa-space-05);
+}
+
+.site-footer__name {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+@media (min-width: 48rem) {
+  .site-footer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-block: var(--insa-space-16);
+  }
+}

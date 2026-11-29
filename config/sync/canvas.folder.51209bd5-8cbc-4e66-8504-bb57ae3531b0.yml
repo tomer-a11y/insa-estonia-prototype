@@ -1,0 +1,19 @@
+uuid: 51209bd5-8cbc-4e66-8504-bb57ae3531b0
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.insa.event-card
+    - canvas.component.sdc.insa.life-situation-card
+    - canvas.component.sdc.insa.next-step
+    - canvas.component.sdc.insa.service-card
+    - canvas.component.sdc.insa.service-facts
+name: Services
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.insa.event-card
+  - sdc.insa.life-situation-card
+  - sdc.insa.next-step
+  - sdc.insa.service-card
+  - sdc.insa.service-facts

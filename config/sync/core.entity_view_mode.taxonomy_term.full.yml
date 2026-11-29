@@ -1,0 +1,13 @@
+uuid: a2eb0cbb-6a28-4956-b703-969825d7914f
+langcode: et
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: iukUENpf8CFvjZbGGacKX_Ges0-lU9z6zvsd32P6kbo
+id: taxonomy_term.full
+label: 'Taksonoomia termini lehekülg'
+description: ''
+targetEntityType: taxonomy_term
+cache: true

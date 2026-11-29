@@ -1,0 +1,28 @@
+.section {
+  margin-block-end: var(--insa-space-16);
+}
+
+.section__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--insa-space-05) var(--insa-space-13);
+  margin-block-end: var(--insa-space-13);
+}
+
+.section__heading {
+  margin: 0;
+}
+
+.section__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+  min-block-size: var(--insa-target-min);
+}
+
+.section__link .insa-icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+}

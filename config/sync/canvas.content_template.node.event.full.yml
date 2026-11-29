@@ -1,0 +1,47 @@
+uuid: 68e80b17-8180-43e9-8e80-a059262725f6
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.block.insa_event_details
+    - canvas.component.block.insa_next_step
+    - canvas.component.sdc.insa.page-title
+    - canvas.page_variant.insa_entity
+    - core.base_field_override.node.event.title
+    - core.entity_view_mode.node.full
+    - field.field.node.event.field_summary
+    - node.type.event
+  module:
+    - node
+id: node.event.full
+content_entity_type_id: node
+content_entity_type_bundle: event
+content_entity_type_view_mode: full
+component_tree:
+  '0:47ff63af-9f1b-47f0-bc26-e681f38b6408':
+    uuid: 47ff63af-9f1b-47f0-bc26-e681f38b6408
+    component_id: sdc.insa.page-title
+    component_version: 743033354a016d03
+    inputs:
+      title:
+        sourceType: entity-field
+        expression: 'ℹ︎␜entity:node:event␝title␞␟value'
+      lead:
+        sourceType: entity-field
+        expression: 'ℹ︎␜entity:node:event␝field_summary␞␟value'
+  '1:8e13915a-56f5-43fc-8ddf-9854c4d0e502':
+    uuid: 8e13915a-56f5-43fc-8ddf-9854c4d0e502
+    component_id: block.insa_event_details
+    component_version: d0a5363a7cafcad1
+    inputs:
+      label: 'Sündmuse andmed'
+      label_display: '0'
+  '2:5d60ca6f-3a9b-439b-872d-5ae7125f8b01':
+    uuid: 5d60ca6f-3a9b-439b-872d-5ae7125f8b01
+    component_id: block.insa_next_step
+    component_version: b9d2ba0a6d7ca184
+    inputs:
+      label: Registreerimine
+      label_display: '0'
+exposed_slots: {  }
+page_variant: insa_entity

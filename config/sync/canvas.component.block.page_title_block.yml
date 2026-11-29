@@ -1,0 +1,20 @@
+uuid: a9599b15-c90b-4217-a6d3-0a2f02818f55
+langcode: et
+status: false
+dependencies: {  }
+active_version: 68a77c1b8f379e86
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: page_title_block
+        label: 'Lehe pealkiri'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Lehe pealkiri'
+id: block.page_title_block
+provider: core
+source: block
+source_local_id: page_title_block

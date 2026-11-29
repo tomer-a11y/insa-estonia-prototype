@@ -1,0 +1,33 @@
+uuid: 3bf16da8-4fe3-4c76-a1c9-12c5b2a5805a
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.event
+  module:
+    - language
+    - node
+id: insa_event_ru
+label: 'Sündmus – vene'
+type: 'canonical_entities:node'
+pattern: '/sobytiya/[node:title]'
+selection_criteria:
+  e194773b-e08e-4300-823c-202ca2031ac7:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      event: event
+  a60e17c5-25d9-4bfd-b644-dcc24f640b37:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      ru: ru
+selection_logic: and
+weight: 5
+relationships:
+  'node:langcode:language':
+    label: Language

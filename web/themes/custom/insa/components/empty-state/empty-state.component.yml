@@ -1,0 +1,33 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Empty state
+description: 'Shown when a list has no results: explains why and offers a way forward.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: 'Say plainly that nothing was found.'
+      examples:
+        - 'No services match your choices'
+    text:
+      type: string
+      pattern: '(.|\r?\n)*'
+      title: Text
+      description: 'Suggest what to do next.'
+      examples:
+        - 'Try removing a filter, or ask a counsellor for help.'
+slots:
+  actions:
+    title: Actions
+    description: 'A way forward, for example a link to counselling.'
+thirdPartySettings:
+  insa_core:
+    # Content for the component library page only. Not slot examples:
+    # Canvas renders those on the live page when a slot is empty (D10.8).
+    demo_slots:
+      actions: '<a href="#">Contact counselling</a>'

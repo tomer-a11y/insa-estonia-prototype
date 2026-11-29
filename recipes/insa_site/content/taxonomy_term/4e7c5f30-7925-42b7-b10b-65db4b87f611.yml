@@ -1,0 +1,112 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 4e7c5f30-7925-42b7-b10b-65db4b87f611
+  bundle: life_situation
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Osalen ja panustan'
+  weight:
+    -
+      value: 4
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_card_description:
+    -
+      value: 'Osale kogukonna tegevustes, vabatahtlikus töös ja ühistes ettevõtmistes.'
+  field_icon:
+    -
+      value: people
+  field_key:
+    -
+      value: take_part
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Take part'
+    weight:
+      -
+        value: 4
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Join community activities, volunteering and shared events.'
+    field_icon:
+      -
+        value: people
+    field_key:
+      -
+        value: take_part
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Участвую и вношу вклад'
+    weight:
+      -
+        value: 4
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Участвуйте в жизни сообщества, волонтёрстве и совместных мероприятиях.'
+    field_icon:
+      -
+        value: people
+    field_key:
+      -
+        value: take_part

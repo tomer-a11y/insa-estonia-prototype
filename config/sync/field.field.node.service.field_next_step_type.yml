@@ -1,0 +1,21 @@
+uuid: 18179b6f-0319-45bd-b575-648e7ac4391e
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_next_step_type
+    - node.type.service
+  module:
+    - options
+id: node.service.field_next_step_type
+field_name: field_next_step_type
+entity_type: node
+bundle: service
+label: 'Mida teha nüüd? Liik'
+description: 'Määrab nupu ikooni.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

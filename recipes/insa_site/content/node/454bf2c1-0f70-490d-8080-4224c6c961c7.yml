@@ -1,0 +1,264 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 454bf2c1-0f70-490d-8080-4224c6c961c7
+  bundle: service
+  default_langcode: et
+  depends:
+    aaef007e-f93a-44fd-958f-23a2217f22fb: taxonomy_term
+    f652dd8d-b20a-4581-b61f-685018df97b9: node
+    125fd183-b863-4415-89bc-900eca1e6f1b: taxonomy_term
+    625ddfd3-0a35-45c6-84bf-8ee407a9aab5: media
+    947883d5-a01f-457a-a582-8dc03372c772: taxonomy_term
+    e66d3b08-97fb-482e-b8c2-a91f826d883c: taxonomy_term
+    c172cb45-7a0f-4e95-b6bb-647cda360529: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nõustamine Eestisse naasjatele'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      alias: /teenused/noustamine-eestisse-naasjatele
+      langcode: et
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_audience_text:
+    -
+      value: '<p>Eesti kodanikud ja nende pereliikmed, kes elavad välismaal ja plaanivad Eestisse tagasi tulla.</p>'
+      format: basic_html
+  field_benefit_text:
+    -
+      value: '<p>Saad isikliku nõu ja kontrollnimekirja: mida enne kolimist korraldada ja kust abi leida.</p>'
+      format: basic_html
+  field_city:
+    -
+      entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+  field_cost:
+    -
+      value: Tasuta
+  field_counselling_point:
+    -
+      entity: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_featured:
+    -
+      value: true
+  field_format:
+    -
+      entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+  field_image:
+    -
+      entity: 625ddfd3-0a35-45c6-84bf-8ee407a9aab5
+  field_life_situation:
+    -
+      entity: 947883d5-a01f-457a-a582-8dc03372c772
+  field_next_step_label:
+    -
+      value: 'Võta ühendust nõustajaga'
+  field_next_step_type:
+    -
+      value: contact
+  field_next_step_url:
+    -
+      title: null
+      options: {  }
+      target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+  field_summary:
+    -
+      value: 'Nõustaja aitab plaanida Eestisse naasmist: tööd, kooli, elukohta ja dokumente. Nõustamine toimub veebis või telefoni teel.'
+  field_target_group:
+    -
+      entity: e66d3b08-97fb-482e-b8c2-a91f826d883c
+    -
+      entity: c172cb45-7a0f-4e95-b6bb-647cda360529
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Counselling for people returning to Estonia'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /services/counselling-people-returning-estonia
+        langcode: en
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Estonian citizens and their family members who live abroad and plan to come back to Estonia.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>You get personal advice and a checklist: what to arrange before moving and where to find help.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Free
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    field_image:
+      -
+        entity: 625ddfd3-0a35-45c6-84bf-8ee407a9aab5
+    field_life_situation:
+      -
+        entity: 947883d5-a01f-457a-a582-8dc03372c772
+    field_next_step_label:
+      -
+        value: 'Contact a counsellor'
+    field_next_step_type:
+      -
+        value: contact
+    field_next_step_url:
+      -
+        title: null
+        options: {  }
+        target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_summary:
+      -
+        value: 'A counsellor helps you plan your return to Estonia: work, school, housing and documents. Counselling takes place online or by phone.'
+    field_target_group:
+      -
+        entity: e66d3b08-97fb-482e-b8c2-a91f826d883c
+      -
+        entity: c172cb45-7a0f-4e95-b6bb-647cda360529
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Консультация для возвращающихся в Эстонию'
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        alias: /uslugi/konsultaciya-dlya-vozvrashchayushchikhsya-v-estoniyu
+        langcode: ru
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_audience_text:
+      -
+        value: '<p>Граждане Эстонии и члены их семей, которые живут за рубежом и планируют вернуться в Эстонию.</p>'
+        format: basic_html
+    field_benefit_text:
+      -
+        value: '<p>Вы получите личный совет и список дел: что устроить до переезда и где найти помощь.</p>'
+        format: basic_html
+    field_city:
+      -
+        entity: aaef007e-f93a-44fd-958f-23a2217f22fb
+    field_cost:
+      -
+        value: Бесплатно
+    field_counselling_point:
+      -
+        entity: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_featured:
+      -
+        value: true
+    field_format:
+      -
+        entity: 125fd183-b863-4415-89bc-900eca1e6f1b
+    field_image:
+      -
+        entity: 625ddfd3-0a35-45c6-84bf-8ee407a9aab5
+    field_life_situation:
+      -
+        entity: 947883d5-a01f-457a-a582-8dc03372c772
+    field_next_step_label:
+      -
+        value: 'Связаться с консультантом'
+    field_next_step_type:
+      -
+        value: contact
+    field_next_step_url:
+      -
+        title: null
+        options: {  }
+        target_uuid: f652dd8d-b20a-4581-b61f-685018df97b9
+    field_summary:
+      -
+        value: 'Консультант поможет спланировать возвращение в Эстонию: работу, школу, жильё и документы. Консультации проходят онлайн или по телефону.'
+    field_target_group:
+      -
+        entity: e66d3b08-97fb-482e-b8c2-a91f826d883c
+      -
+        entity: c172cb45-7a0f-4e95-b6bb-647cda360529

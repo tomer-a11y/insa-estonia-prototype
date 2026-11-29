@@ -1,0 +1,33 @@
+uuid: f573b17f-8be8-427b-974f-60c761e24281
+langcode: et
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_next_step_type
+field_name: field_next_step_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: register
+      label: Registreerimine
+    -
+      value: apply
+      label: Taotlemine
+    -
+      value: contact
+      label: 'Kontakti võtmine'
+    -
+      value: read
+      label: Lugemine
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

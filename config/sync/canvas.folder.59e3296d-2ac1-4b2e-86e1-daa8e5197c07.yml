@@ -1,0 +1,15 @@
+uuid: 59e3296d-2ac1-4b2e-86e1-daa8e5197c07
+langcode: et
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.insa.card-grid
+    - canvas.component.sdc.insa.page-frame
+    - canvas.component.sdc.insa.section
+name: Layout
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.insa.card-grid
+  - sdc.insa.page-frame
+  - sdc.insa.section

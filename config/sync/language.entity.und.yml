@@ -1,0 +1,11 @@
+uuid: f0e12803-a0ad-47ff-a740-1854e58ca786
+langcode: et
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: eNX6lLCKDaY83nCMh20My---y03KbiFlv802DKCCpvg
+id: und
+label: Määratlemata
+direction: ltr
+weight: 3
+locked: true

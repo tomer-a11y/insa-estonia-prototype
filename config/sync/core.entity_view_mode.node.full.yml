@@ -1,0 +1,13 @@
+uuid: 06d03743-83ea-4b7d-b4e9-f9da1186c796
+langcode: et
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: QJ2aZ1xfVf59aq6Pz5X7fyUOa2HxuCoTwQ_RQjoulAU
+id: node.full
+label: 'Kogu sisu'
+description: ''
+targetEntityType: node
+cache: true

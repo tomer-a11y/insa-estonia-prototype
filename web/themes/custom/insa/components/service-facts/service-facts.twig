@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Service facts: the fixed questions of a service page.
+ */
+#}
+<div{{ attributes.addClass('service-facts') }}>
+  <div class="service-facts__item">
+    <h2 class="service-facts__question">{{ 'Who is it for?'|t }}</h2>
+    <div class="service-facts__answer">{{ audience }}</div>
+  </div>
+  <div class="service-facts__item">
+    <h2 class="service-facts__question">{{ 'What do you get?'|t }}</h2>
+    <div class="service-facts__answer">{{ benefit }}</div>
+  </div>
+  <div class="service-facts__item">
+    <h2 class="service-facts__question">{{ 'Cost'|t }}</h2>
+    <p class="service-facts__answer">{{ cost }}</p>
+  </div>
+  {% if details %}
+    <div class="service-facts__item">
+      <h2 class="service-facts__question">{{ 'More details'|t }}</h2>
+      <div class="service-facts__answer">{{ details }}</div>
+    </div>
+  {% endif %}
+</div>

@@ -1,0 +1,14 @@
+uuid: 69a2359b-ad97-4557-bc72-5b72cee93ae9
+langcode: et
+status: true
+dependencies:
+  config:
+    - user.role.insa_evaluator
+  module:
+    - user
+id: user_remove_role_action.insa_evaluator
+label: 'Remove the Hindaja role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: insa_evaluator

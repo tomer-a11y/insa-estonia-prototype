@@ -1,0 +1,112 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: f7b37796-16b9-4e73-8121-1a3898b78234
+  bundle: life_situation
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'Õpin eesti keelt'
+  weight:
+    -
+      value: 1
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  field_card_description:
+    -
+      value: 'Leia eesti keele kursus, iseõppe materjalid ja võimalusi keelt harjutada.'
+  field_icon:
+    -
+      value: book
+  field_key:
+    -
+      value: learning
+translations:
+  en:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'I am learning Estonian'
+    weight:
+      -
+        value: 1
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Find an Estonian course, self-study materials and chances to practise.'
+    field_icon:
+      -
+        value: book
+    field_key:
+      -
+        value: learning
+  ru:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: 'Я учу эстонский язык'
+    weight:
+      -
+        value: 1
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    field_card_description:
+      -
+        value: 'Найдите курс эстонского языка, материалы для самостоятельной учёбы и разговорную практику.'
+    field_icon:
+      -
+        value: book
+    field_key:
+      -
+        value: learning

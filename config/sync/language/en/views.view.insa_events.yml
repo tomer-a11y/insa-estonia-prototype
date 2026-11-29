@@ -1,0 +1,11 @@
+label: Events
+description: 'Block of upcoming events.'
+display:
+  default:
+    display_title: Default
+    display_options:
+      title: 'Upcoming events'
+  upcoming:
+    display_title: 'Upcoming events'
+    display_options:
+      block_description: 'Upcoming events'

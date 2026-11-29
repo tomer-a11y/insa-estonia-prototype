@@ -1,0 +1,44 @@
+label: 'INSA – по умолчанию'
+description: 'Страницы, заголовок которых задаёт Drupal: списки, вход, страницы ошибок.'
+component_tree:
+  7e6c7832-4239-4d7b-9d03-4c4f1b95c178:
+    inputs:
+      label: 'Название сайта'
+  6c16b2b8-8f34-48bf-938d-547734fa9e18:
+    inputs:
+      label: 'Главное меню'
+  f099799e-d35d-4ad9-af5d-b80af1bbccb5:
+    inputs:
+      label: 'Выбор языка'
+  e5a67fda-9247-49fd-bb07-f29be1f91f60:
+    inputs:
+      label: Сообщения
+  db269e74-7529-41e0-b9d9-134814eddd61:
+    inputs:
+      label: Вкладки
+  33ce7a85-fd08-4520-8992-fc64cfe911a2:
+    inputs:
+      label: Действия
+  45668d2d-3320-476e-9d44-7c3515d3a72a:
+    inputs:
+      label: 'Заголовок страницы'
+  c6955a6c-5ec6-496d-8183-de7c8352bcac:
+    inputs:
+      address: |-
+        Примерная улица 1
+        10111 Таллин, Эстония
+  5027dd49-352f-4233-9233-b9379d1e0305:
+    inputs:
+      label: 'Жизненные ситуации'
+  65229d19-bd1e-4cf0-8d70-1e89d3925c07:
+    inputs:
+      text:
+        value: '<p>Пример контакта: <a href="mailto:info@example.com">info@example.com</a></p>'
+  a4775241-6a22-4684-b804-8db2e02fd5f1:
+    inputs:
+      contact_label: Контакты
+      contact_url:
+        uri: /ru/konsultatsii/liniya-konsultaciy
+  74eb55aa-c329-4ceb-b01d-e0d9d12b58ab:
+    inputs:
+      label: 'Правовая информация'

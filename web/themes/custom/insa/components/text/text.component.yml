@@ -1,0 +1,18 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Text
+description: 'Formatted text written by an editor: paragraphs, lists, links and emphasis.'
+group: Content
+status: stable
+props:
+  type: object
+  required:
+    - text
+  properties:
+    text:
+      type: string
+      contentMediaType: text/html
+      x-formatting-context: block
+      title: Text
+      description: 'Paragraphs, lists and links. For a heading, put the text in a section.'
+      examples:
+        - '<p>Integratsiooni Sihtasutus supports people who settle in Estonia, learn Estonian or return home.</p>'

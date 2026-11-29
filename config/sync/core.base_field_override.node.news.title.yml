@@ -1,0 +1,18 @@
+uuid: 06cc3c7d-30e5-472e-aad4-463605cddfbd
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.news
+id: node.news.title
+field_name: title
+entity_type: node
+bundle: news
+label: Pealkiri
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

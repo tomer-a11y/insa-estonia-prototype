@@ -1,0 +1,26 @@
+uuid: 74a53a1b-cb7a-4b57-b98a-446e15054ff9
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.city.field_key
+    - taxonomy.vocabulary.city
+  module:
+    - text
+id: taxonomy_term.city.default
+targetEntityType: taxonomy_term
+bundle: city
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_card_description: true
+  field_icon: true
+  field_key: true
+  langcode: true

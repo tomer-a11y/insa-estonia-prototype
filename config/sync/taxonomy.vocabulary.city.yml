@@ -1,0 +1,9 @@
+uuid: bf728046-20f0-4530-8cf4-23f765352c80
+langcode: et
+status: true
+dependencies: {  }
+name: Linn
+vid: city
+description: 'Kus teenust pakutakse.'
+weight: 4
+new_revision: false

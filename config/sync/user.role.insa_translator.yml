@@ -1,0 +1,65 @@
+uuid: e6dfdf48-1d74-4ef2-a3e6-c4059d68bdab
+langcode: et
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.canvas_html_block
+    - filter.format.canvas_html_inline
+    - media.type.image
+    - node.type.counselling_point
+    - node.type.event
+    - node.type.news
+    - node.type.service
+    - taxonomy.vocabulary.city
+    - taxonomy.vocabulary.language_level
+    - taxonomy.vocabulary.life_situation
+    - taxonomy.vocabulary.service_format
+    - taxonomy.vocabulary.target_group
+    - workflows.workflow.editorial
+  module:
+    - canvas
+    - canvas_translate
+    - content_moderation
+    - content_translation
+    - filter
+    - insa_core
+    - menu_link_content
+    - node
+    - system
+    - taxonomy
+    - toolbar
+id: insa_translator
+label: Tõlkija
+weight: 3
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access taxonomy overview'
+  - 'access toolbar'
+  - 'create content translations'
+  - 'edit canvas_page'
+  - 'translate canvas content'
+  - 'translate canvas_page'
+  - 'translate city taxonomy_term'
+  - 'translate counselling_point node'
+  - 'translate event node'
+  - 'translate image media'
+  - 'translate language_level taxonomy_term'
+  - 'translate life_situation taxonomy_term'
+  - 'translate menu_link_content'
+  - 'translate news node'
+  - 'translate service node'
+  - 'translate service_format taxonomy_term'
+  - 'translate target_group taxonomy_term'
+  - 'update content translations'
+  - 'use editorial transition create_new_draft'
+  - 'use editorial transition submit_for_review'
+  - 'use text format basic_html'
+  - 'use text format canvas_html_block'
+  - 'use text format canvas_html_inline'
+  - 'view any unpublished content'
+  - 'view insa component library'
+  - 'view latest version'
+  - 'view the administration theme'

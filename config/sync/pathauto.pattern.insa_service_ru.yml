@@ -1,0 +1,33 @@
+uuid: 917dd3f8-7e22-44bb-835a-a331e43f0182
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - language
+    - node
+id: insa_service_ru
+label: 'Teenus – vene'
+type: 'canonical_entities:node'
+pattern: '/uslugi/[node:title]'
+selection_criteria:
+  2a56f505-f995-4ada-8b2b-3b64c02430d4:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+  c898f4d5-bf8c-454f-b6bf-3c4ee8ebb722:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      ru: ru
+selection_logic: and
+weight: 2
+relationships:
+  'node:langcode:language':
+    label: Language

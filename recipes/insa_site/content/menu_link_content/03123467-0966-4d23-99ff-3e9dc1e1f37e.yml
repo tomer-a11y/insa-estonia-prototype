@@ -1,0 +1,133 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 03123467-0966-4d23-99ff-3e9dc1e1f37e
+  bundle: menu_link_content
+  default_langcode: et
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Eestlased välismaal'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      uri: 'internal:/teenused?life_situation=abroad'
+      title: null
+      options: {  }
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: true
+  weight:
+    -
+      value: 3
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Estonians abroad'
+    menu_name:
+      -
+        value: footer
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=abroad'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 3
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Эстонцы за рубежом'
+    menu_name:
+      -
+        value: footer
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=abroad'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 3
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

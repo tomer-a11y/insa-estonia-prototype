@@ -1,0 +1,203 @@
+<?php
+
+/**
+ * @file
+ * Theme hooks for theme insa.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Block\BlockPluginInterface;
+use Drupal\Core\Cache\CacheableMetadata;
+use Drupal\Core\Entity\FieldableEntityInterface;
+use Drupal\Core\Field\EntityReferenceFieldItemListInterface;
+use Drupal\insa_core\EventDates;
+use Drupal\insa_core\GeneralCounselling;
+use Drupal\node\NodeInterface;
+
+/**
+ * Implements hook_preprocess_HOOK() for links__language_block.
+ *
+ * Adds a lang attribute to each language switcher link, so that screen
+ * readers pronounce every language name in its own language (WCAG 3.1.2,
+ * docs/SPEC.md, section 5). Core sets only hreflang. The keys of 'links' are
+ * the langcodes.
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_links__language_block(array &$variables): void {
+  if (!is_array($variables['links'] ?? NULL)) {
+    return;
+  }
+  foreach ($variables['links'] as $langcode => &$link) {
+    if (is_array($link) && isset($link['link']) && is_array($link['link'])) {
+      $link['link']['#options']['attributes']['lang'] = $langcode;
+    }
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for views_view__insa_services__page_1.
+ *
+ * The general counselling point: its contact block under the service list,
+ * and its address for the empty state's second way forward
+ * (docs/DECISIONS.md, D11.4).
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_views_view__insa_services__page_1(array &$variables): void {
+  $block = \Drupal::service('plugin.manager.block')->createInstance('insa_counselling_contact');
+  $variables['counselling'] = $block instanceof BlockPluginInterface ? $block->build() : [];
+
+  $cacheability = (new CacheableMetadata())->addCacheContexts(['languages:language_content']);
+  $point = \Drupal::service(GeneralCounselling::class)->point($cacheability);
+  if ($point !== NULL) {
+    $url = $point->toUrl()->toString(TRUE);
+    $cacheability->addCacheableDependency($url);
+    $variables['counselling_url'] = $url->getGeneratedUrl();
+  }
+  _insa_apply_cacheability($cacheability, $variables);
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for views_view_list.
+ *
+ * Lists whose class includes "card-grid" reuse the card-grid component's
+ * styles, so result lists keep list semantics and the component's layout.
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_views_view_list(array &$variables): void {
+  $class = (string) ($variables['view']->style_plugin->options['class'] ?? '');
+  if (str_contains($class, 'card-grid')) {
+    $variables['#attached']['library'][] = 'core/components.insa--card-grid';
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for node__service__teaser.
+ *
+ * Props of the service-card component, in the language of the node.
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_node__service__teaser(array &$variables): void {
+  $node = $variables['node'];
+  if (!$node instanceof NodeInterface) {
+    return;
+  }
+  $cacheability = CacheableMetadata::createFromRenderArray($variables);
+  $url = $node->toUrl()->toString(TRUE);
+  $cacheability->addCacheableDependency($url);
+  $tags = [];
+  foreach (['field_language_level', 'field_format', 'field_city'] as $field_name) {
+    $tags = array_merge($tags, _insa_term_labels($node, $field_name, $cacheability));
+  }
+  // Format and city can both be "online" ("Veebis"); show such a tag once.
+  $tags = array_values(array_unique($tags));
+  $variables['service_card'] = array_filter([
+    'title' => (string) $node->label(),
+    'summary' => (string) $node->get('field_summary')->value,
+    'url' => $url->getGeneratedUrl(),
+    'cost' => (string) $node->get('field_cost')->value,
+    'tags' => $tags,
+  ], static fn (mixed $value): bool => $value !== '' && $value !== []);
+  _insa_apply_cacheability($cacheability, $variables);
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for node__event__teaser.
+ *
+ * Props of the event-card component, in the language of the node.
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_node__event__teaser(array &$variables): void {
+  $node = $variables['node'];
+  if (!$node instanceof NodeInterface) {
+    return;
+  }
+  $cacheability = CacheableMetadata::createFromRenderArray($variables);
+  $url = $node->toUrl()->toString(TRUE);
+  $cacheability->addCacheableDependency($url);
+
+  $event_dates = \Drupal::service(EventDates::class);
+  $languages = $event_dates->languageLabels($node);
+
+  $variables['event_card'] = array_filter([
+    'title' => (string) $node->label(),
+    'date_text' => $event_dates->text($node->get('field_date')->first()),
+    'venue' => (string) $node->get('field_venue')->value,
+    'url' => $url->getGeneratedUrl(),
+    'language_badges' => $languages,
+  ], static fn (mixed $value): bool => $value !== '' && $value !== []);
+  _insa_apply_cacheability($cacheability, $variables);
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for node__news__teaser.
+ *
+ * Props of the teaser component, in the language of the node.
+ *
+ * @phpstan-param array<string, mixed> $variables
+ */
+function insa_preprocess_node__news__teaser(array &$variables): void {
+  $node = $variables['node'];
+  if (!$node instanceof NodeInterface) {
+    return;
+  }
+  $cacheability = CacheableMetadata::createFromRenderArray($variables);
+  $url = $node->toUrl()->toString(TRUE);
+  $cacheability->addCacheableDependency($url);
+  $variables['news_teaser'] = array_filter([
+    'heading' => (string) $node->label(),
+    'heading_level' => 3,
+    'text' => (string) $node->get('field_summary')->value,
+    'url' => $url->getGeneratedUrl(),
+    'link_label' => (string) t('Read the news item'),
+  ], static fn (mixed $value): bool => $value !== '');
+  _insa_apply_cacheability($cacheability, $variables);
+}
+
+/**
+ * Returns the labels of the terms a field references, in the current language.
+ *
+ * @param \Drupal\Core\Entity\FieldableEntityInterface $entity
+ *   The entity with the reference field.
+ * @param string $field_name
+ *   The name of a taxonomy term reference field.
+ * @param \Drupal\Core\Cache\CacheableMetadata $cacheability
+ *   Receives the terms as cache dependencies.
+ *
+ * @return string[]
+ *   The term labels.
+ */
+function _insa_term_labels(FieldableEntityInterface $entity, string $field_name, CacheableMetadata $cacheability): array {
+  if (!$entity->hasField($field_name)) {
+    return [];
+  }
+  $labels = [];
+  $items = $entity->get($field_name);
+  if (!$items instanceof EntityReferenceFieldItemListInterface) {
+    return [];
+  }
+  foreach ($items->referencedEntities() as $term) {
+    $cacheability->addCacheableDependency($term);
+    $labels[] = (string) \Drupal::service('entity.repository')->getTranslationFromContext($term)->label();
+  }
+  return $labels;
+}
+
+/**
+ * Adds cacheability to the variables of a template.
+ *
+ * @param \Drupal\Core\Cache\CacheableMetadata $cacheability
+ *   The cacheability to add.
+ * @param array<string, mixed> $variables
+ *   The template variables.
+ */
+function _insa_apply_cacheability(CacheableMetadata $cacheability, array &$variables): void {
+  $build = [];
+  $cacheability->applyTo($build);
+  $variables['#cache'] = $build['#cache'];
+}

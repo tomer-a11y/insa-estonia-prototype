@@ -1,0 +1,22 @@
+uuid: 430a0b4f-47e2-466e-bdea-d1c2923e923f
+langcode: et
+status: true
+dependencies:
+  module:
+    - insa_core
+active_version: d0a5363a7cafcad1
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: insa_event_details
+        label: 'Sündmuse andmed'
+        label_display: '0'
+        provider: insa_core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Sündmuse andmed'
+id: block.insa_event_details
+provider: insa_core
+source: block
+source_local_id: insa_event_details

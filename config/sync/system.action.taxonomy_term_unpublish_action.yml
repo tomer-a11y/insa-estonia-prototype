@@ -1,0 +1,13 @@
+uuid: 7bcacc20-89f2-4da1-a2a7-5df61b0db8a2
+langcode: et
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: z2sNRM3ECa7FPCGnSNje_9SmZJQgwhD_6fG_L4Mr8zI
+id: taxonomy_term_unpublish_action
+label: 'Muuda klassifikaatori termin avaldamata terminiks'
+type: taxonomy_term
+plugin: 'entity:unpublish_action:taxonomy_term'
+configuration: {  }

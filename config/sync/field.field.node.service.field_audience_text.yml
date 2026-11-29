@@ -1,0 +1,24 @@
+uuid: 3abec50a-cc87-42eb-82eb-3808312fdf68
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_audience_text
+    - filter.format.basic_html
+    - node.type.service
+  module:
+    - text
+id: node.service.field_audience_text
+field_name: field_audience_text
+entity_type: node
+bundle: service
+label: 'Kellele see on mõeldud?'
+description: 'Kes saavad teenust kasutada ja millised on tingimused.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

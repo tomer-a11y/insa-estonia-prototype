@@ -1,0 +1,26 @@
+uuid: 20789bb0-783c-4015-944f-d5307104804d
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.service_format.field_key
+    - taxonomy.vocabulary.service_format
+  module:
+    - text
+id: taxonomy_term.service_format.default
+targetEntityType: taxonomy_term
+bundle: service_format
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_card_description: true
+  field_icon: true
+  field_key: true
+  langcode: true

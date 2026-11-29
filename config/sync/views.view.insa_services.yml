@@ -1,0 +1,436 @@
+uuid: 9e4fb1b8-8705-40d1-8b8b-19f0d80b1890
+langcode: et
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - node.type.service
+    - taxonomy.vocabulary.life_situation
+  module:
+    - insa_core
+    - node
+    - user
+id: insa_services
+label: Teenused
+module: views
+description: 'Teenuste nimekiri filtritega ning esiletõstetud ja seotud teenuste plokid.'
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Teenused
+      pager:
+        type: full
+        options:
+          offset: 0
+          items_per_page: 12
+          total_pages: null
+          id: 0
+          tags:
+            next: 'Järgmine ›'
+            previous: '‹ Eelmine'
+            first: '« Esimene'
+            last: 'Viimane »'
+          expose:
+            items_per_page: false
+            items_per_page_label: 'Kirjeid lehel'
+            items_per_page_options: '5, 10, 25, 50'
+            items_per_page_options_all: false
+            items_per_page_options_all_label: '- Kõik -'
+            offset: false
+            offset_label: Nihe
+          quantity: 9
+      exposed_form:
+        type: basic
+        options:
+          submit_button: 'Näita teenuseid'
+          reset_button: false
+          reset_button_label: Lähtesta
+          exposed_sorts_label: Järjesta
+          expose_sort_order: false
+          sort_asc_label: Kasvav
+          sort_desc_label: Kahanev
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        sort:
+          id: sort
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            service: service
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          value:
+            '***LANGUAGE_language_interface***': '***LANGUAGE_language_interface***'
+          group: 1
+      style:
+        type: html_list
+        options:
+          grouping: {  }
+          row_class: ''
+          default_row_class: false
+          uses_fields: false
+          type: ul
+          wrapper_class: ''
+          class: 'card-grid card-grid--3'
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: teaser
+      query:
+        type: views_query
+        options:
+          query_comment: ''
+          disable_sql_rewrite: false
+          distinct: true
+          replica: false
+          query_tags: {  }
+      use_ajax: true
+      rendering_language: '***LANGUAGE_language_interface***'
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  featured:
+    id: featured
+    display_title: 'Esiletõstetud teenused'
+    display_plugin: block
+    position: 2
+    display_options:
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 3
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            service: service
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          value:
+            '***LANGUAGE_language_interface***': '***LANGUAGE_language_interface***'
+          group: 1
+        featured:
+          id: featured
+          table: node__field_featured
+          field: field_featured_value
+          plugin_id: boolean
+          value: '1'
+          group: 1
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        pager: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+      block_description: 'Esiletõstetud teenused'
+      block_category: INSA
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  page_1:
+    id: page_1
+    display_title: 'Teenuste nimekiri'
+    display_plugin: page
+    position: 1
+    display_options:
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            service: service
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          value:
+            '***LANGUAGE_language_interface***': '***LANGUAGE_language_interface***'
+          group: 1
+        life_situation:
+          id: life_situation
+          table: node__field_life_situation
+          field: field_life_situation_insa_key
+          plugin_id: insa_term_key
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: life_situation_op
+            label: Elusündmus
+            description: ''
+            use_operator: false
+            operator: life_situation_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: life_situation
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+        level:
+          id: level
+          table: node__field_language_level
+          field: field_language_level_insa_key
+          plugin_id: insa_term_key
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: level_op
+            label: Keeletase
+            description: ''
+            use_operator: false
+            operator: level_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: level
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+        format:
+          id: format
+          table: node__field_format
+          field: field_format_insa_key
+          plugin_id: insa_term_key
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: format_op
+            label: 'Teenuse vorm'
+            description: ''
+            use_operator: false
+            operator: format_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: format
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+        city:
+          id: city
+          table: node__field_city
+          field: field_city_insa_key
+          plugin_id: insa_term_key
+          operator: in
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: city_op
+            label: Linn
+            description: ''
+            use_operator: false
+            operator: city_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: city
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        filters: false
+        filter_groups: false
+        header: false
+      header:
+        intro:
+          id: intro
+          table: views
+          field: area
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>Leia endale sobiv teenus. Kitsenda tulemusi elusündmuse, keeletaseme, teenuse vormi või linna järgi.</p>'
+            format: basic_html
+          tokenize: false
+      display_extenders: {  }
+      path: teenused
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'taxonomy_term_list:city'
+        - 'taxonomy_term_list:language_level'
+        - 'taxonomy_term_list:life_situation'
+        - 'taxonomy_term_list:service_format'
+  related:
+    id: related
+    display_title: 'Seotud teenused'
+    display_plugin: block
+    position: 3
+    display_options:
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 2
+      arguments:
+        life_situation:
+          id: life_situation
+          table: node__field_life_situation
+          field: field_life_situation_target_id
+          plugin_id: entity_target_id
+          default_action: default
+          default_argument_type: taxonomy_tid
+          default_argument_options:
+            term_page: '0'
+            node: true
+            limit: true
+            vids:
+              life_situation: life_situation
+            anyall: +
+          break_phrase: true
+          not: false
+        not_current:
+          id: not_current
+          table: node_field_data
+          field: nid
+          entity_type: node
+          entity_field: nid
+          plugin_id: node_nid
+          default_action: default
+          default_argument_type: node
+          break_phrase: false
+          not: true
+      defaults:
+        pager: false
+        style: true
+        row: true
+        arguments: false
+      display_extenders: {  }
+      block_description: 'Seotud teenused'
+      block_category: INSA
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }

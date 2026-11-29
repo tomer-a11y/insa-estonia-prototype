@@ -1,0 +1,33 @@
+uuid: a11068d4-54d7-457c-a5bc-89f9855bbb35
+langcode: et
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_service_languages
+field_name: field_service_languages
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: et
+      label: 'eesti keel'
+    -
+      value: en
+      label: 'inglise keel'
+    -
+      value: ru
+      label: 'vene keel'
+    -
+      value: uk
+      label: 'ukraina keel'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

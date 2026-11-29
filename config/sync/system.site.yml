@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: HlN7eAN2N4JIHsYv56V4E7sqC9bS609KwvGFjyD_mgk
+langcode: et
+uuid: 64437d3c-15e1-44d5-8980-5f7eef23ae0f
+name: 'Integratsiooni Sihtasutus'
+mail: noreply@example.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /avaleht
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: et
+mail_notification: null

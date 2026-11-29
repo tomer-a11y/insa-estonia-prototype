@@ -1,0 +1,24 @@
+label: 'Редакционный процесс'
+type_settings:
+  states:
+    draft:
+      label: Черновик
+    needs_review:
+      label: 'На проверке'
+    published:
+      label: Опубликовано
+    archived:
+      label: 'В архиве'
+  transitions:
+    create_new_draft:
+      label: 'Создать черновик'
+    submit_for_review:
+      label: 'Отправить на проверку'
+    send_back:
+      label: 'Вернуть в черновик'
+    publish:
+      label: Опубликовать
+    archive:
+      label: Архивировать
+    restore:
+      label: 'Восстановить как черновик'

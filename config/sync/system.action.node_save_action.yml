@@ -1,0 +1,13 @@
+uuid: a5fee450-0b4f-4f68-a5b3-5d808236e3c7
+langcode: et
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: LhdsoZPL_pFas2fjaAWue4zvrQ_tEVofLYtcNec-JGM
+id: node_save_action
+label: 'Sisu salvestamine'
+type: node
+plugin: 'entity:save_action:node'
+configuration: {  }

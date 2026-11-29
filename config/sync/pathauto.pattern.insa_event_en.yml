@@ -1,0 +1,33 @@
+uuid: 98167f2a-2437-4787-a556-5b583c9a74d0
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.event
+  module:
+    - language
+    - node
+id: insa_event_en
+label: 'Sündmus – inglise'
+type: 'canonical_entities:node'
+pattern: '/events/[node:title]'
+selection_criteria:
+  9f677ea6-91e1-45de-8a0a-bd30b17fcd42:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      event: event
+  d022732b-d730-4482-9487-98ae31867113:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      en: en
+selection_logic: and
+weight: 4
+relationships:
+  'node:langcode:language':
+    label: Language

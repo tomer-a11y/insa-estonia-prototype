@@ -1,0 +1,24 @@
+{#
+/**
+ * @file
+ * Service card: linked name, summary, cost and tags.
+ */
+#}
+<article{{ attributes.addClass('service-card') }}>
+  <h3 class="service-card__title">
+    <a class="service-card__link" href="{{ url }}">{{ title }}</a>
+  </h3>
+  {% if summary %}
+    <p class="service-card__summary">{{ summary }}</p>
+  {% endif %}
+  {% if cost %}
+    <p class="service-card__cost"><span class="service-card__label">{{ 'Cost'|t }}:</span> {{ cost }}</p>
+  {% endif %}
+  {% if tags is not empty %}
+    <ul class="service-card__tags">
+      {% for tag in tags %}
+        <li class="service-card__tag">{{ tag }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</article>

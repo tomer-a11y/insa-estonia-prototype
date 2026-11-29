@@ -1,0 +1,18 @@
+uuid: 0fa38f71-8bb4-446f-8a13-1d99f34a93ac
+langcode: et
+status: true
+dependencies:
+  config:
+    - node.type.service
+id: node.service.title
+field_name: title
+entity_type: node
+bundle: service
+label: 'Teenuse nimi'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

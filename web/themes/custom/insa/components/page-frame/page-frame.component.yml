@@ -1,0 +1,23 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Page frame
+description: 'The landmarks of every page: header, main content and footer. Used by the Canvas page variants, not placed by editors.'
+group: Layout
+status: stable
+props:
+  type: object
+  properties: {}
+slots:
+  header:
+    title: Header
+    description: 'The site header.'
+  content:
+    title: Main content
+    description: 'Status messages, the page title and the page content.'
+  footer:
+    title: Footer
+    description: 'The site footer.'
+thirdPartySettings:
+  insa_core:
+    # The component library lists this component without rendering it: it is
+    # the frame of the page itself, and a page has one main landmark (D10.1).
+    library_preview: false

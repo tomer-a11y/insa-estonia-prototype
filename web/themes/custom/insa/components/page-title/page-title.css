@@ -1,0 +1,15 @@
+.page-title {
+  margin-block-end: var(--insa-space-14);
+}
+
+.page-title__heading {
+  margin-block-end: var(--insa-space-07);
+}
+
+.page-title__lead {
+  max-inline-size: var(--insa-measure);
+  margin: 0;
+  color: var(--insa-color-text-secondary);
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}

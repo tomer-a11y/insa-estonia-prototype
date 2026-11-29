@@ -1,0 +1,44 @@
+label: 'INSA – контент'
+description: 'Страницы шаблонов контента и страницы Canvas, которые показывают заголовок сами; с уведомлением о переводе.'
+component_tree:
+  f51c0db1-4964-4458-90e7-059c850a0a6f:
+    inputs:
+      label: 'Название сайта'
+  ee23513d-79f8-4566-8c5f-387146562170:
+    inputs:
+      label: 'Главное меню'
+  b1a1bdab-9a33-459c-b4c7-9e67852cace1:
+    inputs:
+      label: 'Выбор языка'
+  5b7caa74-b6da-4804-beb3-9404bf96bec9:
+    inputs:
+      label: Сообщения
+  64fb313a-292a-41d3-871e-5c1abaad84a8:
+    inputs:
+      label: Вкладки
+  c241ed79-e567-4ca4-8fcb-59c45e892d01:
+    inputs:
+      label: Действия
+  601ff2ea-25e8-4ca9-8729-f61c4f262cde:
+    inputs:
+      label: 'Уведомление о переводе'
+  e53b1ebb-a69a-43eb-9b0f-c2968b4115bc:
+    inputs:
+      address: |-
+        Примерная улица 1
+        10111 Таллин, Эстония
+  72018a0c-9d90-4e44-bc81-7b4ae6f46be7:
+    inputs:
+      label: 'Жизненные ситуации'
+  bfed84fa-c6db-4478-9646-e66142c2c0ac:
+    inputs:
+      text:
+        value: '<p>Пример контакта: <a href="mailto:info@example.com">info@example.com</a></p>'
+  31379c3f-d492-4a2c-af8b-0baee4fe3830:
+    inputs:
+      contact_label: Контакты
+      contact_url:
+        uri: /ru/konsultatsii/liniya-konsultaciy
+  f300050f-dac8-418f-bb89-f10cdaed87d2:
+    inputs:
+      label: 'Правовая информация'

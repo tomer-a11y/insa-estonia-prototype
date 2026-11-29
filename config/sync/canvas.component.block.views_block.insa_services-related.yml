@@ -1,0 +1,26 @@
+uuid: 4c4e3632-c977-4d72-b96a-c1355257a2b4
+langcode: et
+status: true
+dependencies:
+  config:
+    - views.view.insa_services
+  module:
+    - views
+active_version: a42a5c5c2220648a
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:insa_services-related'
+        label: 'Seotud teenused'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Seotud teenused'
+id: block.views_block.insa_services-related
+provider: views
+source: block
+source_local_id: 'views_block:insa_services-related'

@@ -1,0 +1,12 @@
+{#
+/**
+ * @file
+ * Page title: the h1 of the page and an optional introduction.
+ */
+#}
+<div{{ attributes.addClass('page-title') }}>
+  <h1 class="page-title__heading">{{ title }}</h1>
+  {% if lead %}
+    <p class="page-title__lead">{{ lead }}</p>
+  {% endif %}
+</div>

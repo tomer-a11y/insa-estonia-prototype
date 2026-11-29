@@ -1,0 +1,21 @@
+uuid: 66d2a68f-fae2-4c51-9506-fe23c4ed3490
+langcode: et
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_language
+    - node.type.event
+  module:
+    - options
+id: node.event.field_event_language
+field_name: field_event_language
+entity_type: node
+bundle: event
+label: 'Sündmuse keel'
+description: 'Millises keeles sündmus toimub.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

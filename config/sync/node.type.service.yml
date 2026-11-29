@@ -1,0 +1,17 @@
+uuid: b9c0e567-0beb-4dbf-b287-c8f2296b09e5
+langcode: et
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Teenus
+type: service
+description: 'Teenus koos nelja kindla küsimuse ja järgmise sammuga.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

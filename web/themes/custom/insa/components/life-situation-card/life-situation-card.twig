@@ -1,0 +1,17 @@
+{#
+/**
+ * @file
+ * Life situation card: icon, linked title and description.
+ */
+#}
+<div{{ attributes.addClass('life-situation-card') }}>
+  <span class="life-situation-card__icon">
+    <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-{{ icon }}"></use></svg>
+  </span>
+  <h3 class="life-situation-card__title">
+    <a class="life-situation-card__link" href="{{ url }}">{{ title }}</a>
+  </h3>
+  {% if description %}
+    <p class="life-situation-card__description">{{ description }}</p>
+  {% endif %}
+</div>

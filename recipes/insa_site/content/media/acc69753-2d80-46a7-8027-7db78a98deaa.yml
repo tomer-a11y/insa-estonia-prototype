@@ -1,0 +1,99 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: acc69753-2d80-46a7-8027-7db78a98deaa
+  bundle: image
+  default_langcode: et
+  depends:
+    a4169ee8-08f5-459f-a457-f60827a05b05: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: Nõustamine
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  field_media_image:
+    -
+      alt: 'Joonistus: telefon ja kõnemull.'
+      title: ''
+      width: 1200
+      height: 800
+      entity: a4169ee8-08f5-459f-a457-f60827a05b05
+translations:
+  en:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Counselling
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Illustration: a phone and a speech bubble.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: a4169ee8-08f5-459f-a457-f60827a05b05
+  ru:
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    name:
+      -
+        value: Консультации
+    revision_translation_affected:
+      -
+        value: true
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    field_media_image:
+      -
+        alt: 'Рисунок: телефон и облачко с репликой.'
+        title: ''
+        width: 1200
+        height: 800
+        entity: a4169ee8-08f5-459f-a457-f60827a05b05

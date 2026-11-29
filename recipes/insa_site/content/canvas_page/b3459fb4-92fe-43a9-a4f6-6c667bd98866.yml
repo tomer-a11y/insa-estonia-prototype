@@ -1,0 +1,303 @@
+_meta:
+  version: '1.0'
+  entity_type: canvas_page
+  uuid: b3459fb4-92fe-43a9-a4f6-6c667bd98866
+  default_langcode: et
+default:
+  status:
+    -
+      value: true
+  owner:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Isikuandmete töötlemine'
+  description:
+    -
+      value: 'Näidistekst. Päris teksti koostab ja kinnitab sihtasutus enne veebilehe avaldamist.'
+  components:
+    -
+      uuid: 74fc52ac-a53b-41a7-87ec-e57d2a9a681d
+      component_id: sdc.insa.page-title
+      inputs:
+        title: 'Isikuandmete töötlemine'
+        lead: 'Näidistekst. Päris teksti koostab ja kinnitab sihtasutus enne veebilehe avaldamist.'
+      label: Pealkiri
+    -
+      uuid: b6e631cf-48b7-4acc-b384-bd145bbaa62f
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Selles teatises kirjeldame, milliseid isikuandmeid veebileht töötleb ja miks.</p>'
+          format: canvas_html_block
+      label: Sissejuhatus
+    -
+      uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Milliseid andmeid töötleme'
+        heading_level: 2
+      label: 'Milliseid andmeid töötleme'
+    -
+      parent_uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+      slot: content
+      uuid: f32e22f1-3a79-4fb8-89ce-ed3f37384fc0
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Veebileht ei kasuta jälgimis- ega reklaamiküpsiseid. Server salvestab tehnilised logid (IP-aadress, aeg ja avatud lehekülg), et tagada veebilehe turvalisus. Logisid hoitakse piiratud aja.</p>'
+          format: canvas_html_block
+      label: Tekst
+    -
+      uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+      component_id: sdc.insa.section
+      inputs:
+        heading: 'Sinu õigused'
+        heading_level: 2
+      label: 'Sinu õigused'
+    -
+      parent_uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+      slot: content
+      uuid: 6f40919b-fd66-4808-8d13-32f5716d4c80
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Sul on õigus tutvuda oma andmetega, nõuda nende parandamist või kustutamist ja esitada kaebus Andmekaitse Inspektsioonile. Need õigused tulenevad isikuandmete kaitse üldmäärusest.</p>'
+          format: canvas_html_block
+      label: Tekst
+    -
+      uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+      component_id: sdc.insa.section
+      inputs:
+        heading: Kontakt
+        heading_level: 2
+      label: Kontakt
+    -
+      parent_uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+      slot: content
+      uuid: 6f6d9f0d-0c80-4c4d-93a9-349572c76296
+      component_id: sdc.insa.text
+      inputs:
+        text:
+          value: '<p>Isikuandmetega seotud küsimused: <a href="mailto:andmekaitse@example.com">andmekaitse@example.com</a>.</p>'
+          format: canvas_html_block
+      label: Tekst
+  page_variant:
+    -
+      value: insa_entity
+  path:
+    -
+      alias: /isikuandmed
+      langcode: et
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 1
+translations:
+  en:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Privacy notice'
+    description:
+      -
+        value: 'Sample text. The foundation writes and approves the real text before the website is published.'
+    components:
+      -
+        uuid: 74fc52ac-a53b-41a7-87ec-e57d2a9a681d
+        component_id: sdc.insa.page-title
+        inputs:
+          title: 'Privacy notice'
+          lead: 'Sample text. The foundation writes and approves the real text before the website is published.'
+        label: Title
+      -
+        uuid: b6e631cf-48b7-4acc-b384-bd145bbaa62f
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>This notice describes which personal data the website processes and why.</p>'
+            format: canvas_html_block
+        label: Introduction
+      -
+        uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'What data we process'
+          heading_level: 2
+        label: 'What data we process'
+      -
+        parent_uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+        slot: content
+        uuid: f32e22f1-3a79-4fb8-89ce-ed3f37384fc0
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>The website uses no tracking or advertising cookies. The server keeps technical logs (IP address, time and page opened) to keep the website secure. The logs are kept for a limited time.</p>'
+            format: canvas_html_block
+        label: Text
+      -
+        uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Your rights'
+          heading_level: 2
+        label: 'Your rights'
+      -
+        parent_uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+        slot: content
+        uuid: 6f40919b-fd66-4808-8d13-32f5716d4c80
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>You have the right to see your data, to ask for it to be corrected or deleted, and to complain to the Estonian Data Protection Inspectorate. These rights come from the General Data Protection Regulation.</p>'
+            format: canvas_html_block
+        label: Text
+      -
+        uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+        component_id: sdc.insa.section
+        inputs:
+          heading: Contact
+          heading_level: 2
+        label: Contact
+      -
+        parent_uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+        slot: content
+        uuid: 6f6d9f0d-0c80-4c4d-93a9-349572c76296
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Questions about personal data: <a href="mailto:andmekaitse@example.com">andmekaitse@example.com</a>.</p>'
+            format: canvas_html_block
+        label: Text
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /privacy
+        langcode: en
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1
+  ru:
+    status:
+      -
+        value: true
+    owner:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'Обработка персональных данных'
+    description:
+      -
+        value: 'Пример текста. Настоящий текст фонд составит и утвердит перед публикацией сайта.'
+    components:
+      -
+        uuid: 74fc52ac-a53b-41a7-87ec-e57d2a9a681d
+        component_id: sdc.insa.page-title
+        inputs:
+          title: 'Обработка персональных данных'
+          lead: 'Пример текста. Настоящий текст фонд составит и утвердит перед публикацией сайта.'
+        label: Заголовок
+      -
+        uuid: b6e631cf-48b7-4acc-b384-bd145bbaa62f
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>В этом уведомлении описано, какие персональные данные обрабатывает сайт и зачем.</p>'
+            format: canvas_html_block
+        label: Введение
+      -
+        uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Какие данные мы обрабатываем'
+          heading_level: 2
+        label: 'Какие данные мы обрабатываем'
+      -
+        parent_uuid: 4b89b2a1-b618-4653-b4d6-879346c9fb37
+        slot: content
+        uuid: f32e22f1-3a79-4fb8-89ce-ed3f37384fc0
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Сайт не использует отслеживающие или рекламные файлы cookie. Сервер сохраняет технические журналы (IP-адрес, время и открытую страницу) для обеспечения безопасности сайта. Журналы хранятся ограниченное время.</p>'
+            format: canvas_html_block
+        label: Текст
+      -
+        uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+        component_id: sdc.insa.section
+        inputs:
+          heading: 'Ваши права'
+          heading_level: 2
+        label: 'Ваши права'
+      -
+        parent_uuid: 8776c900-9ed1-43f8-88dc-e0492604ff63
+        slot: content
+        uuid: 6f40919b-fd66-4808-8d13-32f5716d4c80
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Вы имеете право ознакомиться со своими данными, потребовать их исправления или удаления и подать жалобу в Инспекцию по защите данных Эстонии. Эти права установлены Общим регламентом по защите данных.</p>'
+            format: canvas_html_block
+        label: Текст
+      -
+        uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+        component_id: sdc.insa.section
+        inputs:
+          heading: Контакт
+          heading_level: 2
+        label: Контакт
+      -
+        parent_uuid: 0c84dc05-6593-4f1b-89c8-7ff2b5f13334
+        slot: content
+        uuid: 6f6d9f0d-0c80-4c4d-93a9-349572c76296
+        component_id: sdc.insa.text
+        inputs:
+          text:
+            value: '<p>Вопросы о персональных данных: <a href="mailto:andmekaitse@example.com">andmekaitse@example.com</a>.</p>'
+            format: canvas_html_block
+        label: Текст
+    page_variant:
+      -
+        value: insa_entity
+    path:
+      -
+        alias: /personalnye-dannye
+        langcode: ru
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 1

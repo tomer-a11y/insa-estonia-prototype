@@ -1,0 +1,22 @@
+uuid: de416b14-f843-4d3e-8faf-3b832b49c003
+langcode: et
+status: false
+dependencies:
+  module:
+    - language
+active_version: 67ec6ac14d9f3a98
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'language_block:language_interface'
+        label: 'Keele vahetaja'
+        label_display: '0'
+        provider: language
+    fallback_metadata:
+      slot_definitions: null
+label: 'Keele vahetaja'
+id: block.language_block.language_interface
+provider: language
+source: block
+source_local_id: 'language_block:language_interface'

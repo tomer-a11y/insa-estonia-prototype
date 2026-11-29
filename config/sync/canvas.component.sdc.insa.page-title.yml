@@ -1,0 +1,43 @@
+uuid: 4ed78564-e5bc-4159-af6c-652a509165ac
+langcode: et
+status: true
+dependencies:
+  theme:
+    - insa
+active_version: 743033354a016d03
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        title:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Estonian language courses'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        lead:
+          required: false
+          field_type: string_long
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textarea
+          default_value:
+            -
+              value: 'Find a course that fits your level, your schedule and your city.'
+          expression: ℹ︎string_long␟value
+          derived_schema_metadata:
+            string_shape:
+              pattern: '(.|\r?\n)*'
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Page title'
+id: sdc.insa.page-title
+provider: insa
+source: sdc
+source_local_id: 'insa:page-title'

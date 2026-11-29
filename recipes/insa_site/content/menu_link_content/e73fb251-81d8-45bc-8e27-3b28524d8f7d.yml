@@ -1,0 +1,133 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: e73fb251-81d8-45bc-8e27-3b28524d8f7d
+  bundle: menu_link_content
+  default_langcode: et
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Tulen Eestisse tagasi'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      uri: 'internal:/teenused?life_situation=returning'
+      title: null
+      options: {  }
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: true
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  content_translation_uid:
+    -
+      target_id: 0
+  content_translation_status:
+    -
+      value: true
+translations:
+  en:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'I am returning to Estonia'
+    menu_name:
+      -
+        value: main
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=returning'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 2
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true
+  ru:
+    enabled:
+      -
+        value: true
+    title:
+      -
+        value: 'Я возвращаюсь в Эстонию'
+    menu_name:
+      -
+        value: main
+    link:
+      -
+        uri: 'internal:/teenused?life_situation=returning'
+        title: null
+        options: {  }
+    external:
+      -
+        value: false
+    rediscover:
+      -
+        value: true
+    weight:
+      -
+        value: 2
+    expanded:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    content_translation_uid:
+      -
+        target_id: 0
+    content_translation_status:
+      -
+        value: true

@@ -1,0 +1,2 @@
+label: 'Target group'
+description: 'Who the service is for. Used in the filter and the breadcrumb.'

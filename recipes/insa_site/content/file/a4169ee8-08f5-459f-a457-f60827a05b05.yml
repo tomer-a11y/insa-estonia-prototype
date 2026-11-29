@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a4169ee8-08f5-459f-a457-f60827a05b05
+  default_langcode: et
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: noustamine.png
+  uri:
+    -
+      value: 'public://naidis/noustamine.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11941
+  status:
+    -
+      value: true

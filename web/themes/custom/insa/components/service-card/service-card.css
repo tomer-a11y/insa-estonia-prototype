@@ -1,0 +1,46 @@
+/* Service card: a TEDI card; tags are TEDI's secondary tags. */
+.service-card {
+  display: grid;
+  gap: var(--insa-space-05);
+  align-content: start;
+  block-size: 100%;
+  padding: var(--insa-card-padding);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.service-card__title {
+  margin: 0;
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+.service-card__summary,
+.service-card__cost {
+  margin: 0;
+}
+
+.service-card__label {
+  font-weight: var(--insa-font-weight-bold);
+}
+
+.service-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--insa-space-03);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.service-card__tag {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--insa-target-min);
+  padding-inline: var(--insa-space-03);
+  border-radius: var(--insa-radius);
+  background-color: var(--insa-color-surface-tertiary);
+  font-size: var(--insa-font-size-small);
+  line-height: var(--insa-line-height-small);
+}

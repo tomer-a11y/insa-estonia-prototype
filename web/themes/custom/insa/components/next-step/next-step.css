@@ -1,0 +1,43 @@
+/* Next step: a TEDI card with a left brand accent and the brand-quaternary
+   background; the action is a TEDI primary button. */
+.next-step {
+  padding: var(--insa-card-padding);
+  margin-block-end: var(--insa-space-16);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-inline-start: var(--insa-border-width-accent) solid var(--insa-color-brand);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface-brand-light);
+}
+
+.next-step__heading {
+  margin-block-end: var(--insa-space-10);
+}
+
+.next-step__button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--insa-space-03);
+  min-block-size: var(--insa-control-height);
+  padding: var(--insa-button-padding-y) var(--insa-button-padding-x);
+  border: var(--insa-border-width) solid var(--insa-color-brand);
+  border-radius: var(--insa-radius-pill);
+  background-color: var(--insa-color-brand);
+  color: var(--insa-color-text-on-brand);
+  text-decoration: none;
+}
+
+.next-step__button .insa-icon {
+  inline-size: var(--insa-icon-size-small);
+  block-size: var(--insa-icon-size-small);
+}
+
+.next-step__button:hover {
+  border-color: var(--insa-color-brand-dark);
+  background-color: var(--insa-color-brand-dark);
+  color: var(--insa-color-text-on-brand);
+}
+
+.next-step__button:active {
+  border-color: var(--insa-color-brand-darker);
+  background-color: var(--insa-color-brand-darker);
+}

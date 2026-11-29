@@ -1,0 +1,62 @@
+/* Life situation card: TEDI's card button. The whole card is the link,
+   through a stretched link; hover and active states are TEDI's. */
+.life-situation-card {
+  position: relative;
+  display: grid;
+  gap: var(--insa-space-05);
+  align-content: start;
+  block-size: 100%;
+  padding: var(--insa-card-padding);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.life-situation-card:hover {
+  border-color: var(--insa-color-card-hover-border);
+  background-color: var(--insa-color-surface-brand-light);
+}
+
+.life-situation-card:active {
+  border-color: var(--insa-color-card-active-border);
+  background-color: var(--insa-color-surface-brand-tint);
+}
+
+.life-situation-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--insa-space-18);
+  block-size: var(--insa-space-18);
+  border-radius: var(--insa-radius-pill);
+  background-color: var(--insa-color-surface-brand-tint);
+  color: var(--insa-color-brand-dark);
+}
+
+.life-situation-card__title {
+  margin: 0;
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+/* The link covers the whole card. */
+.life-situation-card__link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+/* The focus ring goes around the card, which is the visible target. */
+.life-situation-card__link:focus-visible {
+  outline: none;
+}
+
+.life-situation-card:has(.life-situation-card__link:focus-visible) {
+  outline: var(--insa-focus-width) solid var(--insa-focus-color);
+  outline-offset: var(--insa-focus-offset);
+}
+
+.life-situation-card__description {
+  margin: 0;
+  color: var(--insa-color-text-secondary);
+}

@@ -1,0 +1,31 @@
+services:
+  Drupal\insa_core\Config\FrontPageOverride:
+    # path_alias is a required core module; kernel tests may leave it out.
+    arguments: ['@config.storage', '@?path_alias.repository']
+    tags:
+      - { name: config.factory.override, priority: 5 }
+
+  Drupal\insa_core\EventDates:
+    autowire: true
+
+  Drupal\insa_core\GeneralCounselling:
+    autowire: true
+
+  Drupal\insa_core\EventSubscriber\DefaultContentSubscriber:
+    tags:
+      - { name: event_subscriber }
+
+  # Outside the page cache (priority 200), so cached pages get a fresh nonce.
+  Drupal\insa_core\StackMiddleware\CspNonce:
+    tags:
+      - { name: http_middleware, priority: 250 }
+
+  Drupal\insa_core\EventSubscriber\SecurityHeadersSubscriber:
+    autowire: true
+    tags:
+      - { name: event_subscriber }
+
+  Drupal\insa_core\Breadcrumb\ServiceBreadcrumbBuilder:
+    autowire: true
+    tags:
+      - { name: breadcrumb_builder, priority: 1000 }

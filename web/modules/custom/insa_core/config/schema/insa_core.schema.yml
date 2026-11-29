@@ -1,0 +1,42 @@
+# The blocks have no settings of their own. Fully validatable schemas make
+# them eligible as Canvas block components.
+block.settings.insa_translation_notice:
+  type: block_settings
+  label: 'Translation notice block'
+  constraints:
+    FullyValidatable: ~
+
+block.settings.insa_counselling_contact:
+  type: block_settings
+  label: 'Counselling contact block'
+  constraints:
+    FullyValidatable: ~
+
+block.settings.insa_next_step:
+  type: block_settings
+  label: 'Next step block'
+  constraints:
+    FullyValidatable: ~
+
+block.settings.insa_event_details:
+  type: block_settings
+  label: 'Event details block'
+  constraints:
+    FullyValidatable: ~
+
+block.settings.insa_service_details:
+  type: block_settings
+  label: 'Service details block'
+  constraints:
+    FullyValidatable: ~
+
+insa_core.settings:
+  type: config_object
+  label: 'INSA settings'
+  constraints:
+    FullyValidatable: ~
+  mapping:
+    general_counselling_point:
+      type: uuid
+      label: 'UUID of the general counselling point'
+      nullable: true

@@ -1,0 +1,7 @@
+insa_core.component_library:
+  path: '/insa/components'
+  defaults:
+    _controller: '\Drupal\insa_core\Controller\ComponentLibraryController::build'
+    _title: 'Component library'
+  requirements:
+    _permission: 'view insa component library'

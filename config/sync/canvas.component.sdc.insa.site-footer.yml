@@ -1,0 +1,51 @@
+uuid: 413b66fe-f112-4f03-9d45-706ad42b3b36
+langcode: et
+status: false
+dependencies:
+  theme:
+    - insa
+active_version: 15bb1b088111bd3b
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        org_name:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Integratsiooni Sihtasutus'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        address:
+          required: false
+          field_type: string_long
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textarea
+          default_value:
+            -
+              value: |-
+                Example street 1
+                10111 Tallinn
+          expression: ℹ︎string_long␟value
+          derived_schema_metadata:
+            string_shape:
+              pattern: '(.|\r?\n)*'
+    fallback_metadata:
+      slot_definitions:
+        links:
+          title: Links
+          description: 'Links to the life situations.'
+        contact:
+          title: Contact
+          description: 'Phone, email and other contact details.'
+label: 'Site footer'
+id: sdc.insa.site-footer
+provider: insa
+source: sdc
+source_local_id: 'insa:site-footer'

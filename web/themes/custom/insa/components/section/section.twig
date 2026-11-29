@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Section: a heading (level 2 or 3), an optional "see all" link and content.
+ */
+#}
+{% set level = heading_level in [2, 3] ? heading_level : 2 %}
+{# A section whose content renders empty (for example a Views block without
+   results) is left out, so no heading stands alone. #}
+{% set rendered_content = content|render %}
+{% if rendered_content|striptags('<img><svg><iframe><video><a><input><select><button>')|trim is not empty %}
+<div{{ attributes.addClass('section') }}>
+  <div class="section__header">
+    <h{{ level }} class="section__heading">{{ heading }}</h{{ level }}>
+    {% if link_url and link_label %}
+      <a class="section__link" href="{{ link_url }}">
+        {{- link_label -}}
+        <svg class="insa-icon" aria-hidden="true" focusable="false"><use href="#insa-icon-chevron-right"></use></svg>
+      </a>
+    {% endif %}
+  </div>
+  <div class="section__content">
+    {{ rendered_content }}
+  </div>
+</div>
+{% endif %}

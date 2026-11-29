@@ -1,0 +1,142 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1fed232d-7ed0-4df8-96b9-9265cf00cb76
+  bundle: news
+  default_langcode: et
+default:
+  revision_uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Tartus algavad uued õhtused eesti keele kursused'
+  created:
+    -
+      value: 1793606400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  moderation_state:
+    -
+      value: published
+  path:
+    -
+      langcode: et
+      alias: null
+  content_translation_source:
+    -
+      value: und
+  content_translation_outdated:
+    -
+      value: false
+  body:
+    -
+      value: '<p>Uued õhtused kursused on mõeldud neile, kes töötavad päeval. Tunnid on kaks korda nädalas ja rühmad on väikesed.</p>'
+      format: basic_html
+  field_summary:
+    -
+      value: 'Tartus algavad uued õhtused A2 taseme kursused. Registreerimine on avatud.'
+translations:
+  en:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'New evening Estonian courses start in Tartu'
+    created:
+      -
+        value: 1793606400
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        langcode: en
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    body:
+      -
+        value: '<p>The new evening courses are for people who work during the day. Classes are twice a week, in small groups.</p>'
+        format: basic_html
+    field_summary:
+      -
+        value: 'New evening courses at A2 level start in Tartu. Registration is open.'
+  ru:
+    revision_uid:
+      -
+        target_id: 1
+    status:
+      -
+        value: true
+    uid:
+      -
+        target_id: 1
+    title:
+      -
+        value: 'В Тарту начинаются новые вечерние курсы эстонского языка'
+    created:
+      -
+        value: 1793606400
+    promote:
+      -
+        value: false
+    sticky:
+      -
+        value: false
+    revision_translation_affected:
+      -
+        value: true
+    moderation_state:
+      -
+        value: published
+    path:
+      -
+        langcode: ru
+        alias: null
+    content_translation_source:
+      -
+        value: et
+    content_translation_outdated:
+      -
+        value: false
+    body:
+      -
+        value: '<p>Новые вечерние курсы предназначены для тех, кто работает днём. Занятия проходят два раза в неделю в небольших группах.</p>'
+        format: basic_html
+    field_summary:
+      -
+        value: 'В Тарту начинаются новые вечерние курсы уровня A2. Регистрация открыта.'

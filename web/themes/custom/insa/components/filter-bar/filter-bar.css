@@ -1,0 +1,50 @@
+.filter-bar {
+  display: grid;
+  gap: var(--insa-space-10);
+  padding: var(--insa-card-padding);
+  margin-block-end: var(--insa-space-13);
+  border: var(--insa-border-width) solid var(--insa-color-border);
+  border-radius: var(--insa-radius-card);
+  background-color: var(--insa-color-surface);
+}
+
+.filter-bar__count {
+  margin: 0;
+  font-weight: var(--insa-font-weight-bold);
+}
+
+/* The exposed filter form of the service list (views-exposed-form template). */
+.filter-form {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.filter-form__legend {
+  padding: 0;
+  margin-block-end: var(--insa-space-07);
+  font-size: var(--insa-font-size-h4);
+  line-height: var(--insa-line-height-h4);
+}
+
+.filter-form__fields > form,
+.filter-form__fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--insa-space-10);
+  align-items: end;
+}
+
+.filter-form .form-item,
+.filter-form .form-actions {
+  display: grid;
+  margin: 0;
+}
+
+.filter-form select {
+  inline-size: 100%;
+}
+
+.filter-form .form-actions {
+  align-self: end;
+}
