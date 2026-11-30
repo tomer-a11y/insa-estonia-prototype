@@ -19,8 +19,10 @@ tests). The install command also points DDEV's generated settings at the
 committed config sync directory on a fresh checkout. The first hosted run
 stopped at install because that path was not set. A second run stopped because
 Drush's `recipe:apply` command does not accept `--yes`; it has been removed.
-The workflow now redacts generated installation credentials from its logs.
-The server did not install Docker or DDEV and did not change the live site.
+The third showed that Drush resolves the recipe path from Drupal's root; the
+install command now passes its absolute project path. The workflow redacts
+generated installation credentials from its logs. The server did not install
+Docker or DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

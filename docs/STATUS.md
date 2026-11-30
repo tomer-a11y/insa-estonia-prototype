@@ -25,9 +25,11 @@ No Docker or DDEV was installed on the server, and the live site was not
 changed. The first hosted GitHub Actions run stopped at the fresh install
 because the generated settings pointed at an empty sync directory; the installer
 now sets the committed directory. The second run then stopped because
-`recipe:apply` does not accept `--yes`; that option has been removed. The
-workflow now redacts generated installation credentials from its logs. No test
-counts are claimed until a rerun completes successfully.
+`recipe:apply` does not accept `--yes`; that option has been removed. The third
+run showed the recipe path must be absolute from the project root; the installer
+now supplies it that way. The workflow redacts generated installation
+credentials from its logs. No test counts are claimed until a rerun completes
+successfully.
 
 ## Design pass (29 November 2026)
 
