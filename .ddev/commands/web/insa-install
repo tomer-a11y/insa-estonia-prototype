@@ -19,8 +19,9 @@ fi
 
 vendor/bin/drush site:install minimal --existing-config --yes
 vendor/bin/dr recipe:apply "$PWD/recipes/insa_site"
-vendor/bin/drush locale:import-all translations --override=all --yes
-vendor/bin/drush locale:import-all web/themes/custom/insa/translations --type=customized --override=all --yes
+vendor/bin/drush locale:import-all "$PWD/translations" --override=all --yes
+vendor/bin/drush locale:import-all \
+  "$PWD/web/themes/custom/insa/translations" --type=customized --override=all --yes
 vendor/bin/drush pathauto:aliases-generate update canonical_entities:node --yes
 vendor/bin/drush cache:rebuild
 

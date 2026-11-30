@@ -20,9 +20,11 @@ committed config sync directory on a fresh checkout. The first hosted run
 stopped at install because that path was not set. A second run stopped because
 Drush's `recipe:apply` command does not accept `--yes`; it has been removed.
 The third showed that Drush resolves the recipe path from Drupal's root; the
-install command now passes its absolute project path. The workflow redacts
-generated installation credentials from its logs. The server did not install
-Docker or DDEV and did not change the live site.
+install command now passes its absolute project path. The fourth run applied
+the recipe but showed that LocaleCommands also requires absolute paths; both
+translation directory paths are now absolute. The workflow redacts generated
+installation credentials from its logs. The server did not install Docker or
+DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

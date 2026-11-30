@@ -27,9 +27,10 @@ because the generated settings pointed at an empty sync directory; the installer
 now sets the committed directory. The second run then stopped because
 `recipe:apply` does not accept `--yes`; that option has been removed. The third
 run showed the recipe path must be absolute from the project root; the installer
-now supplies it that way. The workflow redacts generated installation
-credentials from its logs. No test counts are claimed until a rerun completes
-successfully.
+now supplies it that way. The fourth run applied the recipe but showed that
+Drush needs absolute paths for both translation directories; those are now
+used. The workflow redacts generated installation credentials from its logs.
+No test counts are claimed until a rerun completes successfully.
 
 ## Design pass (29 November 2026)
 
