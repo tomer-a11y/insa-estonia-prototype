@@ -23,8 +23,10 @@ The third showed that Drush resolves the recipe path from Drupal's root; the
 install command now passes its absolute project path. The fourth run applied
 the recipe but showed that LocaleCommands also requires absolute paths; both
 translation directory paths are now absolute. The workflow redacts generated
-installation credentials from its logs. The server did not install Docker or
-DDEV and did not change the live site.
+installation credentials from its logs. The fifth run completed install,
+configuration and PHPCS, then PHPStan rejected duplicate extensions already
+loaded by Composer; the redundant explicit includes are removed. The server did
+not install Docker or DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

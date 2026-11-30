@@ -30,7 +30,10 @@ run showed the recipe path must be absolute from the project root; the installer
 now supplies it that way. The fourth run applied the recipe but showed that
 Drush needs absolute paths for both translation directories; those are now
 used. The workflow redacts generated installation credentials from its logs.
-No test counts are claimed until a rerun completes successfully.
+The fifth run completed installation, configuration checks and PHPCS, then
+PHPStan rejected duplicate extension includes; those are removed because
+Composer's extension installer already loads them. No test counts are claimed
+until a rerun completes successfully.
 
 ## Design pass (29 November 2026)
 
