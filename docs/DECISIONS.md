@@ -27,7 +27,9 @@ installation credentials from its logs. The fifth run completed install,
 configuration and PHPCS, then PHPStan rejected duplicate extensions already
 loaded by Composer; the redundant explicit includes are removed. The sixth
 run's summary parser also encountered PHPStan's leading configuration note, so
-it now extracts the JSON document before counting. The server did not install
+it now extracts the JSON document before counting. The seventh run passed
+PHPStan and PHPUnit, but the PHPUnit summary parser expected attributes on the
+XML root; it now counts individual test cases. The server did not install
 Docker or DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components

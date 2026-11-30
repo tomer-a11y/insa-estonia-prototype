@@ -34,7 +34,9 @@ The fifth run completed installation, configuration checks and PHPCS, then
 PHPStan rejected duplicate extension includes; those are removed because
 Composer's extension installer already loads them. The sixth run got past
 PHPStan configuration but its JSON parser saw a leading configuration note;
-the summary parser now extracts the JSON document. No test counts are claimed
+the summary parser now extracts the JSON document. The seventh run passed
+PHPStan and PHPUnit, but the PHPUnit totals parser expected suite counters on
+the XML root; it now counts individual test cases. No test counts are claimed
 until a rerun completes successfully.
 
 ## Design pass (29 November 2026)

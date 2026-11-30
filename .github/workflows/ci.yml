@@ -85,7 +85,7 @@ jobs:
           set -euo pipefail
           log="$RUNNER_TEMP/phpstan.log"
           if ddev exec vendor/bin/phpstan analyse --no-progress --error-format=json >"$log" 2>&1; then
-            if ! summary="$(sed -n '/^{/,$p' "$log" | jq -er '"PASS — \(.totals.errors) errors across \(.files | length) files"')"; then
+            if ! summary="$(sed -n '/^{/,$p' "$log" | jq -er '"PASS — \(.totals.errors) errors"')"; then
               cat "$log"
               echo "summary=FAIL — invalid PHPStan JSON output" >>"$GITHUB_OUTPUT"
               exit 1
@@ -106,7 +106,16 @@ jobs:
           ddev exec mkdir -p /var/www/html/tests/playwright/test-results
           if ddev exec vendor/bin/phpunit -c web/core web/modules/custom --log-junit=/var/www/html/tests/playwright/test-results/phpunit-junit.xml >"$log" 2>&1; then
             cat "$log"
-            summary="$(python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("tests/playwright/test-results/phpunit-junit.xml").getroot(); n=int(r.attrib["tests"]); s=int(r.attrib.get("skipped", 0)); f=int(r.attrib.get("failures", 0))+int(r.attrib.get("errors", 0)); print(f"{n} total, {n-s-f} passed, {f} failed, {s} skipped")')"
+            summary="$(python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("tests/playwright/test-results/phpunit-junit.xml").getroot()
+          cases = list(root.iter("testcase"))
+          skipped = sum(case.find("skipped") is not None for case in cases)
+          failed = sum(case.find("failure") is not None or case.find("error") is not None for case in cases)
+          total = len(cases)
+          print(f"{total} total, {total - skipped - failed} passed, {failed} failed, {skipped} skipped")
+          PY
+          )"
             echo "summary=$summary" >>"$GITHUB_OUTPUT"
           else
             cat "$log"
