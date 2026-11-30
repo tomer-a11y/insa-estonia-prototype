@@ -18,7 +18,7 @@ PHP
 fi
 
 vendor/bin/drush site:install minimal --existing-config --yes
-vendor/bin/dr recipe:apply recipes/insa_site --yes
+vendor/bin/dr recipe:apply recipes/insa_site
 vendor/bin/drush locale:import-all translations --override=all --yes
 vendor/bin/drush locale:import-all web/themes/custom/insa/translations --type=customized --override=all --yes
 vendor/bin/drush pathauto:aliases-generate update canonical_entities:node --yes

@@ -28,18 +28,26 @@ jobs:
         run: |
           set -euo pipefail
           install_log="$RUNNER_TEMP/insa-install.log"
+          redact_install_log() {
+            local admin_password
+            admin_password="$(sed -n 's/^.*User password: //p' "$install_log" | tail -n 1)"
+            if [[ -n "$admin_password" ]]; then
+              echo "::add-mask::$admin_password"
+            fi
+            sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; s#User password: .*#User password: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+          }
           if ! ddev insa-install >"$install_log" 2>&1; then
-            sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+            redact_install_log
             exit 1
           fi
           evaluator_password="$(sed -n 's/^EVALUATOR_PASSWORD=//p' "$install_log" | tail -n 1)"
           if [[ -z "$evaluator_password" ]]; then
-            sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+            redact_install_log
             echo "Install did not emit the evaluator password needed by browser tests." >&2
             exit 1
           fi
           echo "::add-mask::$evaluator_password"
-          sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+          redact_install_log
           printf 'password=%s\n' "$evaluator_password" >>"$GITHUB_OUTPUT"
 
       - name: Check configuration is in sync
