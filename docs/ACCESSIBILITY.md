@@ -90,11 +90,11 @@ list, and service page in Estonian and Russian:
 
 ### Full test suite
 
-As of 30 November 2026, the requested fresh `ddev insa-install` suite was
-**not run**, so this task has no new PHPCS, PHPStan, PHPUnit or Playwright test
-totals. The local environment has no `ddev` executable, no `.ddev`
-configuration and no `tests/playwright` directory. The historical 26 November
-results in `docs/STATUS.md` are not presented as a rerun or as current counts.
+The local server did not run Docker or DDEV. The environment and tests were
+recreated on 30 November 2026, and the hosted GitHub Actions run is pending.
+No current PHPCS, PHPStan, PHPUnit or Playwright totals are claimed until that
+run completes successfully. The historical 26 November results in
+`docs/STATUS.md` are not presented as a rerun or as current counts.
 
 ## 2. Main issues found and fixed
 

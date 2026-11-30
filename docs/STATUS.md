@@ -1,8 +1,31 @@
 # Status
 
+## Repository recovery (30 November 2026)
+
+The original step-by-step development history was on a development machine
+that is no longer available. The repository history starts at import commit
+`11e0008`; it does not contain the original build-step commits. Historical
+descriptions elsewhere in this document are retained as documentation, not as
+a claim that those commits are present in this repository.
+
+The missing local environment, tests and CI files were recreated on 30 November
+2026 from `docs/SPEC.md`, `docs/DECISIONS.md`, `docs/USER-JOURNEY.md` and
+`README.md`:
+
+- `.ddev/config.yaml` and `.ddev/commands/web/insa-install`
+- `phpcs.xml.dist` and `phpstan.neon.dist`
+- `.github/workflows/ci.yml`
+- `tests/playwright/package.json`, `tests/playwright/package-lock.json`,
+  `tests/playwright/playwright.config.mjs`, and the four test files under
+  `tests/playwright/tests/`
+
+No Docker or DDEV was installed on the server, and the live site was not
+changed. Hosted GitHub Actions results are pending; no fresh test counts are
+claimed until that workflow completes successfully.
+
 ## Design pass (29 November 2026)
 
-You asked me to align the design with Annex 7, section 4 and with TEDI's components and patterns, not only its tokens. Done in one commit, "Design: align with TEDI components (Annex 7 section 4)". Nothing was deployed.
+The historical notes record the design being aligned with Annex 7, section 4 and with TEDI's components and patterns, not only its tokens. Nothing was deployed.
 
 - **Gap analysis:** `docs/DESIGN-GAPS.md`, written before the changes, compares each component and page pattern with TEDI Core 6.14.0 and TEDI React 21.0.0.
 - **Justification for the solution description:** the first section of `docs/DESIGN.md`, two pages at most.
@@ -10,15 +33,19 @@ You asked me to align the design with Annex 7, section 4 and with TEDI's compone
 - **Checks after a fresh install:** all pass (108 Playwright tests, axe 0 violations, config clean, status report clean, PHPCS, PHPStan, PHPUnit). New: a focus test on every focusable element at three widths, and a stricter long-text check.
 - **Screenshots:** `docs/screenshots/design/`, `before-*` and `after-*`.
 - **For your review:** the deviations from TEDI in `docs/DESIGN.md` ("Deviations from TEDI"), especially the visible language names and the "Menüü" label.
-- **Journey proof (D16.4):** `docs/USER-JOURNEY.md` gives every step with its URL on https://insa.fatfish.dev, the newcomer's and the returnee's journeys, and an evaluator click path in `docs/EVALUATOR-GUIDE.md`. The screenshots come from a fresh local install of the deployed commit, because Cloudflare turns automated browsers away.
+- **Journey proof (D16.4):** `docs/USER-JOURNEY.md` gives every step with its URL on https://insa.fatfish.dev, the newcomer's and the returnee's journeys, and an evaluator click path in `docs/EVALUATOR-GUIDE.md`. Historical notes say the screenshots came from a fresh local install; the deployed commit and source equivalence could not be verified after the development machine became unavailable.
 - **Decide before the evaluation (D16.4):** Cloudflare's bot protection also turns away automated checkers the authority might use on the live site (WAVE's online checker, the W3C validator, PageSpeed Insights). Ordinary browsers pass.
 - **Your follow-up (D16.3):** a lighter page (#F9F9F9), 12 px corners, pill-shaped fields and round icon backgrounds as on terviseportaal.ee, and a CC0 photo of a person in the home hero. Before the site goes public, consider a photo of your own with the person's consent: the stock photo's model release can't be confirmed.
 
-## Summary for Tomer (26 November 2026)
+## Historical progress report (26 November 2026)
 
-You asked me to work through steps 12–15 on my own, to skip step 16 and not start step 17. All four steps are done, each with its own commit, and all checks pass, with the exceptions listed below. Nothing was pushed or deployed.
+This section records the available progress notes from the development machine.
+Its step-by-step commits are not present in the repository history, which starts
+at import commit `11e0008`. The results below are historical reports, not
+reproducible commit links or current test results. Step 16 was skipped and step
+17 was not started in those notes.
 
-### What happened first: your step 11 review (`df9d295`)
+### Step 11 review notes
 
 - **D11.3, D11.5 and D11.7:** approved and recorded (D11.12).
 - **D11.6, the front page:**
@@ -28,16 +55,14 @@ You asked me to work through steps 12–15 on my own, to skip step 16 and not st
   - A browser test fails if `/et`, `/en` or `/ru` isn't the home page. It checks the canonical link and the alias.
 - **D11.7, in the evaluator guide:** cards are edited in Canvas, not in the vocabulary. The guide also says that term edits change the filter and breadcrumbs, and that menu links are edited separately.
 - **A bug found on the way (D11.11):** saving an imported Canvas page crashed in Canvas Translate. My generator had stored link and HTML inputs as plain strings instead of the mappings Canvas uses. Pages and variants were rebuilt with the right shapes, and a test now opens every page, variant and template for translation.
-- **One disclosure:** before your "no history rewriting" message arrived, I amended that local, unpushed follow-up commit once to add a missing fix (an optional service dependency). After your message, every fix went into a new commit.
-
 ### What each step delivered
 
-| Step | Commit | Delivered |
-| --- | --- | --- |
-| 12 Roles, permissions, workflow, reports, evaluator | `395cf44` | The four editorial roles plus `administrator`, with translated labels and workflow transitions per role. Module `insa_review`: four read-only reports (content model, modules, roles, configuration) with a toolbar entry. The evaluator account `hindaja`, created by `ddev insa-install` with a password generated each time and stored nowhere. `EvaluatorAccessTest`, role workflow tests, a test that every text format filters HTML. **Fixed a real bug:** translators got an empty translation form (D12.7) |
-| 13 Sample content and translations | `2e9ef88` | Nine services, two counselling points, three events, two news items, four Canvas pages and thirteen menu links, all in the recipe, mostly in three languages. Six self-drawn illustrations (CC0) as media with alt text in three languages; hero images on the home and about pages. A fresh install reproduces it all, checked by tests |
-| 14 Tests | `60f6f4e` | The journey in et, ru and en at 375, 834 and 1440 px; three clicks to registration; a keyboard-only run; `JourneyTest`; the Annex 7, 3.7 test (the evaluator edits a hero in Canvas and publishes); axe on every page of spec section 6 in three languages, 0 violations; 36 screenshots in `docs/screenshots/`. **Fixed:** translated URL aliases were lost on install (D14.2); "Email" was English on Russian pages (D14.7) |
-| 15 Docs | the commit that adds this file | `LICENCES.md` (generated from Composer, plus assets, translations, images, test tools), `ACCESSIBILITY.md` (results, issues fixed, manual check table), `USER-JOURNEY.md` (with screenshots), `PRE-EXISTING.md` (none), this file; README, evaluator guide, design, modules and AI-use docs completed |
+| Step | Recorded deliverables |
+| --- | --- |
+| 12 Roles, permissions, workflow, reports, evaluator | The four editorial roles plus `administrator`, with translated labels and workflow transitions per role. Module `insa_review`: four read-only reports (content model, modules, roles, configuration) with a toolbar entry. The evaluator account `hindaja`, created by `ddev insa-install` with a password generated each time and stored nowhere. `EvaluatorAccessTest`, role workflow tests, a test that every text format filters HTML. **Fixed a real bug:** translators got an empty translation form (D12.7) |
+| 13 Sample content and translations | Nine services, two counselling points, three events, two news items, four Canvas pages and thirteen menu links, all in the recipe, mostly in three languages. Six self-drawn illustrations (CC0) as media with alt text in three languages; hero images on the home and about pages. A fresh install was reported to reproduce it, checked by tests |
+| 14 Tests | The journey in et, ru and en at 375, 834 and 1440 px; three clicks to registration; a keyboard-only run; `JourneyTest`; the Annex 7, 3.7 test (the evaluator edits a hero in Canvas and publishes); axe on every page of spec section 6 in three languages, 0 violations; 36 screenshots in `docs/screenshots/`. **Fixed:** translated URL aliases were lost on install (D14.2); "Email" was English on Russian pages (D14.7) |
+| 15 Docs | `LICENCES.md` (generated from Composer, plus assets, translations, images, test tools), `ACCESSIBILITY.md` (results, issues fixed, manual check table), `USER-JOURNEY.md` (with screenshots), `PRE-EXISTING.md` (none), this file; README, evaluator guide, design, modules and AI-use docs completed |
 
 ### Decisions waiting for your review
 

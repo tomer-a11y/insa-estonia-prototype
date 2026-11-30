@@ -29,10 +29,10 @@ venekeelsetel lehtedel laiustel 375 px ja 1440 px. Tulemused: klaviatuurinavigat
 
 ## c) Lõplikud testide arvud
 
-30. november 2026 ei saanud täielikku värsket DDEV-i testimiskomplekti
-käivitada, sest `ddev` käsk ja projekti `.ddev` ning `tests/playwright`
-failid ei olnud keskkonnas saadaval. Seetõttu PHPCS-i, PHPStani, PHPUnit'i
-ja Playwright' testide täpset arvu ei ole võimalik käesoleval hetkel kinnitada.
+Keskkonna ja testid taastasime 30. novembril 2026. Serveris ei käivitatud
+Dockerit ega DDEV-i; värske GitHub Actionsi kontroll on ootel. PHPCS-i,
+PHPStani, PHPUnit'i ja Playwrighti täpsed arvud lisatakse pärast kontrolli
+edukat lõppu.
 
 ## d) Tehisintellekti kasutuse osakaal
 

@@ -55,28 +55,28 @@ ddev exec vendor/bin/phpstan analyse                      # PHPStan level 6
 ddev exec vendor/bin/phpunit -c web/core web/modules/custom
 ddev drush config:status                                  # must report no differences
 ddev exec -d /var/www/html/tests/playwright npm ci        # once: test dependencies
+ddev exec -d /var/www/html/tests/playwright npx playwright install chromium
 ddev exec -d /var/www/html/tests/playwright npx playwright test   # accessibility (axe) and end-to-end tests
 ```
 
-Playwright and its Chromium run inside the DDEV web container; nothing needs to be installed on the host. The browser tests expect a site installed with `ddev insa-install`: they log in as `admin` and `hindaja`, and create and delete their own "[test]" content and users.
+Playwright and its Chromium run inside the DDEV web container; nothing needs to
+be installed on the host. The browser tests expect a site installed with
+`ddev insa-install`: they log in as the generated `hindaja` evaluator and verify
+its permitted reports and denied administrative routes. The suite also checks
+the documented journey in et, ru and en at 375, 834 and 1440 px, keyboard
+navigation, the language switcher, response security headers, and axe on every
+page state listed in `docs/ACCESSIBILITY.md`. Run
+`npx playwright install chromium` after `npm ci` and after rebuilding the DDEV
+container.
 
-To renew the journey screenshots in `docs/screenshots/` (without any test content):
-
-```bash
-ddev exec -d /var/www/html/tests/playwright bash -c 'SCREENSHOTS=1 npx playwright test tests/journey.spec.ts -g "the journey from the home page"'
-```
-
-The screenshots of the documented journey in `docs/screenshots/journey/`, on a fresh install (the script also checks every URL that `docs/USER-JOURNEY.md` gives):
-
-```bash
-ddev exec -d /var/www/html/tests/playwright node scripts/journey-screenshots.mjs http://localhost
-```
-
-The design screenshots in `docs/screenshots/design/` (the argument is the file name prefix):
+To regenerate the journey screenshots in `docs/screenshots/` (without test content):
 
 ```bash
-ddev exec -d /var/www/html/tests/playwright node scripts/design-screenshots.mjs after
+ddev exec -d /var/www/html/tests/playwright env SCREENSHOTS=1 npx playwright test tests/journey.spec.mjs -g "journey /"
 ```
+
+The design screenshots in `docs/screenshots/design/` are retained reference
+images. Their original generation script was not recovered.
 
 The component library, with every component of theme `insa` and its example values, is at `/en/insa/components` (administrator only).
 

@@ -358,7 +358,7 @@ Functional test `EvaluatorAccessTest` logs in as `insa_evaluator`, asserts 200 o
 | Accessibility | `@axe-core/playwright` on home, list (filtered and empty), service detail, counselling point, in all three languages | Zero violations at `wcag2a`, `wcag2aa`, `wcag21aa`, `wcag22aa`; Lighthouse accessibility score recorded |
 | Config | `drush config:status` after install | No differences |
 
-CI: GitHub Actions workflow `ci.yml` runs PHPCS, PHPStan and PHPUnit on every push; a second job installs the site in DDEV or a service container and runs Playwright and axe.
+CI: GitHub Actions workflow `ci.yml` runs on every push to `master`. One DDEV job performs a fresh `ddev insa-install`, PHPCS, PHPStan, PHPUnit, Playwright and axe, and writes exact test totals to the job summary.
 
 ### Accessibility report
 

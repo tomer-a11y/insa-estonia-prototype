@@ -7,10 +7,7 @@ Annex 7 asks how a user reaches what they need (item 3.11 and section 4). This p
 - the exact URL on the public test environment, **https://insa.fatfish.dev**
 - a screenshot at 375 px, the width of a phone
 
-**Where the screenshots come from:** a fresh local install of commit `8004950`, the commit deployed on https://insa.fatfish.dev, with the same code and sample content. They were taken by `tests/playwright/scripts/journey-screenshots.mjs` on 29 November 2026.
-- The public site is behind Cloudflare's bot protection, which turns automated browsers away, so the script couldn't take them there (DECISIONS.md, D16.4).
-- The script also opened every path on this page on that install and checked that each shows the documented page.
-- People visiting in an ordinary browser aren't affected.
+**Screenshot provenance:** historical notes say these images were taken from a fresh local DDEV install on 29 November 2026. The deployed commit and equivalence of that source to the current repository cannot now be verified; the original development machine is unavailable. The restored Playwright journey test can regenerate the 36 screenshots locally with `SCREENSHOTS=1`. The public site is behind Cloudflare's bot protection, so automated browsers are run locally; ordinary visitors are unaffected.
 
 **Persona:** Olga, 34, lives in Tartu, speaks Russian, knows Estonian at A2 level, and searches on her phone.
 
@@ -24,7 +21,7 @@ Step 1 is shown in all three languages. Steps 2–4 are in Russian, Olga's langu
 
 | Eesti | Русский | English |
 | --- | --- | --- |
-| ![Home page in Estonian at 375 px](screenshots/journey/1-home-et-375.png) | ![Home page in Russian at 375 px](screenshots/journey/1-home-ru-375.png) | ![Home page in English at 375 px](screenshots/journey/1-home-en-375.png) |
+| ![Home page in Estonian at 375 px](screenshots/journey-et-375-1-home.png) | ![Home page in Russian at 375 px](screenshots/journey-ru-375-1-home.png) | ![Home page in English at 375 px](screenshots/journey-en-375-1-home.png) |
 
 - **URL:** https://insa.fatfish.dev/ru (also https://insa.fatfish.dev/et and https://insa.fatfish.dev/en)
 - **Need:** understand what the site is for and where to start.
@@ -36,7 +33,7 @@ Step 1 is shown in all three languages. Steps 2–4 are in Russian, Olga's langu
 
 ## 2. Service list: "Which course fits me?"
 
-![Service list narrowed to A2, evening, Tartu, at 375 px](screenshots/journey/2-list-ru-375.png)
+![Service list narrowed to A2, evening, Tartu, at 375 px](screenshots/journey-ru-375-2-list.png)
 
 - **URL after click 1:** https://insa.fatfish.dev/ru/uslugi?life_situation=learning
 - **URL after narrowing:** https://insa.fatfish.dev/ru/uslugi?life_situation=learning&level=a2&format=evening&city=tartu
@@ -51,7 +48,7 @@ Step 1 is shown in all three languages. Steps 2–4 are in Russian, Olga's langu
 
 ## 3. Service: "Is this for me, what do I get, what does it cost?"
 
-![Service page in Russian at 375 px](screenshots/journey/3-service-ru-375.png)
+![Service page in Russian at 375 px](screenshots/journey-ru-375-3-service.png)
 
 - **URL:** https://insa.fatfish.dev/ru/uslugi/kurs-estonskogo-yazyka-a2-vecherniy-tartu
 - **Need:** decide whether to register.
@@ -67,7 +64,7 @@ Step 1 is shown in all three languages. Steps 2–4 are in Russian, Olga's langu
 
 ## 4. Next step: "How do I register, and whom can I ask?"
 
-![Next step and counselling contact at 375 px](screenshots/journey/4-next-step-ru-375.png)
+![Next step and counselling contact at 375 px](screenshots/journey-ru-375-4-next-step.png)
 
 - **URL:** the same page, https://insa.fatfish.dev/ru/uslugi/kurs-estonskogo-yazyka-a2-vecherniy-tartu
 - **Need:** register, or get help.
@@ -80,7 +77,7 @@ Step 1 is shown in all three languages. Steps 2–4 are in Russian, Olga's langu
 
 ## How the journey is checked
 
-The browser test **`tests/playwright/tests/journey.spec.ts`** runs on every test run. It covers:
+The browser test **`tests/playwright/tests/journey.spec.mjs`** runs on every test run. It covers:
 - **The full journey**, from the home page to the registration page, in Estonian, Russian and English at 375, 834 and 1440 px. That includes:
   - narrowing the list
   - checking the four sections and the counselling contact
@@ -95,7 +92,7 @@ The test runs against a fresh local install of the same code and content (DECISI
 
 ## Two more journeys, through the same structure
 
-Each starts at a life-situation card on the home page, narrows to one service, and ends at a clear next step. Each is tested in `journey.spec.ts`.
+Each starts at a life-situation card on the home page, narrows to one service, and ends at a clear next step. Each is tested in `tests/playwright/tests/journey.spec.mjs`.
 
 ### Samir, newcomer: "I have arrived in Estonia"
 

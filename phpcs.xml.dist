@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ruleset name="INSA">
+  <description>Drupal and DrupalPractice standards for custom site code.</description>
+
+  <file>web/modules/custom</file>
+  <file>web/themes/custom</file>
+
+  <arg name="basepath" value="."/>
+  <arg name="colors"/>
+  <arg name="extensions" value="php,module,inc,install,theme,profile,engine"/>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+</ruleset>

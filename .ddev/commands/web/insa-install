@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+## Description: Install the INSA sample site from committed configuration and content.
+## Usage: insa-install
+## Example: "ddev insa-install"
+
+set -euo pipefail
+
+cd /var/www/html
+
+composer install --no-interaction --prefer-dist
+vendor/bin/drush site:install minimal --existing-config --yes
+vendor/bin/dr recipe:apply recipes/insa_site --yes
+vendor/bin/drush locale:import-all translations --override=all --yes
+vendor/bin/drush locale:import-all web/themes/custom/insa/translations --type=customized --override=all --yes
+vendor/bin/drush pathauto:aliases-generate update canonical_entities:node --yes
+vendor/bin/drush cache:rebuild
+
+evaluator_password="$(openssl rand -base64 24 | tr -d '\n')"
+vendor/bin/drush user:create hindaja --mail=hindaja@example.test --password="$evaluator_password"
+vendor/bin/drush user:role:add insa_evaluator hindaja
+
+printf '\nAdmin one-time login link: %s\n' "$(vendor/bin/drush user:login --no-browser)"
+printf 'Evaluator username: hindaja\n'
+printf 'EVALUATOR_PASSWORD=%s\n' "$evaluator_password"

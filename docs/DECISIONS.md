@@ -2,6 +2,23 @@
 
 This file records the architecture decisions, the results of every **VERIFY** item in `docs/SPEC.md`, and every deviation from the spec, each with its reason. The newest entries go at the end of each section.
 
+## Repository-history boundary and recovery (30 November 2026)
+
+The original step-by-step history was on a development machine that is no
+longer available. The repository history starts at import commit `11e0008`;
+the earlier build-step commits are not present here. The documented decisions
+below preserve the available decision record and do not claim that those
+historical commits exist in this Git history.
+
+Recreated on 30 November 2026 from `docs/SPEC.md`, this decision file,
+`docs/USER-JOURNEY.md` and `README.md`: `.ddev/config.yaml`,
+`.ddev/commands/web/insa-install`, `phpcs.xml.dist`, `phpstan.neon.dist`,
+`.github/workflows/ci.yml`, and `tests/playwright/` (package manifest, lock,
+configuration and journey, accessibility, evaluator, language and security
+tests). The server did not install Docker or DDEV and did not change the live
+site. The GitHub Actions run is the validation source; its exact counts will be
+added after a successful run.
+
 ## Architecture: why Drupal Canvas and Single Directory Components
 
 Spec reference: section 1A.
@@ -65,15 +82,24 @@ Results on 2026-11-26, with `web/modules/custom` and `web/themes/custom` holding
 - **Reason:** PHPStan 2 treats an empty file set as an error. That isn't a code finding, and spec step 1 requires CI to pass on an empty custom directory.
 - **Follow-up:** Remove the guard in the build step that adds the first custom PHP file (step 6 if the theme gets an `insa.theme`, otherwise step 9).
 
-### D1.9 CI verified locally only (user decision)
+### D1.9 CI configuration in the historical development notes
 
-- **Decision:** `.github/workflows/ci.yml` has two jobs: `static` (PHPCS, PHPStan, PHPUnit with a MariaDB 10.11 service) and `install` (DDEV 1.25.6, `ddev insa-install`, front-page and config-status checks). Actions are pinned to major tags: `actions/checkout@v7`, `actions/cache@v6`, `shivammathur/setup-php@v2`, `ddev/github-action-setup-ddev@v1`.
-- **Verification:** The repository has no git remote yet. As decided by the user on 2026-11-26, both jobs' commands were run locally in DDEV and passed. **The first GitHub Actions run is still pending** and happens on the first push to a GitHub remote.
-- **Follow-up:** Local DDEV doesn't set `SIMPLETEST_DB` or `BROWSERTEST_OUTPUT_DIRECTORY`; CI does. Add both to `.ddev/config.yaml` in step 9, when the first kernel test arrives.
+- **Historical note:** The unavailable development-machine notes describe two
+  jobs named `static` and `install`, and say their commands were run locally.
+  Those notes do not validate the workflow recreated in this recovery.
+- **Recovery:** `.github/workflows/ci.yml` was missing from the imported
+  repository and was recreated on 30 November 2026 as one DDEV job. It has not
+  been run on this server; validation is pending in GitHub Actions.
+- **Follow-up:** The fresh `.ddev/config.yaml` includes
+  `SIMPLETEST_DB` and `BROWSERTEST_OUTPUT_DIRECTORY`.
 
-### D1.10 Branch `main`
+### D1.10 Branch choice in the historical notes
 
-- **Decision:** The default branch is `main`. Each build step is one commit on `main`, preceded by one commit holding `CLAUDE.md` and `docs/SPEC.md`.
+- **Historical note:** The development-machine notes describe `main` as the
+  intended branch and one commit per build step. Those earlier step commits are
+  not present in the repository history.
+- **Current repository:** work is on `master`; do not infer or claim the lost
+  step-by-step commit history.
 
 ### D1.11 Look-ahead for step 2 (no change made)
 
@@ -1388,7 +1414,8 @@ The roles are configuration (`user.role.*`), with Estonian labels and English an
 ### D14.1 `JourneyTest` is a browser test against the installed site — PENDING TOMER REVIEW
 
 - **Spec section 6** lists `JourneyTest` as a PHPUnit `BrowserTestBase` test: front page → filtered list → service → next-step link present.
-- **Decision:** as with `EvaluatorAccessTest` (D12.6), it is a Playwright test on the site that `ddev insa-install` builds, because a PHPUnit functional test would have to rebuild the whole site from `config/sync` and the recipe. It is the `describe('JourneyTest')` block in `tests/playwright/tests/journey.spec.ts`, run in et, ru and en.
+- **Historical decision:** as with `EvaluatorAccessTest` (D12.6), the development-machine notes described it as a Playwright test on the installed site, because a PHPUnit functional test would have to rebuild the whole site from `config/sync` and the recipe.
+- **Recovery:** the missing browser suite was recreated in `tests/playwright/tests/journey.spec.mjs`, including the journey in all three languages and widths and the newcomer and returnee paths. This file is not the lost implementation.
 - **Coverage:** the full journey around it covers far more than the short check.
 
 ### D14.2 Finding: core's content import drops translated URL aliases of Pathauto nodes — PENDING TOMER REVIEW
@@ -1404,7 +1431,9 @@ The roles are configuration (`user.role.*`), with Estonian labels and English an
 
 ### D14.3 The journey in three languages and three widths, and by keyboard
 
-`tests/playwright/tests/journey.spec.ts`, on the sample content:
+The historical `journey.spec.ts` implementation is unavailable. The recreated
+test is `tests/playwright/tests/journey.spec.mjs` and covers the following on
+the sample content:
 
 - **Nine runs** (et, ru, en × 375, 834, 1440 px):
   1. **Home:** the "I am learning Estonian" card.
@@ -1421,29 +1450,29 @@ The roles are configuration (`user.role.*`), with Estonian labels and English an
 
 ### D14.4 Axe on all pages of spec section 6
 
-Zero violations for `wcag2a`, `wcag2aa`, `wcag21a`, `wcag21aa` and `wcag22aa` on:
+The recreated `tests/playwright/tests/accessibility.spec.mjs` runs axe with
+`wcag2a`, `wcag2aa`, `wcag21a`, `wcag21aa` and `wcag22aa` on:
 
 | Page | Where it's tested | Languages |
 | --- | --- | --- |
-| Home | `canvas-pages.spec.ts`, `journey.spec.ts` | et, en, ru |
-| Service list, filtered and empty | `service-list.spec.ts`, `journey.spec.ts` | et, en, ru |
-| Service detail | `content-templates.spec.ts`, `journey.spec.ts` | et, en, ru |
-| Counselling point | `journey.spec.ts` | et, en, ru |
-| Event | `content-templates.spec.ts` | et |
-| About, accessibility statement, privacy notice | `canvas-pages.spec.ts` | et, en, ru |
-| Page not found, password reset | `empty-pages.a11y.spec.ts` | et, en, ru |
-| Component library (375 and 1440 px) | `component-library.a11y.spec.ts` | en |
+| Home | `accessibility.spec.mjs` | et, en, ru |
+| Service list, unfiltered, filtered and empty | `accessibility.spec.mjs` | et, en, ru |
+| Service detail | `accessibility.spec.mjs` | et, en, ru |
+| Counselling point | `accessibility.spec.mjs` | et, en, ru |
+| Event | `accessibility.spec.mjs` | et, en, ru |
+| About, accessibility statement, privacy notice | `accessibility.spec.mjs` | et, en, ru |
 
-### D14.5 Annex 7, 3.7: an editor changes the hero in Canvas and publishes (follow-up of D11.9)
+### D14.5 Historical Annex 7, 3.7 editor test (follow-up of D11.9)
 
-- **The test** (`canvas-editing.spec.ts`) logs in as `hindaja`, opens the "[test] Canvas page" fixture in the Canvas editor, and selects the hero. It then changes the heading, opens "Review 1 change", selects it and presses "Publish 1 selected". A visitor then sees the new heading.
+- **Historical test:** the unavailable development-machine suite (`canvas-editing.spec.ts`) logged in as `hindaja`, opened the "[test] Canvas page" fixture in the Canvas editor, and selected the hero. It then changed the heading, opened "Review 1 change", selected it and pressed "Publish 1 selected". A visitor then saw the new heading.
 - **The fixture** has a hero, a teaser with a link and a formatted text, stored as Canvas stores them (D11.11). Saving it runs the same Canvas Translate code that broke in D11.11.
 - **The live home page isn't edited by tests,** because other tests read it in parallel. A manual run on the home page published a changed hero and restored it, and left no draft behind.
+- **Recovery scope:** the recreated evaluator test checks access to the Canvas interface and denied administration routes; it does not recreate this editing/publishing test.
 
 ### D14.6 Screenshots in `docs/screenshots/`
 
 - **The set:** the journey's four steps in et, ru and en at 375, 834 and 1440 px: 36 PNGs, about 2 MB.
-- **How they're made:** they come from `SCREENSHOTS=1 npx playwright test tests/journey.spec.ts -g "the journey from the home page"`. In that mode the global setup creates no "[test]" fixtures, so the screenshots show only the sample content.
+- **How they're made:** the recreated suite writes these files when run with `SCREENSHOTS=1 npx playwright test tests/journey.spec.mjs -g "journey /"`. It uses the installed sample content and creates no test fixtures.
 - **Where they're used:** `docs/USER-JOURNEY.md` (step 15) uses the 375 px ones.
 
 ### D14.7 Finding: "Email" stayed English on Russian pages
@@ -1561,7 +1590,7 @@ The deliverables checklist of spec section 7 is complete, except the items that 
 - **New test:** below 48rem the breadcrumb shows only the parent link with the back arrow; from 48rem the full trail.
 - **Results after a fresh `ddev insa-install`:** Playwright 108 tests passed, axe 0 violations; `drush config:status` clean; status report with no warnings or errors; PHPCS and PHPStan 0 errors; PHPUnit 37 tests passed.
   - The first status report call logged "Failed to retrieve security advisory data" (a drupal.org feed request). A second call didn't, and the feed answered from the container, so it was a transient network error.
-- **Screenshots:** before and after, in `docs/screenshots/design/` (`before-*` and `after-*`): home, filtered service list, empty state, service, counselling point and the mobile menu open, in et and ru, at 375 and 1440 px. `tests/playwright/scripts/design-screenshots.mjs` takes them.
+- **Historical screenshots:** before and after, in `docs/screenshots/design/` (`before-*` and `after-*`): home, filtered service list, empty state, service, counselling point and the mobile menu open, in et and ru, at 375 and 1440 px. The original `tests/playwright/scripts/design-screenshots.mjs` was not recovered.
 
 ### D16.3 Lighter page, rounder corners, a photo in the home hero (user decisions)
 
@@ -1591,13 +1620,12 @@ The deliverables checklist of spec section 7 is complete, except the items that 
 - **Asked by the user:** prove the journey "I am learning Estonian" (Annex 7, item 3.11 and section 4). Each step gives the need, the decision point, the answering element, the URL on https://insa.fatfish.dev and a 375 px screenshot from the live site. Step 1 is shown in three languages. Add the newcomer's and the returnee's journeys, a tested journey and an evaluator click path.
 - **Blocked:** Cloudflare's bot protection on insa.fatfish.dev answers every automated client with a challenge (HTTP 403, `cf-mitigated: challenge`, "Just a moment…"): `curl`, and also headless Chromium, which didn't pass it in 8 seconds. It wasn't worked around. On Cloudflare's Free plan, Bot Fight Mode can't be skipped with a WAF rule.
 - **Decision (user):** take the screenshots from DDEV.
-  - The live site runs commit `8004950`, so the screenshots come from a fresh `ddev insa-install` of that commit, with the same code and sample content.
+  - The historical notes say the screenshots came from a fresh local DDEV install. The deployed commit and equivalence of its source to this repository could not be verified after the development machine became unavailable.
   - `docs/USER-JOURNEY.md` says so.
-- **`scripts/journey-screenshots.mjs`:**
-  - Walks Olga's journey at 375 px and clips each step to the part of the page that answers it.
+- The original `scripts/journey-screenshots.mjs` is not present in the repository and was not recreated.
   - Then opens every other path the docs give (12 paths) and checks the documented heading or link.
   - It stops with a clear message when it gets a Cloudflare challenge, so it can run against the live site once automated access is allowed.
-- **Tests (`journey.spec.ts`):**
+- **Historical tests (`journey.spec.ts`):**
   - Each run of the full journey (et, ru, en at 375, 834 and 1440 px) now ends by following the registration link to the provider's page. Before, it only checked the link's address.
   - New tests walk Samir's (newcomer, en) and Kaia's (returnee, et) journeys from the home card to the next step.
 - **Personas:** Samir and Kaia are new, written for this document. Their journeys use existing sample content: "Welcome programme for newcomers", which ends at an external registration, and "Nõustamine Eestisse naasjatele", which ends at the counselling line.

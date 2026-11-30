@@ -1,0 +1,151 @@
+name: Annex 7 CI
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Install and verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up DDEV
+        uses: ddev/github-action-setup-ddev@v1
+
+      - name: Install the site from scratch
+        id: install
+        shell: bash
+        run: |
+          set -euo pipefail
+          install_log="$RUNNER_TEMP/insa-install.log"
+          if ! ddev insa-install >"$install_log" 2>&1; then
+            sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+            exit 1
+          fi
+          evaluator_password="$(sed -n 's/^EVALUATOR_PASSWORD=//p' "$install_log" | tail -n 1)"
+          if [[ -z "$evaluator_password" ]]; then
+            sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+            echo "Install did not emit the evaluator password needed by browser tests." >&2
+            exit 1
+          fi
+          echo "::add-mask::$evaluator_password"
+          sed -E 's#Admin one-time login link: .*#Admin one-time login link: [redacted]#; /^EVALUATOR_PASSWORD=/d' "$install_log"
+          printf 'password=%s\n' "$evaluator_password" >>"$GITHUB_OUTPUT"
+
+      - name: Check configuration is in sync
+        id: config
+        shell: bash
+        run: |
+          set -euo pipefail
+          config_status="$(ddev drush config:status)"
+          if [[ -n "${config_status//[[:space:]]/}" ]] && ! grep -qi 'no differences' <<<"$config_status"; then
+            printf '%s\n' "$config_status"
+            echo "Configuration differs from the exported configuration." >&2
+            exit 1
+          fi
+          echo "summary=PASS — no configuration differences" >>"$GITHUB_OUTPUT"
+
+      - name: PHPCS
+        id: phpcs
+        shell: bash
+        run: |
+          set -euo pipefail
+          log="$RUNNER_TEMP/phpcs.log"
+          if ddev exec vendor/bin/phpcs --report=json >"$log" 2>&1; then
+            summary="$(jq -er '"PASS — \(.files | length) files, \(.totals.errors) errors, \(.totals.warnings) warnings"' "$log")"
+            echo "summary=$summary" >>"$GITHUB_OUTPUT"
+          else
+            cat "$log"
+            echo "summary=FAIL — see PHPCS output" >>"$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: PHPStan
+        id: phpstan
+        shell: bash
+        run: |
+          set -euo pipefail
+          log="$RUNNER_TEMP/phpstan.log"
+          if ddev exec vendor/bin/phpstan analyse --no-progress --error-format=json >"$log" 2>&1; then
+            summary="$(jq -er '"PASS — \(.totals.errors) errors across \(.files | length) files"' "$log")"
+            echo "summary=$summary" >>"$GITHUB_OUTPUT"
+          else
+            cat "$log"
+            echo "summary=FAIL — see PHPStan output" >>"$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: PHPUnit
+        id: phpunit
+        shell: bash
+        run: |
+          set -euo pipefail
+          log="$RUNNER_TEMP/phpunit.log"
+          ddev exec mkdir -p /var/www/html/tests/playwright/test-results
+          if ddev exec vendor/bin/phpunit -c web/core web/modules/custom --log-junit=/var/www/html/tests/playwright/test-results/phpunit-junit.xml >"$log" 2>&1; then
+            cat "$log"
+            summary="$(python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("tests/playwright/test-results/phpunit-junit.xml").getroot(); n=int(r.attrib["tests"]); s=int(r.attrib.get("skipped", 0)); f=int(r.attrib.get("failures", 0))+int(r.attrib.get("errors", 0)); print(f"{n} total, {n-s-f} passed, {f} failed, {s} skipped")')"
+            echo "summary=$summary" >>"$GITHUB_OUTPUT"
+          else
+            cat "$log"
+            echo "summary=FAIL — see PHPUnit output" >>"$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: Install Playwright and Chromium
+        shell: bash
+        run: |
+          set -euo pipefail
+          ddev exec -d /var/www/html/tests/playwright npm ci
+          ddev exec -d /var/www/html/tests/playwright npx playwright install chromium
+
+      - name: Playwright, journey, evaluator and axe
+        id: playwright
+        shell: bash
+        env:
+          EVALUATOR_PASSWORD: ${{ steps.install.outputs.password }}
+        run: |
+          set -euo pipefail
+          log="$RUNNER_TEMP/playwright.log"
+          if ddev exec -d /var/www/html/tests/playwright env BASE_URL=http://localhost EVALUATOR_PASSWORD="$EVALUATOR_PASSWORD" npm test >"$log" 2>&1; then
+            cat "$log"
+            totals="$(node -e 'const {stats} = require("./tests/playwright/test-results/results.json"); const passed = stats.expected; const failed = stats.unexpected; const skipped = stats.skipped; console.log(`${passed + failed + skipped} total, ${passed} passed, ${failed} failed, ${skipped} skipped`);')"
+            echo "summary=$totals" >>"$GITHUB_OUTPUT"
+          else
+            cat "$log"
+            echo "summary=FAIL — see Playwright output" >>"$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: Write test summary
+        if: always()
+        env:
+          INSTALL_RESULT: ${{ steps.install.outcome }}
+          CONFIG_RESULT: ${{ steps.config.outputs.summary || steps.config.outcome }}
+          PHPCS_RESULT: ${{ steps.phpcs.outputs.summary || steps.phpcs.outcome }}
+          PHPSTAN_RESULT: ${{ steps.phpstan.outputs.summary || steps.phpstan.outcome }}
+          PHPUNIT_RESULT: ${{ steps.phpunit.outputs.summary || steps.phpunit.outcome }}
+          PLAYWRIGHT_RESULT: ${{ steps.playwright.outputs.summary || steps.playwright.outcome }}
+        run: |
+          {
+            echo "## Annex 7 test results"
+            echo
+            echo "| Check | Result |"
+            echo "| --- | --- |"
+            echo "| Fresh DDEV install | ${INSTALL_RESULT:-not run} |"
+            echo "| Configuration | ${CONFIG_RESULT:-not run} |"
+            echo "| PHPCS | ${PHPCS_RESULT:-not run} |"
+            echo "| PHPStan | ${PHPSTAN_RESULT:-not run} |"
+            echo "| PHPUnit | ${PHPUNIT_RESULT:-not run} |"
+            echo "| Playwright | ${PLAYWRIGHT_RESULT:-not run} |"
+          } >>"$GITHUB_STEP_SUMMARY"
