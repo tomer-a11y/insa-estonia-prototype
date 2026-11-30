@@ -42,8 +42,7 @@ Annex 7, section 6 requires the solution description to state how AI was used an
 
 ## Summary for the solution description
 
-**Proposed AI share: 97% of the hand-written solution files. PENDING TOMER APPROVAL.**
-This estimate covers code, configuration, tests, sample content and documentation.
+**Estimated AI share: about 95–97% of the hand-written files**, before the team's review. That covers code, configuration, tests, sample content and documentation.
 
 - **What the agent wrote:** Claude Code (Anthropic's AI coding agent) wrote almost all files under the person's direction, step by step, from `docs/SPEC.md`.
 - **What people did:**
