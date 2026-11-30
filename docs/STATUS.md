@@ -13,6 +13,8 @@ The missing local environment, tests and CI files were recreated on 30 November
 `README.md`:
 
 - `.ddev/config.yaml` and `.ddev/commands/web/insa-install`
+- config sync path setup in `insa-install` (DDEV-generated database settings
+  remain local)
 - `phpcs.xml.dist` and `phpstan.neon.dist`
 - `.github/workflows/ci.yml`
 - `tests/playwright/package.json`, `tests/playwright/package-lock.json`,
@@ -20,8 +22,10 @@ The missing local environment, tests and CI files were recreated on 30 November
   `tests/playwright/tests/`
 
 No Docker or DDEV was installed on the server, and the live site was not
-changed. Hosted GitHub Actions results are pending; no fresh test counts are
-claimed until that workflow completes successfully.
+changed. The first hosted GitHub Actions run stopped at the fresh install
+because the generated settings pointed at an empty sync directory; the installer
+now sets the committed directory. No test counts are claimed until a rerun
+completes successfully.
 
 ## Design pass (29 November 2026)
 

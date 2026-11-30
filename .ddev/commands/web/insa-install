@@ -8,6 +8,15 @@ set -euo pipefail
 cd /var/www/html
 
 composer install --no-interaction --prefer-dist
+
+if ! grep -Fq "\$settings['config_sync_directory'] = '../config/sync';" web/sites/default/settings.php \
+  && ! grep -Fq "\$settings['config_sync_directory'] = dirname(\$app_root) . '/config/sync';" web/sites/default/settings.php; then
+  cat >>web/sites/default/settings.php <<'PHP'
+
+$settings['config_sync_directory'] = dirname($app_root) . '/config/sync';
+PHP
+fi
+
 vendor/bin/drush site:install minimal --existing-config --yes
 vendor/bin/dr recipe:apply recipes/insa_site --yes
 vendor/bin/drush locale:import-all translations --override=all --yes

@@ -15,9 +15,11 @@ Recreated on 30 November 2026 from `docs/SPEC.md`, this decision file,
 `.ddev/commands/web/insa-install`, `phpcs.xml.dist`, `phpstan.neon.dist`,
 `.github/workflows/ci.yml`, and `tests/playwright/` (package manifest, lock,
 configuration and journey, accessibility, evaluator, language and security
-tests). The server did not install Docker or DDEV and did not change the live
-site. The GitHub Actions run is the validation source; its exact counts will be
-added after a successful run.
+tests). The install command also points DDEV's generated settings at the
+committed config sync directory on a fresh checkout. The first hosted run
+stopped at install because that path was not set; the updated command awaits a
+rerun. The server did not install Docker or DDEV and did not change the live
+site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 
@@ -58,10 +60,16 @@ Spec reference: section 1A.
 - **Decision:** The DDEV project is named `insa`, so the site runs at `https://insa.ddev.site`.
 - **Reason:** It's short and matches the `insa_` naming rule. Router ports are left to each machine's global DDEV config, so the project config works on any machine.
 
-### D1.6 No secrets in `settings.php`
+### D1.6 No secrets in site settings (historical decision notes)
 
-- **Decision:** `web/sites/default/settings.php` is committed. It sets `config_sync_directory` to `../config/sync`, reads `hash_salt` from the `DRUPAL_HASH_SALT` environment variable, includes DDEV's generated `settings.ddev.php`, and includes an optional `settings.local.php`. Neither included file is in git.
-- **Reason:** CLAUDE.md forbids committing secrets. Locally, DDEV generates the database credentials and the salt. The deployment in step 17 provides `DRUPAL_HASH_SALT`.
+- **Historical note:** The unavailable development-machine notes say
+  `web/sites/default/settings.php` was committed and set
+  `config_sync_directory` to `../config/sync`, used DDEV-generated database
+  settings and read the hash salt from `DRUPAL_HASH_SALT`. That file is not in
+  the imported repository, so the earlier commit cannot be verified.
+- **Recovery:** `ddev insa-install` points DDEV's generated settings at the
+  committed `config/sync` directory before installing. It does not store a
+  database password or hash salt in the repository.
 
 ### D1.7 Development tooling
 
