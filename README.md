@@ -56,6 +56,7 @@ ddev exec vendor/bin/phpunit -c web/core web/modules/custom
 ddev drush config:status                                  # must report no differences
 ddev exec -d /var/www/html/tests/playwright npm ci        # once: test dependencies
 ddev exec -d /var/www/html/tests/playwright npx playwright install chromium
+ddev exec -d /var/www/html/tests/playwright sudo npx playwright install-deps chromium
 ddev exec -d /var/www/html/tests/playwright npx playwright test   # accessibility (axe) and end-to-end tests
 ```
 
@@ -66,8 +67,9 @@ its permitted reports and denied administrative routes. The suite also checks
 the documented journey in et, ru and en at 375, 834 and 1440 px, keyboard
 navigation, the language switcher, response security headers, and axe on every
 page state listed in `docs/ACCESSIBILITY.md`. Run
-`npx playwright install chromium` after `npm ci` and after rebuilding the DDEV
-container.
+`npx playwright install chromium` and
+`sudo npx playwright install-deps chromium` after `npm ci` and after rebuilding
+the DDEV container.
 
 To regenerate the journey screenshots in `docs/screenshots/` (without test content):
 

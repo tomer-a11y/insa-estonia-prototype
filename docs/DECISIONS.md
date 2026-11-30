@@ -29,8 +29,10 @@ loaded by Composer; the redundant explicit includes are removed. The sixth
 run's summary parser also encountered PHPStan's leading configuration note, so
 it now extracts the JSON document before counting. The seventh run passed
 PHPStan and PHPUnit, but the PHPUnit summary parser expected attributes on the
-XML root; it now counts individual test cases. The server did not install
-Docker or DDEV and did not change the live site.
+XML root; it now counts individual test cases. Playwright then showed Chromium
+needed system libraries absent from the DDEV image; CI and the README now
+install those dependencies inside DDEV. The server did not install Docker or
+DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

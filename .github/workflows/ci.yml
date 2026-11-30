@@ -129,6 +129,7 @@ jobs:
           set -euo pipefail
           ddev exec -d /var/www/html/tests/playwright npm ci
           ddev exec -d /var/www/html/tests/playwright npx playwright install chromium
+          ddev exec -d /var/www/html/tests/playwright sudo npx playwright install-deps chromium
 
       - name: Playwright, journey, evaluator and axe
         id: playwright

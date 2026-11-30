@@ -36,8 +36,10 @@ Composer's extension installer already loads them. The sixth run got past
 PHPStan configuration but its JSON parser saw a leading configuration note;
 the summary parser now extracts the JSON document. The seventh run passed
 PHPStan and PHPUnit, but the PHPUnit totals parser expected suite counters on
-the XML root; it now counts individual test cases. No test counts are claimed
-until a rerun completes successfully.
+the XML root; it now counts individual test cases. The Playwright run then
+showed Chromium's system libraries were missing from DDEV; the workflow and
+README now install them inside DDEV. No test counts are claimed until a rerun
+completes successfully.
 
 ## Design pass (29 November 2026)
 
