@@ -85,7 +85,11 @@ jobs:
           set -euo pipefail
           log="$RUNNER_TEMP/phpstan.log"
           if ddev exec vendor/bin/phpstan analyse --no-progress --error-format=json >"$log" 2>&1; then
-            summary="$(jq -er '"PASS — \(.totals.errors) errors across \(.files | length) files"' "$log")"
+            if ! summary="$(sed -n '/^{/,$p' "$log" | jq -er '"PASS — \(.totals.errors) errors across \(.files | length) files"')"; then
+              cat "$log"
+              echo "summary=FAIL — invalid PHPStan JSON output" >>"$GITHUB_OUTPUT"
+              exit 1
+            fi
             echo "summary=$summary" >>"$GITHUB_OUTPUT"
           else
             cat "$log"

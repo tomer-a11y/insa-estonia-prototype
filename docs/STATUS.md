@@ -32,7 +32,9 @@ Drush needs absolute paths for both translation directories; those are now
 used. The workflow redacts generated installation credentials from its logs.
 The fifth run completed installation, configuration checks and PHPCS, then
 PHPStan rejected duplicate extension includes; those are removed because
-Composer's extension installer already loads them. No test counts are claimed
+Composer's extension installer already loads them. The sixth run got past
+PHPStan configuration but its JSON parser saw a leading configuration note;
+the summary parser now extracts the JSON document. No test counts are claimed
 until a rerun completes successfully.
 
 ## Design pass (29 November 2026)

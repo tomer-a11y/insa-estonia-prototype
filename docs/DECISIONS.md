@@ -25,8 +25,10 @@ the recipe but showed that LocaleCommands also requires absolute paths; both
 translation directory paths are now absolute. The workflow redacts generated
 installation credentials from its logs. The fifth run completed install,
 configuration and PHPCS, then PHPStan rejected duplicate extensions already
-loaded by Composer; the redundant explicit includes are removed. The server did
-not install Docker or DDEV and did not change the live site.
+loaded by Composer; the redundant explicit includes are removed. The sixth
+run's summary parser also encountered PHPStan's leading configuration note, so
+it now extracts the JSON document before counting. The server did not install
+Docker or DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 
