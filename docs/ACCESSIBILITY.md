@@ -90,12 +90,11 @@ list, and service page in Estonian and Russian:
 
 ### Full test suite
 
-The requested fresh `ddev insa-install` suite was **not run**, so this task has
-no new PHPCS, PHPStan, PHPUnit or Playwright test totals. The local environment
-has no `ddev` executable or `.ddev` configuration, no `tests/playwright`
-directory, and only PHP 8.1.35 while the Composer project specifies PHP 8.3.
-The historical 26 November results in `docs/STATUS.md` are not presented as a
-rerun or as current counts.
+As of 30 November 2026, the requested fresh `ddev insa-install` suite was
+**not run**, so this task has no new PHPCS, PHPStan, PHPUnit or Playwright test
+totals. The local environment has no `ddev` executable, no `.ddev`
+configuration and no `tests/playwright` directory. The historical 26 November
+results in `docs/STATUS.md` are not presented as a rerun or as current counts.
 
 ## 2. Main issues found and fixed
 
