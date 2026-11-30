@@ -31,8 +31,11 @@ it now extracts the JSON document before counting. The seventh run passed
 PHPStan and PHPUnit, but the PHPUnit summary parser expected attributes on the
 XML root; it now counts individual test cases. Playwright then showed Chromium
 needed system libraries absent from the DDEV image; CI and the README now
-install those dependencies inside DDEV. The server did not install Docker or
-DDEV and did not change the live site.
+install those dependencies inside DDEV. The ninth run reached browser tests
+and exposed duplicate home-link matches plus the wrong evaluator submit
+selector; the tests now scope links to main content and handle either submit
+element. The server did not install Docker or DDEV and did not change the live
+site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

@@ -9,7 +9,10 @@ async function loginAsEvaluator(page) {
   await page.goto('/et/user/login');
   await page.locator('input[name="name"]').fill('hindaja');
   await page.locator('input[name="pass"]').fill(password);
-  await page.locator('form#user-login-form button[type="submit"]').click();
+  await page
+    .locator('form#user-login-form button[type="submit"], form#user-login-form input[type="submit"]')
+    .last()
+    .click();
   await expect(page.locator('input[name="pass"]')).toHaveCount(0);
 }
 

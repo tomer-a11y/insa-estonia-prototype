@@ -38,8 +38,11 @@ the summary parser now extracts the JSON document. The seventh run passed
 PHPStan and PHPUnit, but the PHPUnit totals parser expected suite counters on
 the XML root; it now counts individual test cases. The Playwright run then
 showed Chromium's system libraries were missing from DDEV; the workflow and
-README now install them inside DDEV. No test counts are claimed until a rerun
-completes successfully.
+README now install them inside DDEV. The ninth run reached Playwright; it found
+ambiguous repeated home-page links and the evaluator login selector missed the
+submit input. The tests now scope journey links to main content and accept
+either submit element. No test counts are claimed until a rerun completes
+successfully.
 
 ## Design pass (29 November 2026)
 

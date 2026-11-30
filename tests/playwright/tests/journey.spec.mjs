@@ -50,7 +50,9 @@ for (const [language, journey] of Object.entries(journeys)) {
       }));
       await page.goto(`/${language}`);
 
-      const learningCard = page.getByRole('link', { name: journey.homeCard, exact: true });
+      const learningCard = page
+        .locator('#main-content')
+        .getByRole('link', { name: journey.homeCard, exact: true });
       await expect(learningCard).toBeVisible();
       await saveJourneyScreenshot(page, language, viewport.width, '1-home');
       await learningCard.click();
@@ -133,9 +135,15 @@ test('newcomer journey reaches the registration action', async ({ page }) => {
   }));
   await page.goto('/en');
 
-  await page.getByRole('link', { name: 'I have arrived in Estonia', exact: true }).click();
+  await page
+    .locator('#main-content')
+    .getByRole('link', { name: 'I have arrived in Estonia', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/en\/services\?life_situation=arrived$/);
-  await page.getByRole('link', { name: 'Welcome programme for newcomers', exact: true }).click();
+  await page
+    .locator('#main-content')
+    .getByRole('link', { name: 'Welcome programme for newcomers', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/en\/services\/welcome-programme-newcomers$/);
   const registrationLink = page.locator('a[href="https://example.com/kohanemine"]');
   await expect(page.getByRole('link', { name: /Register for the programme/ })).toHaveCount(1);
@@ -146,9 +154,15 @@ test('newcomer journey reaches the registration action', async ({ page }) => {
 test('returnee journey reaches the counselling line', async ({ page }) => {
   await page.goto('/et');
 
-  await page.getByRole('link', { name: 'Tulen Eestisse tagasi', exact: true }).click();
+  await page
+    .locator('#main-content')
+    .getByRole('link', { name: 'Tulen Eestisse tagasi', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/et\/teenused\?life_situation=returning$/);
-  await page.getByRole('link', { name: 'Nõustamine Eestisse naasjatele', exact: true }).click();
+  await page
+    .locator('#main-content')
+    .getByRole('link', { name: 'Nõustamine Eestisse naasjatele', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/et\/teenused\/noustamine-eestisse-naasjatele$/);
   await page.getByRole('link', { name: 'Võta ühendust nõustajaga', exact: true }).click();
   await expect(page).toHaveURL(/\/et\/noustamine\/noustamise-infoliin$/);
