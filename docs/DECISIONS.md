@@ -34,8 +34,9 @@ needed system libraries absent from the DDEV image; CI and the README now
 install those dependencies inside DDEV. The ninth run reached browser tests
 and exposed duplicate home-link matches plus the wrong evaluator submit
 selector; the tests now scope links to main content and handle either submit
-element. The server did not install Docker or DDEV and did not change the live
-site.
+element. The tenth hosted run passed the fresh install and all tests; exact
+counts are recorded in `docs/STATUS.md`. The server did not install Docker or
+DDEV and did not change the live site.
 
 ## Architecture: why Drupal Canvas and Single Directory Components
 

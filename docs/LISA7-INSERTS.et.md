@@ -29,10 +29,16 @@ venekeelsetel lehtedel laiustel 375 px ja 1440 px. Tulemused: klaviatuurinavigat
 
 ## c) Lõplikud testide arvud
 
-Keskkonna ja testid taastasime 30. novembril 2026. Serveris ei käivitatud
-Dockerit ega DDEV-i; värske GitHub Actionsi kontroll on ootel. PHPCS-i,
-PHPStani, PHPUnit'i ja Playwrighti täpsed arvud lisatakse pärast kontrolli
-edukat lõppu.
+Värske install ja kogu testikomplekt läbisid 30. novembril 2026
+[GitHub Actionsi käivituses nr 10](https://github.com/tomer-a11y/insa-estonia-prototype/actions/runs/46361321904).
+Serveris Dockerit ega DDEV-i ei käivitatud.
+
+| Tööriist | Tulemus |
+| --- | --- |
+| PHPCS | 34 faili, 0 viga, 0 hoiatust |
+| PHPStan, tase 6 | 0 viga |
+| PHPUnit | 37 kokku, 37 läbitud, 0 ebaõnnestunud, 0 vahele jäetud |
+| Playwright | 76 kokku, 76 läbitud, 0 ebaõnnestunud, 0 vahele jäetud |
 
 ## d) Tehisintellekti kasutuse osakaal
 

@@ -41,8 +41,18 @@ showed Chromium's system libraries were missing from DDEV; the workflow and
 README now install them inside DDEV. The ninth run reached Playwright; it found
 ambiguous repeated home-page links and the evaluator login selector missed the
 submit input. The tests now scope journey links to main content and accept
-either submit element. No test counts are claimed until a rerun completes
-successfully.
+either submit element. The tenth run passed its fresh install, configuration
+check, PHPCS, PHPStan, PHPUnit and full Playwright suite
+([GitHub Actions run 10](https://github.com/tomer-a11y/insa-estonia-prototype/actions/runs/46361321904),
+commit `8f5d1272e45152d4c142018bc61a290a07f8d7e1`). Counts recorded on 30
+November 2026:
+
+| Tool | Result |
+| --- | --- |
+| PHPCS | 34 files, 0 errors, 0 warnings |
+| PHPStan, level 6 | 0 errors |
+| PHPUnit | 37 total, 37 passed, 0 failed, 0 skipped |
+| Playwright | 76 total, 76 passed, 0 failed, 0 skipped |
 
 ## Design pass (29 November 2026)
 

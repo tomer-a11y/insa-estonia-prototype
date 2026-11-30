@@ -91,10 +91,19 @@ list, and service page in Estonian and Russian:
 ### Full test suite
 
 The local server did not run Docker or DDEV. The environment and tests were
-recreated on 30 November 2026, and the hosted GitHub Actions run is pending.
-No current PHPCS, PHPStan, PHPUnit or Playwright totals are claimed until that
-run completes successfully. The historical 26 November results in
-`docs/STATUS.md` are not presented as a rerun or as current counts.
+recreated on 30 November 2026. A fresh install and full hosted CI run passed on
+30 November 2026 ([GitHub Actions run 10](https://github.com/tomer-a11y/insa-estonia-prototype/actions/runs/46361321904),
+commit `8f5d1272e45152d4c142018bc61a290a07f8d7e1):
+
+| Tool | Result |
+| --- | --- |
+| PHPCS | 34 files, 0 errors, 0 warnings |
+| PHPStan, level 6 | 0 errors |
+| PHPUnit | 37 total, 37 passed, 0 failed, 0 skipped |
+| Playwright | 76 total, 76 passed, 0 failed, 0 skipped |
+
+The historical 26 November results in `docs/STATUS.md` are not presented as
+this rerun or as current counts.
 
 ## 2. Main issues found and fixed
 
